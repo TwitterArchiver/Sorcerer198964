@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2107041459434385596",
+    "created_at": "2026-10-05T23:18:57.000Z",
+    "display_text_range": [
+      12,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T00:18:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107249213029691831"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "761100642282713089",
+          "start": 0,
+          "username": "Wujizhuzhu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107249213029691831",
+    "in_reply_to_user_id": "761100642282713089",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107041459434385596",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Wujizhuzhu 其实他说的是对的，现在广州房价都跌回14年了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2107041459434385596",
+        "created_at": "2026-10-05T23:18:57.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T00:18:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107249213029691831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "761100642282713089",
+              "start": 0,
+              "username": "Wujizhuzhu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107249213029691831",
+        "in_reply_to_user_id": "761100642282713089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107041459434385596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Wujizhuzhu 其实他说的是对的，现在广州房价都跌回14年了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "761100642282713089",
+        "conversation_id": "2107041459434385596",
+        "created_at": "2026-10-05T09:33:25.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:33:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107041459434385596"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107041459434385596",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 100494,
+          "like_count": 444,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "我工作了20多年，还没买房。\n\n现在住的是市政府的宿舍，在珠江帝景130多平方米，每月交租600元。当然，政府会补贴一部分房租。\n\n所以，年轻人要转变观念，不要一味买房，租房也可以。\n\n——万庆良，广州市委书记"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2107249213029691831",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1708,
+          "following_count": 1172,
+          "like_count": 3358,
+          "listed_count": 3,
+          "media_count": 691,
+          "tweet_count": 4836
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-04T07:25:08.000Z",
+        "description": "美股丨纳指定投指南丨人生操作系统OS | 一人公司 | 终身学习者|跑步🏃| Z-library Points北京站|利物浦球迷 |",
+        "id": "761100642282713089",
+        "is_identity_verified": false,
+        "location": "North Region, Singapore",
+        "most_recent_tweet_id": "2107226641772810419",
+        "name": "朱无忌无忌",
+        "pinned_tweet_id": "2107024956546494735",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/761100642282713089/1781860667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972613352091484160/eZq8Ek1G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25814,
+          "following_count": 3155,
+          "like_count": 11530,
+          "listed_count": 138,
+          "media_count": 684,
+          "tweet_count": 12911
+        },
+        "url": "",
+        "username": "Wujizhuzhu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

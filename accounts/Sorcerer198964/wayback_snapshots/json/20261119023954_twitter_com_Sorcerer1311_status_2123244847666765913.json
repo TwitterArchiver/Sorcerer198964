@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2122984829159719064",
+    "created_at": "2026-11-19T02:39:54.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:39:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123244847666765913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1849247136694890496",
+          "start": 0,
+          "username": "1314yuzi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123244847666765913",
+    "in_reply_to_user_id": "1849247136694890496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123243442193281105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1314yuzi 用贴片试试"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2122984829159719064",
+        "created_at": "2026-11-19T02:39:54.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123244847666765913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1849247136694890496",
+              "start": 0,
+              "username": "1314yuzi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123244847666765913",
+        "in_reply_to_user_id": "1849247136694890496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123243442193281105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1314yuzi 用贴片试试"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849247136694890496",
+        "conversation_id": "2122984829159719064",
+        "created_at": "2026-11-19T02:34:19.000Z",
+        "display_text_range": [
+          14,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123243442193281105"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123243442193281105",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122984829159719064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 抗雄倒是能买比卡，但是买不到诺了，我用补的效果特别差"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123244847666765913",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2266,
+          "following_count": 1235,
+          "like_count": 4042,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5839
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-24T00:31:10.000Z",
+        "description": "mtf/yn🍥并非男娘🍥srs无望可能一辈子yn🍥我家老头@0712yuzi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 29,
+                "username": "0712yuzi"
+              }
+            ]
+          }
+        },
+        "id": "1849247136694890496",
+        "is_identity_verified": false,
+        "location": "距离您520m",
+        "most_recent_tweet_id": "2123243442193281105",
+        "name": "是鱼鱼呀🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874995946750414849/R-Sr0ccG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 147,
+          "like_count": 326,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 566
+        },
+        "url": "",
+        "username": "1314yuzi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

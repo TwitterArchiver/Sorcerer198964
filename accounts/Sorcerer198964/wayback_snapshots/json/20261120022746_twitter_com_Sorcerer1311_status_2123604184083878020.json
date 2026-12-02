@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123292868895027200"
+      ],
+      "media_source_tweet_id": [
+        "2123293031705223374"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123604184083878020",
+    "created_at": "2026-11-20T02:27:46.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:27:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123604184083878020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1893167873209856000",
+          "start": 3,
+          "username": "mxyzcdb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EXDAwqbKxy",
+          "end": 36,
+          "expanded_url": "https://x.com/mxyzcdb/status/2123293031705223374/video/1",
+          "media_key": "13_2123292868895027200",
+          "start": 13,
+          "url": "https://t.co/EXDAwqbKxy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123604184083878020",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2123292868895027200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123293031705223374",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mxyzcdb: https://t.co/EXDAwqbKxy"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 105101,
+        "height": 646,
+        "media_key": "13_2123292868895027200",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123292868895027200/img/otJRQ6bIkDj5Rofc.jpg",
+        "public_metrics": {
+          "view_count": 14062
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123292868895027200/vid/avc1/488x270/6yjq5D6MMWrRQIyE.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123292868895027200/vid/avc1/652x360/IFIz7Laj-7jEvPQS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123292868895027200/vid/avc1/1170x646/mmyOeEGlgN4-yqQG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123292868895027200/pl/wiqnN9jhOYmGHEpz.m3u8?v=c52"
+          }
+        ],
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123292868895027200"
+          ],
+          "media_source_tweet_id": [
+            "2123293031705223374"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123604184083878020",
+        "created_at": "2026-11-20T02:27:46.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:27:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123604184083878020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1893167873209856000",
+              "start": 3,
+              "username": "mxyzcdb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EXDAwqbKxy",
+              "end": 36,
+              "expanded_url": "https://x.com/mxyzcdb/status/2123293031705223374/video/1",
+              "media_key": "13_2123292868895027200",
+              "start": 13,
+              "url": "https://t.co/EXDAwqbKxy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123604184083878020",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123292868895027200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123293031705223374",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mxyzcdb: https://t.co/EXDAwqbKxy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123292868895027200"
+          ]
+        },
+        "author_id": "1893167873209856000",
+        "conversation_id": "2123293031705223374",
+        "created_at": "2026-11-19T05:51:22.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:51:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123293031705223374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EXDAwqbKxy",
+              "end": 23,
+              "expanded_url": "https://x.com/mxyzcdb/status/2123293031705223374/video/1",
+              "media_key": "13_2123292868895027200",
+              "start": 0,
+              "url": "https://t.co/EXDAwqbKxy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123293031705223374",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123292868895027200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 24384,
+          "like_count": 253,
+          "quote_count": 7,
+          "reply_count": 6,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/EXDAwqbKxy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123604184083878020",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2275,
+          "following_count": 1233,
+          "like_count": 4069,
+          "listed_count": 1,
+          "media_count": 813,
+          "tweet_count": 5929
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T05:16:27.000Z",
+        "description": "重新启航｜mtx｜叫我翅膀好嘛｜蓝v互关｜内容仅供娱乐，真假自辨｜本体 @axzameyzed",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 36,
+                "username": "axzameyzed"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mxyzcdb_chatbot",
+                "end": 23,
+                "expanded_url": "https://t.me/mxyzcdb_chatbot",
+                "start": 0,
+                "url": "https://t.co/rpnd1q3uqu"
+              }
+            ]
+          }
+        },
+        "id": "1893167873209856000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123475139673108493",
+        "name": "翅翅膀喵喵喵",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032366819802300422/sVzhVvEF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1247,
+          "following_count": 565,
+          "like_count": 7370,
+          "listed_count": 1,
+          "media_count": 531,
+          "tweet_count": 3446
+        },
+        "url": "https://t.co/rpnd1q3uqu",
+        "username": "mxyzcdb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

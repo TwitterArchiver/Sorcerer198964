@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125492610743849425",
+    "created_at": "2026-11-25T15:48:09.000Z",
+    "display_text_range": [
+      11,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T16:48:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125617545273303510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2029058441290104835",
+          "start": 0,
+          "username": "shizuluka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125617545273303510",
+    "in_reply_to_user_id": "2029058441290104835",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125492610743849425",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shizuluka 其实我觉得真的没什么…可能我习惯被家长抛弃了以至于我感觉问家长要这么大一笔钱都是自己不配，当然我也没和家长提出要srs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125492610743849425",
+        "created_at": "2026-11-25T15:48:09.000Z",
+        "display_text_range": [
+          11,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:48:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125617545273303510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2029058441290104835",
+              "start": 0,
+              "username": "shizuluka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125617545273303510",
+        "in_reply_to_user_id": "2029058441290104835",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125492610743849425",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shizuluka 其实我觉得真的没什么…可能我习惯被家长抛弃了以至于我感觉问家长要这么大一笔钱都是自己不配，当然我也没和家长提出要srs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029058441290104835",
+        "conversation_id": "2125492610743849425",
+        "created_at": "2026-11-25T07:31:42.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:31:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125492610743849425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qiyunVirtue/st…",
+              "end": 130,
+              "expanded_url": "https://twitter.com/qiyunVirtue/status/2125455721991151900",
+              "start": 107,
+              "url": "https://t.co/Ml0UwpaRzR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125492610743849425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1325,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125455721991151900",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不是什么情况呀，我看po主这段文字会对她的父亲感到恶心。已经完成RLE的女高中生想在国内SRS，家长只需要口头表明同意态度就行，没有谈条件的理由。但是又要求帖主顶着GD在高考考到上985的分数，又一分不出一分不借 https://t.co/Ml0UwpaRzR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125617545273303510",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2302,
+          "following_count": 1247,
+          "like_count": 4265,
+          "listed_count": 1,
+          "media_count": 843,
+          "tweet_count": 6176
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T04:56:52.000Z",
+        "description": "満身創痍メイデン／174cm 60kg／🍥26.11.11",
+        "id": "2029058441290104835",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125587814696018324",
+        "name": "神楽坂 静流🍁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029058441290104835/1795276139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124256136736182272/HuyYT5fE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 129,
+          "like_count": 190,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "shizuluka",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

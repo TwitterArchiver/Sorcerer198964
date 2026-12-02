@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2110620882335060288",
+    "created_at": "2026-10-15T06:36:46.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T07:36:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110620882335060288"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AacerF59616/st…",
+          "end": 71,
+          "expanded_url": "https://twitter.com/AacerF59616/status/2110415451612393850",
+          "start": 48,
+          "url": "https://t.co/KF0kf34He2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110620882335060288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110415451612393850",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "基本不可能有哪个学校体检会查这个，除非军校\n然而军校真的会保密做的如此之差吗，还能让学生发推？ https://t.co/KF0kf34He2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2110620882335060288",
+        "created_at": "2026-10-15T06:36:46.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T07:36:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110620882335060288"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AacerF59616/st…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/AacerF59616/status/2110415451612393850",
+              "start": 48,
+              "url": "https://t.co/KF0kf34He2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110620882335060288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110415451612393850",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "基本不可能有哪个学校体检会查这个，除非军校\n然而军校真的会保密做的如此之差吗，还能让学生发推？ https://t.co/KF0kf34He2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2110415451612393850",
+        "created_at": "2026-10-14T17:00:27.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:00:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110415451612393850"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110415451612393850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "目前大部分实验室对男性雌二醇设定的参考上限在 40 pg/mL 左右，超标 30 到 40 倍就是 1200 到 1600 pg/mL，换算过来也就是 1.2 到 1.6 μg/L。我们可以拿个最基础的静态模型算算这对应多少药量。\n\n一个 70 kg 的成年人，全血容量按体重的 7.5% 算大概是 5.25 L，扣掉 45% 的红细胞压积，实际用来化验的血浆容积差不多是 3 L。拿这 3 L 血浆乘以 1.2 到 1.6 μg/L 的浓度，抽血时停留在全身血浆里的纯雌二醇总量其实只有 3.6 到 4.8 微克。如果顺着这个血浆总量，直接套用社区里常见的吸收率，再算上戊酸雌二醇比纯雌二醇重了约 1.31 倍的分子量差值去反推\n\n含服补佳乐按 6% 吸收率算，3.6 到 4.8 微克除以 6% 再乘以 1.31，填满这 3 L 血浆理论上只需要 78.5 到 105 微克的戊酸雌二醇，而市售补佳乐一片是 1 毫克，这连一片药的十分之一都不到。\n\n要是换用 0.06% 浓度的爱思妥凝胶，每克含 600 微克纯雌二醇，直接按 10% 的透皮吸收率除以 3.6 到 4.8 微克，对应只要 36 到 48 微克雌二醇，折合凝胶才 0.06 到 0.08 克，挤出来比黄豆粒还小。\n\n至于戊酸雌二醇针剂，按理论完全吸收乘上 1.31 的分子差，血管里的瞬时滞留量更是只有 4.7 到 6.3 微克。\n\n但这只是把血管当成一个不代谢也不扩散的死水箱算出来的，真实的人体并不是死水箱，雌二醇是强脂溶性激素，进血液后会迅速往全身脂肪和组织里钻，它在人体的表观分布容积高达 56 到 140 L，是血浆体积的几十倍，同时肝脏还在不停地高速代谢清除，半衰期只有一两个小时。平时正常含服一片补佳乐或者涂几泵凝胶，血药浓度最高峰也就一两百 pg/mL，几小时就掉下去了，日常稳态下根本不可能维持在一千多。\n\n那现实中抽血到底有没有可能撞上这个数值基本只有两种特殊情况，要么是刚打完高剂量的雌针，油剂在肌肉里释放并在血液水解的尖峰刚好出现在注射后两三天，这时候去抽血确实可能测出 1200 到 1800 pg/mL 的短时峰值；要么就是涂爱思妥凝胶的时候抹在了前臂，或者手没洗干净就去同侧手臂抽血，针头扎破皮肤时把表面残留的凝胶带进了试管，直接污染样本测出几千上万的假性高值。\n\n所以哪怕真测出这个数，也往往是撞上了针剂释放峰或者样本污染，根本不能靠一次抽血去反推日常用量，更没法直接扣个滥用药物的帽子。\n\n最扯淡的地方还不是那个数值本身，而是高校体检抽血查出雌激素并被约谈这套流程。随便去翻翻国内各大高校的公开体检通知就知道，学校集体体检抽血基本只查转氨酶和血常规，目的是筛查传染病和严重肝肾问题。\n\n性激素六项自费随随便便都要两三百块，哪个学校会大发慈悲花这笔预算给全院学生普查雌二醇？就算学生自己去医院自费查了激素，医院怎么可能把非危急值的性激素化验单跨界抄送给学校，辅导员又拿什么条例去约谈一个内分泌指标异常的成年学生？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1968,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "目前大部分实验室对男性雌二醇设定的参考上限在 40 pg/mL 左右，超标 30 到 40 倍就是 1200 到 1600 pg/mL，换算过来也就是 1.2 到 1.6 μg/L。我们可以拿个最基础的静态模型算算这对应多少药量。\n\n一个 70 kg 的成年人，全血容量按体重的 7.5% 算大概是 5.25 L，扣掉 45%"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2110620882335060288",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1770,
+          "following_count": 1177,
+          "like_count": 3449,
+          "listed_count": 3,
+          "media_count": 702,
+          "tweet_count": 4921
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110617563092963352",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3571,
+          "following_count": 1071,
+          "like_count": 8321,
+          "listed_count": 1,
+          "media_count": 777,
+          "tweet_count": 4101
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

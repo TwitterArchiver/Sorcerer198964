@@ -1,0 +1,598 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115109733891796992"
+      ],
+      "media_source_tweet_id": [
+        "2115109753533681714"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Types of sports, like soccer and basketball",
+          "id": "11",
+          "name": "Sport"
+        },
+        "entity": {
+          "id": "733756536430809088",
+          "name": "Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A sports team organization, like Arsenal and the Boston Celtics",
+          "id": "12",
+          "name": "Sports Team"
+        },
+        "entity": {
+          "id": "731226231832633344",
+          "name": "France"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "731226231832633344",
+          "name": "France"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "733756536430809088",
+          "name": "Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "National Soccer Teams",
+          "id": "1100397500890996736",
+          "name": "Men's national soccer teams"
+        }
+      }
+    ],
+    "conversation_id": "2115263721518096833",
+    "created_at": "2026-10-28T02:05:45.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T03:05:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115263721518096833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1503710468766056453",
+          "start": 3,
+          "username": "Monkey_d_link"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nMyrSIQycZ",
+          "end": 104,
+          "expanded_url": "https://x.com/Monkey_d_link/status/2115109753533681714/video/1",
+          "media_key": "13_2115109733891796992",
+          "start": 81,
+          "url": "https://t.co/nMyrSIQycZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115263721518096833",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "13_2115109733891796992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 493
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115109753533681714",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Monkey_d_link: La Chine découvrant en 2026 la liberté d'expression en France https://t.co/nMyrSIQycZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9775,
+        "height": 720,
+        "media_key": "13_2115109733891796992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115109733891796992/img/AVwi2pPDHN-le8J2.jpg",
+        "public_metrics": {
+          "view_count": 47000
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115109733891796992/vid/avc1/282x270/cgfdtPtfiJy2gcYt.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115109733891796992/vid/avc1/376x360/lqCOyRmgpIP77mxI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115109733891796992/vid/avc1/752x720/a5bl_oidts1y-Dqx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115109733891796992/pl/fmfENnuzh5i7WzuK.m3u8"
+          }
+        ],
+        "width": 752
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115109733891796992"
+          ],
+          "media_source_tweet_id": [
+            "2115109753533681714"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226231832633344",
+              "name": "France"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226231832633344",
+              "name": "France"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "National Soccer Teams",
+              "id": "1100397500890996736",
+              "name": "Men's national soccer teams"
+            }
+          }
+        ],
+        "conversation_id": "2115263721518096833",
+        "created_at": "2026-10-28T02:05:45.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:05:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115263721518096833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1503710468766056453",
+              "start": 3,
+              "username": "Monkey_d_link"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nMyrSIQycZ",
+              "end": 104,
+              "expanded_url": "https://x.com/Monkey_d_link/status/2115109753533681714/video/1",
+              "media_key": "13_2115109733891796992",
+              "start": 81,
+              "url": "https://t.co/nMyrSIQycZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115263721518096833",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2115109733891796992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 493
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115109753533681714",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Monkey_d_link: La Chine découvrant en 2026 la liberté d'expression en France https://t.co/nMyrSIQycZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115109733891796992"
+          ]
+        },
+        "author_id": "1503710468766056453",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226231832633344",
+              "name": "France"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226231832633344",
+              "name": "France"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "National Soccer Teams",
+              "id": "1100397500890996736",
+              "name": "Men's national soccer teams"
+            }
+          }
+        ],
+        "conversation_id": "2115109753533681714",
+        "created_at": "2026-10-27T15:53:56.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:53:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115109753533681714"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nMyrSIQycZ",
+              "end": 85,
+              "expanded_url": "https://x.com/Monkey_d_link/status/2115109753533681714/video/1",
+              "media_key": "13_2115109733891796992",
+              "start": 62,
+              "url": "https://t.co/nMyrSIQycZ"
+            },
+            {
+              "display_url": "x.com/Nnnxq3j/status…",
+              "end": 109,
+              "expanded_url": "https://twitter.com/Nnnxq3j/status/2114959365006598188",
+              "start": 86,
+              "url": "https://t.co/dZQxVRjBxu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115109753533681714",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2115109733891796992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 313,
+          "impression_count": 85129,
+          "like_count": 8434,
+          "quote_count": 12,
+          "reply_count": 46,
+          "retweet_count": 493
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114959365006598188",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "La Chine découvrant en 2026 la liberté d'expression en France https://t.co/nMyrSIQycZ https://t.co/dZQxVRjBxu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2115263721518096833",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1873,
+          "following_count": 1189,
+          "like_count": 3603,
+          "listed_count": 2,
+          "media_count": 729,
+          "tweet_count": 5142
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-15T12:31:59.000Z",
+        "description": "𝘈 𝘔𝘢𝘯'𝘴 𝘋𝘳𝘦𝘢𝘮𝘴 𝘞𝘪𝘭𝘭 𝘕𝘦𝘷𝘦𝘳𝘴 𝘋𝘪𝘦 !! 🏴‍☠️🏴‍☠️🏴‍☠️\nFier OX ✊\n🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁🥁",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@oxdlink?si=tH…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@oxdlink?si=tH_zFGU7pfJ9pTqt",
+                "start": 0,
+                "url": "https://t.co/8XrVxscfTi"
+              }
+            ]
+          }
+        },
+        "id": "1503710468766056453",
+        "is_identity_verified": false,
+        "location": "Lune 🌑",
+        "most_recent_tweet_id": "2115249260002234738",
+        "name": "🥁🥁🥁O̶X̶ 𝗗. 𝗟𝗜𝗡𝗞 🥁🥁🥁",
+        "pinned_tweet_id": "2028147851193180308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503710468766056453/1738358688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937625423149457408/J7bw2xXr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 699,
+          "following_count": 893,
+          "like_count": 220108,
+          "listed_count": 2,
+          "media_count": 1584,
+          "tweet_count": 27281
+        },
+        "url": "https://t.co/8XrVxscfTi",
+        "username": "Monkey_d_link",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

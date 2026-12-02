@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122948335179051008",
+        "3_2122948335174815744",
+        "3_2122948335149690881"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2122948361548644479",
+    "created_at": "2026-11-18T07:01:46.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T08:01:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122948361548644479"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cGBMOJ0cpy",
+          "end": 162,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/1",
+          "media_key": "3_2122948335179051008",
+          "start": 139,
+          "url": "https://t.co/cGBMOJ0cpy"
+        },
+        {
+          "display_url": "pic.x.com/cGBMOJ0cpy",
+          "end": 162,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/2",
+          "media_key": "3_2122948335174815744",
+          "start": 139,
+          "url": "https://t.co/cGBMOJ0cpy"
+        },
+        {
+          "display_url": "pic.x.com/cGBMOJ0cpy",
+          "end": 162,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/3",
+          "media_key": "3_2122948335149690881",
+          "start": 139,
+          "url": "https://t.co/cGBMOJ0cpy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122948361548644479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122948335179051008"
+      },
+      {
+        "media_key": "3_2122948335174815744"
+      },
+      {
+        "media_key": "3_2122948335149690881"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "埃塞俄比亚菜\n英吉拉就是有点酸味的发酵饼，比较湿润，配合一些沙拉或者肉类很不错\n火焰烤牛肉肉质紧致但是不柴，很香很好吃，也没有很浓的香料味\n共同特点就是分量不大而且价格高，毕竟是全国唯二的埃塞菜，如果尝鲜也仅是可以考虑，毕竟便宜好吃的非洲菜在广州有很多，埃塞菜多一个英吉拉而已 https://t.co/cGBMOJ0cpy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2122948335179051008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXY6Q1LasAArFPn.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122948335174815744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXY6Q1KaEAAWqLm.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122948335149690881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXY6Q1EasAER1B7.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122948335179051008",
+            "3_2122948335174815744",
+            "3_2122948335149690881"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122948361548644479",
+        "created_at": "2026-11-18T07:01:46.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:01:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122948361548644479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cGBMOJ0cpy",
+              "end": 162,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/1",
+              "media_key": "3_2122948335179051008",
+              "start": 139,
+              "url": "https://t.co/cGBMOJ0cpy"
+            },
+            {
+              "display_url": "pic.x.com/cGBMOJ0cpy",
+              "end": 162,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/2",
+              "media_key": "3_2122948335174815744",
+              "start": 139,
+              "url": "https://t.co/cGBMOJ0cpy"
+            },
+            {
+              "display_url": "pic.x.com/cGBMOJ0cpy",
+              "end": 162,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2122948361548644479/photo/3",
+              "media_key": "3_2122948335149690881",
+              "start": 139,
+              "url": "https://t.co/cGBMOJ0cpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122948361548644479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122948335179051008"
+          },
+          {
+            "media_key": "3_2122948335174815744"
+          },
+          {
+            "media_key": "3_2122948335149690881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "埃塞俄比亚菜\n英吉拉就是有点酸味的发酵饼，比较湿润，配合一些沙拉或者肉类很不错\n火焰烤牛肉肉质紧致但是不柴，很香很好吃，也没有很浓的香料味\n共同特点就是分量不大而且价格高，毕竟是全国唯二的埃塞菜，如果尝鲜也仅是可以考虑，毕竟便宜好吃的非洲菜在广州有很多，埃塞菜多一个英吉拉而已 https://t.co/cGBMOJ0cpy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2122948361548644479",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2262,
+          "following_count": 1238,
+          "like_count": 4004,
+          "listed_count": 1,
+          "media_count": 796,
+          "tweet_count": 5643
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

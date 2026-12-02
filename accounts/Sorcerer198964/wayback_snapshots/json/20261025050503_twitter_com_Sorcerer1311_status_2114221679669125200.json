@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2114092265010536926",
+    "created_at": "2026-10-25T05:05:03.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:05:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114221679669125200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1070472947402444800",
+          "start": 0,
+          "username": "6thZSAM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114221679669125200",
+    "in_reply_to_user_id": "1070472947402444800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114092265010536926",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@6thZSAM 居然会被查验诶？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114092254474481664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVbDtFpbMAAmBI3.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2114092254470230016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVbDtFoaUAANa_b.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2114092265010536926",
+        "created_at": "2026-10-25T05:05:03.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114221679669125200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1070472947402444800",
+              "start": 0,
+              "username": "6thZSAM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114221679669125200",
+        "in_reply_to_user_id": "1070472947402444800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114092265010536926",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@6thZSAM 居然会被查验诶？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114092254474481664",
+            "3_2114092254470230016"
+          ]
+        },
+        "author_id": "1070472947402444800",
+        "conversation_id": "2114092265010536926",
+        "created_at": "2026-10-24T20:30:48.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T21:30:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114092265010536926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Io7V3vW44r",
+              "end": 177,
+              "expanded_url": "https://x.com/6thZSAM/status/2114092265010536926/photo/1",
+              "media_key": "3_2114092254474481664",
+              "start": 154,
+              "url": "https://t.co/Io7V3vW44r"
+            },
+            {
+              "display_url": "pic.x.com/Io7V3vW44r",
+              "end": 177,
+              "expanded_url": "https://x.com/6thZSAM/status/2114092265010536926/photo/1",
+              "media_key": "3_2114092254470230016",
+              "start": 154,
+              "url": "https://t.co/Io7V3vW44r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114092265010536926",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114092254474481664"
+          },
+          {
+            "media_key": "3_2114092254470230016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1315,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回国度假被西九龙站的海关开包问这是什么药\n虽然现在想想直接说是HRT用的雌二醇就可以了，但是当下boymode的我还是支支吾吾的不知道该怎么回答，最后是一位海关小姐姐用手机上的豆包拍了一张拿去翻译完才放我走的😢\n果然想要克服自己内心深处的internalized transphobia还有很长的路要走呢… https://t.co/Io7V3vW44r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2114221679669125200",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1858,
+          "following_count": 1185,
+          "like_count": 3565,
+          "listed_count": 2,
+          "media_count": 716,
+          "tweet_count": 5104
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-06T00:20:13.000Z",
+        "description": "Nurse | Immigrant | Queer | INFP\nThey/them",
+        "id": "1070472947402444800",
+        "is_identity_verified": false,
+        "location": "Cleveland, OH",
+        "most_recent_tweet_id": "2114106161662402646",
+        "name": "Ting",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1070472947402444800/1544827065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596919522526519297/MPg04YPy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 77,
+          "like_count": 462,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 118
+        },
+        "url": "",
+        "username": "6thZSAM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

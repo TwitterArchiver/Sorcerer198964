@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123568319127335422",
+    "created_at": "2026-11-20T05:46:46.000Z",
+    "display_text_range": [
+      26,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T06:46:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123654262647562423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2024129874894745600",
+          "start": 0,
+          "username": "Estradiol_mtf"
+        },
+        {
+          "end": 25,
+          "id": "2088873256132751360",
+          "start": 15,
+          "username": "mtfxynmtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123654262647562423",
+    "in_reply_to_user_id": "2024129874894745600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123653576555745429",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Estradiol_mtf @mtfxynmtf 埋包而已说这么复杂…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123568319127335422",
+        "created_at": "2026-11-20T05:46:46.000Z",
+        "display_text_range": [
+          26,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:46:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123654262647562423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2024129874894745600",
+              "start": 0,
+              "username": "Estradiol_mtf"
+            },
+            {
+              "end": 25,
+              "id": "2088873256132751360",
+              "start": 15,
+              "username": "mtfxynmtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123654262647562423",
+        "in_reply_to_user_id": "2024129874894745600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123653576555745429",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Estradiol_mtf @mtfxynmtf 埋包而已说这么复杂…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024129874894745600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "GPS & Maps",
+              "id": "1037076248877395968",
+              "name": "GPS and maps"
+            }
+          }
+        ],
+        "conversation_id": "2123568319127335422",
+        "created_at": "2026-11-20T05:44:02.000Z",
+        "display_text_range": [
+          25,
+          229
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:44:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123653576555745429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 24,
+              "id": "2088873256132751360",
+              "start": 14,
+              "username": "mtfxynmtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123653576555745429",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123652191286399010",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 @mtfxynmtf 死信投递（比如山上水泥管 郊区无人房子里的某个地方）然后使用F2F/其他加密软件比如RetroShare交流后把图片发给我只需要有原图我EXIF就能找到GPS举例里面就会有\nGPS Latitude                    : xx deg xx' xx.xx\" N\nGPS Longitude                   : xxx deg xx' xx.xx\" E\n我根本不需要泄漏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123654262647562423",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2274,
+          "following_count": 1231,
+          "like_count": 4070,
+          "listed_count": 1,
+          "media_count": 813,
+          "tweet_count": 5943
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T14:32:34.000Z",
+        "description": "Buy Me an HRT\nxmr:89icACTLYwd4AB2r5r7idKiAFQYkrS1tYV3HiyBDEeCjR6yB55k3C9hcUjvpiJcaPrU9DPKF6KWetBi1mqKKvuo7R6nUzye\nHRT网站后端开发者坚持开发ing.励志想要到达3k用户并且获得人生第一笔3kUSD BTC",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 23,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion/",
+                "start": 0,
+                "url": "https://t.co/wjsG7APgzZ"
+              }
+            ]
+          }
+        },
+        "id": "2024129874894745600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123654074222653896",
+        "name": "おにぎり🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2121062244750626818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024129874894745600/1789250214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105176291893026816/4bl66eg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 52,
+          "like_count": 4,
+          "listed_count": 2,
+          "media_count": 228,
+          "tweet_count": 1251
+        },
+        "url": "https://t.co/wjsG7APgzZ",
+        "username": "Estradiol_mtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 |",
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2123631792410513555",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2120471817085395304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 887,
+          "following_count": 23,
+          "like_count": 15,
+          "listed_count": 2,
+          "media_count": 36,
+          "tweet_count": 490
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

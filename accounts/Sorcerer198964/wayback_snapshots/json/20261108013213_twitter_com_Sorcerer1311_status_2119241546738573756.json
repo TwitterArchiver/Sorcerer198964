@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2119185704672727424",
+    "created_at": "2026-11-08T01:32:13.000Z",
+    "display_text_range": [
+      19,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T02:32:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119241546738573756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1754494415152766976",
+          "start": 0,
+          "username": "naginagi"
+        },
+        {
+          "end": 18,
+          "id": "2086258214631591936",
+          "start": 10,
+          "username": "netxfer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119241546738573756",
+    "in_reply_to_user_id": "1754494415152766976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119185704672727424",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naginagi @netxfer 哇哇这么多人羡慕哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2119185694069493760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjcKSwaEAA-q6l.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2119185693868171264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjcKSAaIAAHO9B.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2119185704672727424",
+        "created_at": "2026-11-08T01:32:13.000Z",
+        "display_text_range": [
+          19,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T02:32:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119241546738573756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            },
+            {
+              "end": 18,
+              "id": "2086258214631591936",
+              "start": 10,
+              "username": "netxfer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119241546738573756",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119185704672727424",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi @netxfer 哇哇这么多人羡慕哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119185694069493760",
+            "3_2119185693868171264"
+          ]
+        },
+        "author_id": "1754494415152766976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2119185704672727424",
+        "created_at": "2026-11-07T21:50:19.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T22:50:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119185704672727424"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 48,
+              "id": "2086258214631591936",
+              "start": 40,
+              "username": "netxfer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a0ZFwV0xFR",
+              "end": 135,
+              "expanded_url": "https://x.com/naginagi/status/2119185704672727424/photo/1",
+              "media_key": "3_2119185694069493760",
+              "start": 112,
+              "url": "https://t.co/a0ZFwV0xFR"
+            },
+            {
+              "display_url": "pic.x.com/a0ZFwV0xFR",
+              "end": 135,
+              "expanded_url": "https://x.com/naginagi/status/2119185704672727424/photo/1",
+              "media_key": "3_2119185693868171264",
+              "start": 112,
+              "url": "https://t.co/a0ZFwV0xFR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119185704672727424",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119185694069493760"
+          },
+          {
+            "media_key": "3_2119185693868171264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 383,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Nagi今天吃什么\n\n嗯依旧台湾食堂 依旧乱拼饭\n虽然但是乱拼饭是真的好吃\n感谢@netxfer 出资的一桌好菜\n第一次在这家店吃到海蛎🦪\n真的好鲜\n可惜了沐桃不能说话，没办法跟我cosplay一日父子\n哎可惜没吃到小帅哥 https://t.co/a0ZFwV0xFR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2119241546738573756",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2158,
+          "following_count": 1217,
+          "like_count": 3788,
+          "listed_count": 1,
+          "media_count": 768,
+          "tweet_count": 5426
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "“只剩最后一次？”\n“是。”\n“你刚才说过，理论上可以无限重复。”\n“理论上。”\n“实际呢？”\n“锚已经开始失效。每一次回退，都会在因果结构里留下微小的误差。”\n“误差会累积？”\n“是。”\n“超过极限会怎样？”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2119237919248679356",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6336,
+          "following_count": 2271,
+          "like_count": 35219,
+          "listed_count": 9,
+          "media_count": 3327,
+          "tweet_count": 30703
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "C++程序员，1986.11生于西安鄠邑，2013.10起暂居上海张江，172cm、70kg，性别认同女，性取向无，HRT始于2026.8.26。MtX or MtF？当下尚不明确。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLwr4k"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2119168547465433214",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 262,
+          "like_count": 9137,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 1238
+        },
+        "url": "https://t.co/IoGIfLwr4k",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123141950375068002",
+    "created_at": "2026-11-18T22:49:36.000Z",
+    "display_text_range": [
+      19,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T23:49:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123186891701035075"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2063274200081760256",
+          "start": 0,
+          "username": "hyewwe"
+        },
+        {
+          "end": 18,
+          "id": "2110208760387870720",
+          "start": 8,
+          "username": "zaitianyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123186891701035075",
+    "in_reply_to_user_id": "2063274200081760256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123185199223828828",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hyewwe @zaitianyu 这有什么关联性？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123141950375068002",
+        "created_at": "2026-11-18T22:49:36.000Z",
+        "display_text_range": [
+          19,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:49:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123186891701035075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2063274200081760256",
+              "start": 0,
+              "username": "hyewwe"
+            },
+            {
+              "end": 18,
+              "id": "2110208760387870720",
+              "start": 8,
+              "username": "zaitianyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123186891701035075",
+        "in_reply_to_user_id": "2063274200081760256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123185199223828828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyewwe @zaitianyu 这有什么关联性？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063274200081760256",
+        "conversation_id": "2123141950375068002",
+        "created_at": "2026-11-18T22:42:53.000Z",
+        "display_text_range": [
+          25,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:42:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123185199223828828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 24,
+              "id": "2110208760387870720",
+              "start": 14,
+              "username": "zaitianyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123185199223828828",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123184549295489177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 @zaitianyu 把糖商曝光以后，京东pdd等平台的国补你觉得会怎么样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123186891701035075",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2271,
+          "following_count": 1236,
+          "like_count": 4039,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5796
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T15:03:25.000Z",
+        "description": "出廠2009.04.08｜泛浪漫半浪漫無性戀｜HRT2026.3.21｜喜歡讀書，天文學，心理學，語言｜ODD，中度抑鬱｜166cm  45kg｜TF｜\n最可愛的妹妹 @Atatataqwq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 84,
+                "username": "Atatataqwq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hyewwe1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hyewwe1",
+                "start": 0,
+                "url": "https://t.co/zeRVskQtWu"
+              }
+            ]
+          }
+        },
+        "id": "2063274200081760256",
+        "is_identity_verified": false,
+        "location": "想知道吗？是佛山哦",
+        "most_recent_tweet_id": "2123185460226695606",
+        "name": "美孚片藥🍥",
+        "pinned_tweet_id": "2121069481883541820",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063274200081760256/1781860547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063430003107540992/yL4JRShE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 575,
+          "like_count": 9403,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 851
+        },
+        "url": "https://t.co/zeRVskQtWu",
+        "username": "hyewwe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T03:20:32.000Z",
+        "description": "最最喜欢的姐姐！：@Yukiho_910\n最想守护的宝宝！：@KillDie002ricee\n最不希望她伤心的姐姐！：@xichen114（姐姐要笑起来呀～阳光的姐姐最可爱了哦！）\n友跨～不含糖，但愿所有人都能守护心中所有……我爱着大家！欢迎互fo！！\n见到同类就关注ing～",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "Yukiho_910"
+              },
+              {
+                "end": 46,
+                "start": 30,
+                "username": "KillDie002ricee"
+              },
+              {
+                "end": 69,
+                "start": 59,
+                "username": "xichen114"
+              }
+            ]
+          }
+        },
+        "id": "2110208760387870720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123144943875322322",
+        "name": "zaitianyu🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110209224349229056/5PwNSvxn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 178,
+          "like_count": 1010,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "zaitianyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

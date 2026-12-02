@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120541295219273729",
+        "3_2120541302173405184"
+      ],
+      "media_source_tweet_id": [
+        "2120541306904600678",
+        "2120541306904600678"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "conversation_id": "2120541994581909992",
+    "created_at": "2026-11-11T15:39:43.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T16:39:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120541994581909992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1013526829",
+          "start": 3,
+          "username": "TGbabycost"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/F5XKGOTrjQ",
+          "end": 64,
+          "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+          "media_key": "3_2120541295219273729",
+          "start": 41,
+          "url": "https://t.co/F5XKGOTrjQ"
+        },
+        {
+          "display_url": "pic.x.com/F5XKGOTrjQ",
+          "end": 64,
+          "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+          "media_key": "3_2120541302173405184",
+          "start": 41,
+          "url": "https://t.co/F5XKGOTrjQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120541994581909992",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120541295219273729"
+      },
+      {
+        "media_key": "3_2120541302173405184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120541306904600678",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TGbabycost: 对于中华民族伟大复兴的禁毒事业，我只能做到这里了 https://t.co/F5XKGOTrjQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1900,
+        "media_key": "3_2120541295219273729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2tEqkXcAEo-Ea.jpg",
+        "width": 1167
+      },
+      {
+        "height": 1905,
+        "media_key": "3_2120541302173405184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2tFEeXEAAp58g.jpg",
+        "width": 1209
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120541295219273729",
+            "3_2120541302173405184"
+          ],
+          "media_source_tweet_id": [
+            "2120541306904600678",
+            "2120541306904600678"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "conversation_id": "2120541994581909992",
+        "created_at": "2026-11-11T15:39:43.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:39:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120541994581909992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1013526829",
+              "start": 3,
+              "username": "TGbabycost"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/F5XKGOTrjQ",
+              "end": 64,
+              "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+              "media_key": "3_2120541295219273729",
+              "start": 41,
+              "url": "https://t.co/F5XKGOTrjQ"
+            },
+            {
+              "display_url": "pic.x.com/F5XKGOTrjQ",
+              "end": 64,
+              "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+              "media_key": "3_2120541302173405184",
+              "start": 41,
+              "url": "https://t.co/F5XKGOTrjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120541994581909992",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120541295219273729"
+          },
+          {
+            "media_key": "3_2120541302173405184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120541306904600678",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TGbabycost: 对于中华民族伟大复兴的禁毒事业，我只能做到这里了 https://t.co/F5XKGOTrjQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120541295219273729",
+            "3_2120541302173405184"
+          ]
+        },
+        "author_id": "1013526829",
+        "conversation_id": "2120541306904600678",
+        "created_at": "2026-11-11T15:36:59.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:36:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120541306904600678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F5XKGOTrjQ",
+              "end": 48,
+              "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+              "media_key": "3_2120541295219273729",
+              "start": 25,
+              "url": "https://t.co/F5XKGOTrjQ"
+            },
+            {
+              "display_url": "pic.x.com/F5XKGOTrjQ",
+              "end": 48,
+              "expanded_url": "https://x.com/TGbabycost/status/2120541306904600678/photo/1",
+              "media_key": "3_2120541302173405184",
+              "start": 25,
+              "url": "https://t.co/F5XKGOTrjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120541306904600678",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120541295219273729"
+          },
+          {
+            "media_key": "3_2120541302173405184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "对于中华民族伟大复兴的禁毒事业，我只能做到这里了 https://t.co/F5XKGOTrjQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2120541994581909992",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2191,
+          "following_count": 1222,
+          "like_count": 3888,
+          "listed_count": 1,
+          "media_count": 783,
+          "tweet_count": 5542
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "兴趣使然的老鼠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/j7tqvkqer",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/j7tqvkqer",
+                "start": 0,
+                "url": "https://t.co/an8ErEPxQr"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "难民营",
+        "most_recent_tweet_id": "2120541843146285143",
+        "name": "裴仕璇",
+        "pinned_tweet_id": "2120140134234333194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1790689310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115089798972997632/oHUt5duJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 113,
+          "like_count": 215,
+          "listed_count": 2,
+          "media_count": 463,
+          "tweet_count": 42430
+        },
+        "url": "https://t.co/an8ErEPxQr",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

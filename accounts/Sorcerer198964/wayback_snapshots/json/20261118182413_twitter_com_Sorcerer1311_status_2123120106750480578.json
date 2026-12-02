@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123118222266507370",
+    "created_at": "2026-11-18T18:24:13.000Z",
+    "display_text_range": [
+      11,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T19:24:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123120106750480578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1851253052243865600",
+          "start": 0,
+          "username": "pronsi114"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123120106750480578",
+    "in_reply_to_user_id": "1851253052243865600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123119558970273860",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pronsi114 我不用claude…\n原来是浪友，那大方耍起，在图纸这方面我们的意见很一致啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123118222266507370",
+        "created_at": "2026-11-18T18:24:13.000Z",
+        "display_text_range": [
+          11,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T19:24:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123120106750480578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1851253052243865600",
+              "start": 0,
+              "username": "pronsi114"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123120106750480578",
+        "in_reply_to_user_id": "1851253052243865600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123119558970273860",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pronsi114 我不用claude…\n原来是浪友，那大方耍起，在图纸这方面我们的意见很一致啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1851253052243865600",
+        "conversation_id": "2123118222266507370",
+        "created_at": "2026-11-18T18:22:03.000Z",
+        "display_text_range": [
+          14,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T19:22:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123119558970273860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123119558970273860",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123118680171290714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 你是不是违法使用vpn用了gpt？哪怕没有，你作为中国人是不是违规使用claude，你作为酯钠珠不应该染指文明世界的精英ai懂吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123120106750480578",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2271,
+          "following_count": 1238,
+          "like_count": 4015,
+          "listed_count": 1,
+          "media_count": 801,
+          "tweet_count": 5730
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-29T13:21:47.000Z",
+        "description": "陆峥刘娜梦女",
+        "id": "1851253052243865600",
+        "is_identity_verified": false,
+        "location": "陆峥的鸡巴",
+        "most_recent_tweet_id": "2123119558970273860",
+        "name": "pronsi",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1851255555177730049/3LlrtXw6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 451,
+          "following_count": 2089,
+          "like_count": 67507,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 3565
+        },
+        "url": "",
+        "username": "pronsi114",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

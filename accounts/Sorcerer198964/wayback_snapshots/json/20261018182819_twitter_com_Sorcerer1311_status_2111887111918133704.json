@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2111792443947651209",
+    "created_at": "2026-10-18T18:28:19.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T19:28:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111887111918133704"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1843618783937937408",
+          "start": 0,
+          "username": "IllusoryKyoka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111887111918133704",
+    "in_reply_to_user_id": "1843618783937937408",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111792443947651209",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IllusoryKyoka 吃真好"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2111792428617543680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6YBmsbsAADQIE.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111792433495412740",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6YB43aEAQwlkk.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2111792431947829248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6YBzGb0AACoGl.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111792438453161984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6YCLVbUAAY0Xz.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2111792443947651209",
+        "created_at": "2026-10-18T18:28:19.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111887111918133704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1843618783937937408",
+              "start": 0,
+              "username": "IllusoryKyoka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111887111918133704",
+        "in_reply_to_user_id": "1843618783937937408",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111792443947651209",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IllusoryKyoka 吃真好"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111792428617543680",
+            "3_2111792433495412740",
+            "3_2111792431947829248",
+            "3_2111792438453161984"
+          ]
+        },
+        "author_id": "1843618783937937408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111792443947651209",
+        "created_at": "2026-10-18T12:12:08.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:12:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111792443947651209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GbWOFtS6Gu",
+              "end": 69,
+              "expanded_url": "https://x.com/IllusoryKyoka/status/2111792443947651209/photo/1",
+              "media_key": "3_2111792428617543680",
+              "start": 46,
+              "url": "https://t.co/GbWOFtS6Gu"
+            },
+            {
+              "display_url": "pic.x.com/GbWOFtS6Gu",
+              "end": 69,
+              "expanded_url": "https://x.com/IllusoryKyoka/status/2111792443947651209/photo/1",
+              "media_key": "3_2111792433495412740",
+              "start": 46,
+              "url": "https://t.co/GbWOFtS6Gu"
+            },
+            {
+              "display_url": "pic.x.com/GbWOFtS6Gu",
+              "end": 69,
+              "expanded_url": "https://x.com/IllusoryKyoka/status/2111792443947651209/photo/1",
+              "media_key": "3_2111792431947829248",
+              "start": 46,
+              "url": "https://t.co/GbWOFtS6Gu"
+            },
+            {
+              "display_url": "pic.x.com/GbWOFtS6Gu",
+              "end": 69,
+              "expanded_url": "https://x.com/IllusoryKyoka/status/2111792443947651209/photo/1",
+              "media_key": "3_2111792438453161984",
+              "start": 46,
+              "url": "https://t.co/GbWOFtS6Gu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111792443947651209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111792428617543680"
+          },
+          {
+            "media_key": "3_2111792433495412740"
+          },
+          {
+            "media_key": "3_2111792431947829248"
+          },
+          {
+            "media_key": "3_2111792438453161984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "鏡姐厨房：花椒拌手撕包菜、无油葱花洋葱煎蛋、冬瓜瘦肉汤、西兰花炒肉、白灼菜心、芝士番茄意面 https://t.co/GbWOFtS6Gu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2111887111918133704",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1840,
+          "following_count": 1179,
+          "like_count": 3502,
+          "listed_count": 2,
+          "media_count": 707,
+          "tweet_count": 4991
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T11:45:55.000Z",
+        "description": "ISFJ-A 坚实守护者🛡️/产地:Canton/深柜/174cm/无证含糖/经济独立/年龄毕业党/车房⭕/原生解绑/HRT:26.2.1/心理健康/不烟不酒/地理-英语-历史-Steam",
+        "id": "1843618783937937408",
+        "is_identity_verified": false,
+        "location": "北海道 小樽市",
+        "most_recent_tweet_id": "2111792443947651209",
+        "name": "鏡花Kyoka🍥",
+        "pinned_tweet_id": "2051355418874781954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843618783937937408/1776883211",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090266982738472960/iaTut6PM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1401,
+          "following_count": 239,
+          "like_count": 67,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 99
+        },
+        "url": "",
+        "username": "IllusoryKyoka",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

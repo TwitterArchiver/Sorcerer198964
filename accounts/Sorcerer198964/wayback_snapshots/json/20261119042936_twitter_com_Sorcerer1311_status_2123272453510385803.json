@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123089488926888394",
+    "created_at": "2026-11-19T04:29:36.000Z",
+    "display_text_range": [
+      20,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:29:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123272453510385803"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1633638115918352385",
+          "start": 0,
+          "username": "amsonia17"
+        },
+        {
+          "end": 19,
+          "id": "1070472947402444800",
+          "start": 11,
+          "username": "6thZSAM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123272453510385803",
+    "in_reply_to_user_id": "1633638115918352385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123271440481108208",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@amsonia17 @6thZSAM 应该说大部分不如社群资源加上自己对自己负责靠谱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123089488926888394",
+        "created_at": "2026-11-19T04:29:36.000Z",
+        "display_text_range": [
+          20,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:29:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123272453510385803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1633638115918352385",
+              "start": 0,
+              "username": "amsonia17"
+            },
+            {
+              "end": 19,
+              "id": "1070472947402444800",
+              "start": 11,
+              "username": "6thZSAM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123272453510385803",
+        "in_reply_to_user_id": "1633638115918352385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123271440481108208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@amsonia17 @6thZSAM 应该说大部分不如社群资源加上自己对自己负责靠谱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1633638115918352385",
+        "conversation_id": "2123089488926888394",
+        "created_at": "2026-11-19T04:25:34.000Z",
+        "display_text_range": [
+          23,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:25:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123271440481108208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1070472947402444800",
+              "start": 0,
+              "username": "6thZSAM"
+            },
+            {
+              "end": 22,
+              "id": "2041449281677045760",
+              "start": 9,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123271440481108208",
+        "in_reply_to_user_id": "1070472947402444800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123251104251019454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@6thZSAM @Sorcerer1311 这个嘛，美国有些医生的HRT方案还真没社群靠谱。\n我还见过一个自己是MD的MtF，用EV针剂是两周一次呢，因为她的医生就是那么开的，她自己也没查。我orz……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123272453510385803",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2266,
+          "following_count": 1237,
+          "like_count": 4048,
+          "listed_count": 1,
+          "media_count": 806,
+          "tweet_count": 5875
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T01:17:51.000Z",
+        "description": "🏳️‍⚧️ | 欢迎交流但不希望被过多关注",
+        "id": "1633638115918352385",
+        "is_identity_verified": false,
+        "location": "Boston",
+        "most_recent_tweet_id": "2123271440481108208",
+        "name": "Amsonia",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1636533856491667464/M8TCIerj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 665,
+          "like_count": 27117,
+          "listed_count": 0,
+          "media_count": 235,
+          "tweet_count": 5804
+        },
+        "url": "",
+        "username": "amsonia17",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-06T00:20:13.000Z",
+        "description": "Nurse | Immigrant | Queer\nThey/them",
+        "id": "1070472947402444800",
+        "is_identity_verified": false,
+        "location": "Cleveland, OH",
+        "most_recent_tweet_id": "2123266426731421790",
+        "name": "Ting",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1070472947402444800/1794224623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119757777773965312/1C65BLyN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 85,
+          "like_count": 678,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 234
+        },
+        "url": "",
+        "username": "6thZSAM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2111024388011356393",
+    "created_at": "2026-10-16T09:39:20.000Z",
+    "display_text_range": [
+      23,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:39:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111029216821297237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1171043978201878528",
+          "start": 0,
+          "username": "Claris7070"
+        },
+        {
+          "end": 22,
+          "id": "1295507211599278081",
+          "start": 12,
+          "username": "AZURE_UwU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111029216821297237",
+    "in_reply_to_user_id": "1171043978201878528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111024388011356393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Claris7070 @AZURE_UwU 这是在哪呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2111024377613742080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvdfJvbcAAwL5i.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2111024388011356393",
+        "created_at": "2026-10-16T09:39:20.000Z",
+        "display_text_range": [
+          23,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:39:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111029216821297237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1171043978201878528",
+              "start": 0,
+              "username": "Claris7070"
+            },
+            {
+              "end": 22,
+              "id": "1295507211599278081",
+              "start": 12,
+              "username": "AZURE_UwU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111029216821297237",
+        "in_reply_to_user_id": "1171043978201878528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111024388011356393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Claris7070 @AZURE_UwU 这是在哪呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111024377613742080"
+          ]
+        },
+        "author_id": "1171043978201878528",
+        "conversation_id": "2111024388011356393",
+        "created_at": "2026-10-16T09:20:09.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:20:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111024388011356393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1295507211599278081",
+              "start": 1,
+              "username": "AZURE_UwU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/io8Yk7vm05",
+              "end": 46,
+              "expanded_url": "https://x.com/Claris7070/status/2111024388011356393/photo/1",
+              "media_key": "3_2111024377613742080",
+              "start": 23,
+              "url": "https://t.co/io8Yk7vm05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111024388011356393",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111024377613742080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "被@AZURE_UwU 骑山地车拉爆了www https://t.co/io8Yk7vm05"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2111029216821297237",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1809,
+          "following_count": 1179,
+          "like_count": 3474,
+          "listed_count": 3,
+          "media_count": 705,
+          "tweet_count": 4949
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-09T12:53:49.000Z",
+        "description": "mtf（？）\n可以叫我 绮绫/70  欢迎来戳☺️同类互fo喵",
+        "id": "1171043978201878528",
+        "is_identity_verified": false,
+        "location": "unknown",
+        "most_recent_tweet_id": "2111024388011356393",
+        "name": "Claris🍥",
+        "pinned_tweet_id": "2079267056227438963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171043978201878528/1786718213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920783097185923072/bUJzL9vB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1106,
+          "following_count": 535,
+          "like_count": 1944,
+          "listed_count": 3,
+          "media_count": 259,
+          "tweet_count": 3519
+        },
+        "url": "",
+        "username": "Claris7070",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-17T23:46:16.000Z",
+        "description": "电子信息工程系｜生产日期06😋",
+        "id": "1295507211599278081",
+        "is_identity_verified": false,
+        "location": "你心里🩵",
+        "most_recent_tweet_id": "2111025160035946943",
+        "name": "AZURE 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1295507211599278081/1775725470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104239628719108096/uuLMLGKS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 910,
+          "like_count": 26903,
+          "listed_count": 1,
+          "media_count": 247,
+          "tweet_count": 1856
+        },
+        "url": "",
+        "username": "AZURE_UwU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

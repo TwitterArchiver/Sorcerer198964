@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125770504179265714",
+    "created_at": "2026-11-26T02:07:28.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T03:07:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125773399784059190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2063274200081760256",
+          "start": 0,
+          "username": "hyewwe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125773399784059190",
+    "in_reply_to_user_id": "2063274200081760256",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125773159395627068",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hyewwe 😄"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125770504179265714",
+        "created_at": "2026-11-26T02:07:28.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T03:07:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125773399784059190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2063274200081760256",
+              "start": 0,
+              "username": "hyewwe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125773399784059190",
+        "in_reply_to_user_id": "2063274200081760256",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125773159395627068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyewwe 😄"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063274200081760256",
+        "conversation_id": "2125770504179265714",
+        "created_at": "2026-11-26T02:06:30.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T03:06:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125773159395627068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125773159395627068",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125770504179265714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 真退圈了吗（？）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125773399784059190",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2303,
+          "following_count": 1249,
+          "like_count": 4289,
+          "listed_count": 1,
+          "media_count": 844,
+          "tweet_count": 6220
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T15:03:25.000Z",
+        "description": "出廠2009.04.08｜泛浪漫半浪漫無性戀｜MtX｜HRT2026.3.21｜喜歡讀書，天文學，心理學，語言｜ODD，中度抑鬱｜166cm  45kg｜\n最可愛的妹妹 @Atatataqwq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "Atatataqwq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hyewwe1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hyewwe1",
+                "start": 0,
+                "url": "https://t.co/zeRVskQtWu"
+              }
+            ]
+          }
+        },
+        "id": "2063274200081760256",
+        "is_identity_verified": false,
+        "location": "想知道吗？是佛山哦",
+        "most_recent_tweet_id": "2125773159395627068",
+        "name": "美孚片藥🍥",
+        "pinned_tweet_id": "2123204367041864179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063274200081760256/1781860547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063430003107540992/yL4JRShE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 794,
+          "like_count": 13416,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1043
+        },
+        "url": "https://t.co/zeRVskQtWu",
+        "username": "hyewwe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

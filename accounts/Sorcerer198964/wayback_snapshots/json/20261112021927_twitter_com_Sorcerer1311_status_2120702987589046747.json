@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120702972195926018"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "conversation_id": "2120685053022003692",
+    "created_at": "2026-11-12T02:19:27.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T03:19:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120702987589046747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2085290568486404096",
+          "start": 0,
+          "username": "nuanguangshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G8ADknEyMG",
+          "end": 44,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2120702987589046747/photo/1",
+          "media_key": "3_2120702972195926018",
+          "start": 21,
+          "url": "https://t.co/G8ADknEyMG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120702987589046747",
+    "in_reply_to_user_id": "2085290568486404096",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120702972195926018"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120701263436554571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nuanguangshi 看来是牢了… https://t.co/G8ADknEyMG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120702972195926018",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5AHgPacAI29mm.jpg",
+        "width": 1822
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120702972195926018"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "conversation_id": "2120685053022003692",
+        "created_at": "2026-11-12T02:19:27.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:19:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120702987589046747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2085290568486404096",
+              "start": 0,
+              "username": "nuanguangshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G8ADknEyMG",
+              "end": 44,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2120702987589046747/photo/1",
+              "media_key": "3_2120702972195926018",
+              "start": 21,
+              "url": "https://t.co/G8ADknEyMG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120702987589046747",
+        "in_reply_to_user_id": "2085290568486404096",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120702972195926018"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120701263436554571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nuanguangshi 看来是牢了… https://t.co/G8ADknEyMG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085290568486404096",
+        "conversation_id": "2120685053022003692",
+        "created_at": "2026-11-12T02:12:36.000Z",
+        "display_text_range": [
+          14,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:12:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120701263436554571"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120701263436554571",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120685053022003692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 资本敢罢免黄仁勋简直是反了😡\n黄仁勋大不了就是通共，给境外组织技术研发提供帮助罢了，多大点事。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2120702987589046747",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2193,
+          "following_count": 1224,
+          "like_count": 3891,
+          "listed_count": 1,
+          "media_count": 784,
+          "tweet_count": 5548
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T09:05:40.000Z",
+        "description": "",
+        "id": "2085290568486404096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120701263436554571",
+        "name": "FA暖光室",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085291541082636288/dxEhTWL8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 116,
+          "like_count": 61,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "nuanguangshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

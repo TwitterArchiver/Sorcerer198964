@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125211366416151005",
+    "created_at": "2026-11-25T05:55:13.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:55:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125468327397236883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047476335220793344",
+          "start": 0,
+          "username": "86parsee86"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125468327397236883",
+    "in_reply_to_user_id": "2047476335220793344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125211366416151005",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@86parsee86 草拟"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125211366416151005",
+        "created_at": "2026-11-25T05:55:13.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125468327397236883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047476335220793344",
+              "start": 0,
+              "username": "86parsee86"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125468327397236883",
+        "in_reply_to_user_id": "2047476335220793344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125211366416151005",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@86parsee86 草拟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047476335220793344",
+        "conversation_id": "2125211366416151005",
+        "created_at": "2026-11-24T12:54:08.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:54:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125211366416151005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/isusamu67/stat…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/isusamu67/status/2125030196399214689",
+              "start": 36,
+              "url": "https://t.co/zcgWsm35Sk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125211366416151005",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125030196399214689",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想被草啊🤤好像发情惹🥵\n被男孩子狠狠顶住前列腺，只能哼哼唧唧的🤤…… https://t.co/zcgWsm35Sk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125468327397236883",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2296,
+          "following_count": 1245,
+          "like_count": 4216,
+          "listed_count": 1,
+          "media_count": 838,
+          "tweet_count": 6142
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T00:44:32.000Z",
+        "description": "05.3出厂/mtf/双相/hrt25.8.6/轻微od/还在努力中/chunithm/到处羡慕人的柠檬精/软件在读/什么都不会/想要互fo🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "parseelemonade.cc",
+                "end": 23,
+                "expanded_url": "http://parseelemonade.cc",
+                "start": 0,
+                "url": "https://t.co/zHXhJAqrMv"
+              }
+            ]
+          }
+        },
+        "id": "2047476335220793344",
+        "is_identity_verified": false,
+        "location": "Stockholm, Sweden",
+        "most_recent_tweet_id": "2125211366416151005",
+        "name": "🏳️‍⚧️柠檬香精Parsee🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047476335220793344/1776992391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047477230100779008/io5uiFPc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 40,
+          "like_count": 125,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/zHXhJAqrMv",
+        "username": "86parsee86",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125636979870343246",
+    "created_at": "2026-11-25T17:11:35.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T18:11:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125638541254545534"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1880036832072617984",
+          "start": 0,
+          "username": "2091996981snow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125638541254545534",
+    "in_reply_to_user_id": "1880036832072617984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125636979870343246",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2091996981snow 这酱汁什么味呢？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125636961947832320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_HjgZXUAAKSep.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125636979870343246",
+        "created_at": "2026-11-25T17:11:35.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:11:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125638541254545534"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1880036832072617984",
+              "start": 0,
+              "username": "2091996981snow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125638541254545534",
+        "in_reply_to_user_id": "1880036832072617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125636979870343246",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2091996981snow 这酱汁什么味呢？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125636961947832320"
+          ]
+        },
+        "author_id": "1880036832072617984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125636979870343246",
+        "created_at": "2026-11-25T17:05:23.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125636979870343246"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OahlAGlONh",
+              "end": 127,
+              "expanded_url": "https://x.com/2091996981snow/status/2125636979870343246/photo/1",
+              "media_key": "3_2125636961947832320",
+              "start": 104,
+              "url": "https://t.co/OahlAGlONh"
+            },
+            {
+              "display_url": "x.com/2091996981snow…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/2091996981snow/status/2125580811290185753",
+              "start": 128,
+              "url": "https://t.co/g9AtrhLZLD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125636979870343246",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125636961947832320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 92,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125580811290185753",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "万凯纳酱宽面配炒牛柳 Fettuccine a la Huancaína con Lomo，安第斯地区原住民的秘制酱汁、意大利移民带来的宽面，以及中国移民带来的炒牛柳烹饪方式，三者结合形成的典型秘鲁融合菜。 https://t.co/OahlAGlONh https://t.co/g9AtrhLZLD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125638541254545534",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2303,
+          "following_count": 1247,
+          "like_count": 4282,
+          "listed_count": 1,
+          "media_count": 843,
+          "tweet_count": 6195
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T23:38:23.000Z",
+        "description": "数字游民｜率尔操觚｜定居玻利维亚🇧🇴｜\n大学退学高中学历｜知行合一爱国华侨｜\n实地考察过16个国家｜低成本旅居专家｜\n闻所闻而来，见所见而去。\n井蛙不可以语于海者，拘于虚也；\n夏虫不可以语于冰者，笃于时也；\n曲士不可以语于道者，束于教也。\n会员群和移民规划咨询请联系：\nsantacruzsnow@proton.me",
+        "id": "1880036832072617984",
+        "is_identity_verified": true,
+        "location": "Santa Cruz de la Sierra 💚🤍💚",
+        "most_recent_tweet_id": "2125636979870343246",
+        "name": "圣克鲁斯下小雪",
+        "pinned_tweet_id": "2100648119805362669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880036832072617984/1759499089",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119965816858857472/ZS49VJn2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16258,
+          "following_count": 198,
+          "like_count": 28756,
+          "listed_count": 81,
+          "media_count": 823,
+          "tweet_count": 11248
+        },
+        "url": "",
+        "username": "2091996981snow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

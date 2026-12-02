@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2112540566168940866",
+    "created_at": "2026-10-21T08:46:47.000Z",
+    "display_text_range": [
+      13,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T09:46:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112827930254700689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1996177553422520320",
+          "start": 0,
+          "username": "AydenW42638"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112827930254700689",
+    "in_reply_to_user_id": "1996177553422520320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112797268159914349",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AydenW42638 是这样的，所以海外渠道很重要，不过也没有高到政府进口某些药物的申报门槛\n从这个角度来说政府行为才是阻碍跨性别获取药物的最大推手"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2112540566168940866",
+        "created_at": "2026-10-21T08:46:47.000Z",
+        "display_text_range": [
+          13,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:46:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112827930254700689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1996177553422520320",
+              "start": 0,
+              "username": "AydenW42638"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112827930254700689",
+        "in_reply_to_user_id": "1996177553422520320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112797268159914349",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AydenW42638 是这样的，所以海外渠道很重要，不过也没有高到政府进口某些药物的申报门槛\n从这个角度来说政府行为才是阻碍跨性别获取药物的最大推手"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1996177553422520320",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation related to the Japanese economy. 日本経済についての会話",
+              "id": "1011352563667558400",
+              "name": "Economic Issues in Japan"
+            }
+          }
+        ],
+        "conversation_id": "2112540566168940866",
+        "created_at": "2026-10-21T06:44:57.000Z",
+        "display_text_range": [
+          14,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:44:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112797268159914349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112797268159914349",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112793130399625705",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 土耳其和日本进口的哪个关税不高……还有运费，自有渠道那也是对接国际快递渠道，那也是要很多钱，除非一次性批发很多才能省运费，然后要报其他物品才能少交关税，药品税真的很高而且不保证清关"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2112827930254700689",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1848,
+          "following_count": 1181,
+          "like_count": 3536,
+          "listed_count": 2,
+          "media_count": 708,
+          "tweet_count": 5048
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-03T11:20:00.000Z",
+        "description": "Eng/cn/扶她~/🚪88/已成年所有发布内容均自愿/求补仓 很缺钱 接线下 老公@logetlove",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 42,
+                "username": "logetlove"
+              }
+            ]
+          }
+        },
+        "id": "1996177553422520320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112810455987310701",
+        "name": "nekostar（接单版",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048418455985242112/CfKMqUUI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 312,
+          "like_count": 2421,
+          "listed_count": 4,
+          "media_count": 86,
+          "tweet_count": 674
+        },
+        "url": "",
+        "username": "AydenW42638",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

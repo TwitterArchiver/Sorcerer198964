@@ -1,0 +1,177 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124125797195870208"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "conversation_id": "2124125809250312508",
+    "created_at": "2026-11-21T13:00:31.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:00:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124125809250312508"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JSmdqn6ugf",
+          "end": 29,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2124125809250312508/photo/1",
+          "media_key": "3_2124125797195870208",
+          "start": 6,
+          "url": "https://t.co/JSmdqn6ugf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124125809250312508",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124125797195870208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "造你妈的谣 https://t.co/JSmdqn6ugf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1162,
+        "media_key": "3_2124125797195870208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXppKJAacAAGJ9U.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124125797195870208"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "conversation_id": "2124125809250312508",
+        "created_at": "2026-11-21T13:00:31.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:00:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124125809250312508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JSmdqn6ugf",
+              "end": 29,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2124125809250312508/photo/1",
+              "media_key": "3_2124125797195870208",
+              "start": 6,
+              "url": "https://t.co/JSmdqn6ugf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124125809250312508",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124125797195870208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "造你妈的谣 https://t.co/JSmdqn6ugf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124125809250312508",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2276,
+          "following_count": 1235,
+          "like_count": 4110,
+          "listed_count": 1,
+          "media_count": 822,
+          "tweet_count": 6020
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

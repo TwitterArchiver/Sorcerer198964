@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2111905869872923004",
+    "created_at": "2026-10-19T07:44:41.000Z",
+    "display_text_range": [
+      11,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:44:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112087525217173973"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "28940967",
+          "start": 0,
+          "username": "lidangzzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112087525217173973",
+    "in_reply_to_user_id": "28940967",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111905869872923004",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lidangzzz 拼车基本只适合某些固定且繁忙的专线，此时还不如公共交通\n而很显然根据uber的数据9成订单都少于3人，所以特斯拉干脆只做两人的自动驾驶汽车了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 475,
+        "media_key": "3_2111891505635831808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7yIpWWsAAeia5.png",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2111905869872923004",
+        "created_at": "2026-10-19T07:44:41.000Z",
+        "display_text_range": [
+          11,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:44:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112087525217173973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "28940967",
+              "start": 0,
+              "username": "lidangzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112087525217173973",
+        "in_reply_to_user_id": "28940967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111905869872923004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lidangzzz 拼车基本只适合某些固定且繁忙的专线，此时还不如公共交通\n而很显然根据uber的数据9成订单都少于3人，所以特斯拉干脆只做两人的自动驾驶汽车了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111891505635831808"
+          ]
+        },
+        "author_id": "28940967",
+        "conversation_id": "2111905869872923004",
+        "created_at": "2026-10-18T19:42:51.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T20:42:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111905869872923004"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xlf8OjQqUe",
+              "end": 185,
+              "expanded_url": "https://x.com/lidangzzz/status/2111905869872923004/photo/1",
+              "media_key": "3_2111891505635831808",
+              "start": 162,
+              "url": "https://t.co/xlf8OjQqUe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111905869872923004",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111891505635831808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "五菱宏光这款车，6万块钱，可以坐7个人，完全足够在城市通勤。\n\n这种车配上2万块钱的robotaxi级别的full self driving，总成本8万块钱，总寿命是16万公里，每公里的折旧成本就是5毛钱，算上维护和电费，每公里1块钱。\n\n每跑1公里，这种车可以算法拼车2~7个人，如果平均只坐5个人，那么每公里每人成本， 就只有2毛钱。\n\n算上服务费抽成1毛钱，税费1毛钱，这种车做成完全算法拼车的robotaxi，每个乘客每公里价格定到5毛钱，就完完全全足够，车厂有利润，政府能狠狠收税，robotaxi平台也能狠狠收抽成，绰绰有余。\n\nAgain，我再说一次：\n\n1. 只有在中国投放1亿辆robotaxi，才能真正解决堵车问题，7个人拼一辆minivan，比一个人自己开一辆卡罗拉，道路通勤效率高了大概5倍左右，完完全全将会彻底缓解大城市拥堵；\n\n2. 在中国投放1亿辆robotaxi，将会彻底解决就业问题，带来新一轮经济大爆发，所有滴滴司机都去车厂造车，做数据标注，在充电站做充电，做车辆保养维护，做责任认定，做紧急救援等等工作，带来的工作岗位将会不低于1000万人；\n\n3. 在中国投放1亿辆robotaxi，将必然会带来个人生活方式的彻底改变，每天上下班、上下学可以躺在车里刷抖音、打王者荣耀、打王者万象棋、玩原神、玩云原神、听党哥youtube视频、打开桌子写作业、上课、开会、写代码、修复故障，\n\n汽车将会成为中国人的第三空间，舒舒服服躺着，有空调，有沙发，中国人不用像个大傻逼一样在地铁和公交车里一直站着，浪费时间；\n\n4. 在中国投放1亿辆robotaxi，将会是中国社会的最终福利和最后基建，让至少7亿人享受科技的便利，老人、小孩、盲人、大妈、文盲、小学生、中学生、大学生、上班族、民办三本文科宝妈，每个人都永远不用学会开车，只要手机app一叫车，5分钟后在你家门口接你出门上班、工作、买菜、上学、放学、下班、聚会、旅游，每天通勤距离可以拉长到100公里，\n\n将会彻底解放每个人的家庭、土地、房地产，每个人都将会有极大的生活、工作、娱乐、社交、学习的通勤半径，将会彻底解放中国人的一切时间和精神需求。\n\n这才是最伟大的科技时代，让robotaxi成为中国的基建，让99%的中国人抛弃地铁、公交、私家车、摩托车、电驴、自行车、狗骑兔子，一个App实现无差别、无休假、永久享受的城市乘车福利和基建。\n\n剩下1%的人当然可以自己选择开私家车，开豪车，开轿跑，坐地铁，坐短途高铁，跑步，爬着，骑公路车等等方式自由通勤——这些都是你自己的爱好选择，而不会成为强制要求，因为99%的人不喜欢这些方式，非常累，贵，成本高，还要找停车位，最终必然会集体选择robotaxi。\n\n这就是党哥的中国梦。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 54555,
+          "like_count": 160,
+          "quote_count": 1,
+          "reply_count": 27,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "五菱宏光这款车，6万块钱，可以坐7个人，完全足够在城市通勤。\n\n这种车配上2万块钱的robotaxi级别的full self driving，总成本8万块钱，总寿命是16万公里，每公里的折旧成本就是5毛钱，算上维护和电费，每公里1块钱。\n\n每跑1公里，这种车可以算法拼车2~7个人，如果平均只坐5个人，那么每公里每人成本， https://t.co/xlf8OjQqUe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2112087525217173973",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1839,
+          "following_count": 1180,
+          "like_count": 3509,
+          "listed_count": 2,
+          "media_count": 707,
+          "tweet_count": 5001
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-05T04:33:19.000Z",
+        "description": "co-founder @HedgehogLabHQ @Project_DARC\n（私信提问前请务必先到YouTube频道观看各期解答世间万物节目，有问题请到X Space上麦直接询问，未回私信证明你的问题已经在YouTube回答过了）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 11,
+                "username": "HedgehogLabHQ"
+              },
+              {
+                "end": 39,
+                "start": 26,
+                "username": "Project_DARC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "dinq.me/lidang",
+                "end": 23,
+                "expanded_url": "https://dinq.me/lidang",
+                "start": 0,
+                "url": "https://t.co/RcYK9nT6WO"
+              }
+            ]
+          }
+        },
+        "id": "28940967",
+        "is_identity_verified": false,
+        "location": "Houston, TX",
+        "most_recent_tweet_id": "2112069425822040284",
+        "name": "lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人）",
+        "pinned_tweet_id": "1643849014851297280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/28940967/1590188835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1589854626282618880/Pl_kF0yY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1611755,
+          "following_count": 2749,
+          "like_count": 29372,
+          "listed_count": 3931,
+          "media_count": 10333,
+          "tweet_count": 49960
+        },
+        "url": "https://t.co/RcYK9nT6WO",
+        "username": "lidangzzz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

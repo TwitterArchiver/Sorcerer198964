@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2111645535757332555",
+    "created_at": "2026-10-18T02:28:22.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T03:28:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111645535757332555"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2110336016930492416",
+          "start": 3,
+          "username": "qinraorc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111645535757332555",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111472844001698009",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qinraorc: 老辈子不知道什么叫od 只知道干农活之前吃几片去痛片有力气 下矿井之前吃几片多多不累 开大车之前烫个安钠咖有精神"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2111645535757332555",
+        "created_at": "2026-10-18T02:28:22.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T03:28:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111645535757332555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2110336016930492416",
+              "start": 3,
+              "username": "qinraorc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111645535757332555",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111472844001698009",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qinraorc: 老辈子不知道什么叫od 只知道干农活之前吃几片去痛片有力气 下矿井之前吃几片多多不累 开大车之前烫个安钠咖有精神"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110336016930492416",
+        "conversation_id": "2111472844001698009",
+        "created_at": "2026-10-17T15:02:09.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111472844001698009"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111472844001698009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 4699,
+          "like_count": 179,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "老辈子不知道什么叫od 只知道干农活之前吃几片去痛片有力气 下矿井之前吃几片多多不累 开大车之前烫个安钠咖有精神"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2111645535757332555",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1840,
+          "following_count": 1180,
+          "like_count": 3498,
+          "listed_count": 3,
+          "media_count": 706,
+          "tweet_count": 4973
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T11:46:56.000Z",
+        "description": "友好所有人 😋\n希望大家也对我友好🤤\n09年/17岁/oder/路亚佬/公路佬/弹弓佬🥵\n江苏邳州欢迎来骚扰捏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qinraorc",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qinraorc",
+                "start": 0,
+                "url": "https://t.co/s8TA0B9kIE"
+              }
+            ]
+          }
+        },
+        "id": "2110336016930492416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111501521259249790",
+        "name": "侵扰",
+        "pinned_tweet_id": "2111122366717993177",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110336016930492416/1791978853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110337267160297472/NZ1n95kI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 36,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 46
+        },
+        "url": "https://t.co/s8TA0B9kIE",
+        "username": "qinraorc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

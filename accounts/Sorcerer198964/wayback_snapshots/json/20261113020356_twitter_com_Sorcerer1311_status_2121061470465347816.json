@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121061447862300672",
+        "3_2121061446952054784",
+        "3_2121061446960508929",
+        "3_2121061447002361856"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2121061470465347816",
+    "created_at": "2026-11-13T02:03:56.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T03:03:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121061470465347816"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gWmVN5gupF",
+          "end": 84,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/1",
+          "media_key": "3_2121061447862300672",
+          "start": 61,
+          "url": "https://t.co/gWmVN5gupF"
+        },
+        {
+          "display_url": "pic.x.com/gWmVN5gupF",
+          "end": 84,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/2",
+          "media_key": "3_2121061446952054784",
+          "start": 61,
+          "url": "https://t.co/gWmVN5gupF"
+        },
+        {
+          "display_url": "pic.x.com/gWmVN5gupF",
+          "end": 84,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/3",
+          "media_key": "3_2121061446960508929",
+          "start": 61,
+          "url": "https://t.co/gWmVN5gupF"
+        },
+        {
+          "display_url": "pic.x.com/gWmVN5gupF",
+          "end": 84,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/4",
+          "media_key": "3_2121061447002361856",
+          "start": 61,
+          "url": "https://t.co/gWmVN5gupF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121061470465347816",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121061447862300672"
+      },
+      {
+        "media_key": "3_2121061446952054784"
+      },
+      {
+        "media_key": "3_2121061446960508929"
+      },
+      {
+        "media_key": "3_2121061447002361856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "打抛饭，咖喱面，冬阴功汤还有冰可可\n除了冬阴功汤椰奶加的不够够有点酸之外都是很好的出品\n四个菜99，又是羡慕大学城的一天 https://t.co/gWmVN5gupF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2121061447862300672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-GJiKbsAAgJ28.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1538,
+        "media_key": "3_2121061446952054784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-GJexacAAiSk8.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1423,
+        "media_key": "3_2121061446960508929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-GJezbcAETVMU.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121061447002361856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-GJe9aEAAv0F9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121061447862300672",
+            "3_2121061446952054784",
+            "3_2121061446960508929",
+            "3_2121061447002361856"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2121061470465347816",
+        "created_at": "2026-11-13T02:03:56.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T03:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121061470465347816"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gWmVN5gupF",
+              "end": 84,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/1",
+              "media_key": "3_2121061447862300672",
+              "start": 61,
+              "url": "https://t.co/gWmVN5gupF"
+            },
+            {
+              "display_url": "pic.x.com/gWmVN5gupF",
+              "end": 84,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/2",
+              "media_key": "3_2121061446952054784",
+              "start": 61,
+              "url": "https://t.co/gWmVN5gupF"
+            },
+            {
+              "display_url": "pic.x.com/gWmVN5gupF",
+              "end": 84,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/3",
+              "media_key": "3_2121061446960508929",
+              "start": 61,
+              "url": "https://t.co/gWmVN5gupF"
+            },
+            {
+              "display_url": "pic.x.com/gWmVN5gupF",
+              "end": 84,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2121061470465347816/photo/4",
+              "media_key": "3_2121061447002361856",
+              "start": 61,
+              "url": "https://t.co/gWmVN5gupF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121061470465347816",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121061447862300672"
+          },
+          {
+            "media_key": "3_2121061446952054784"
+          },
+          {
+            "media_key": "3_2121061446960508929"
+          },
+          {
+            "media_key": "3_2121061447002361856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打抛饭，咖喱面，冬阴功汤还有冰可可\n除了冬阴功汤椰奶加的不够够有点酸之外都是很好的出品\n四个菜99，又是羡慕大学城的一天 https://t.co/gWmVN5gupF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2121061470465347816",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2215,
+          "following_count": 1223,
+          "like_count": 3909,
+          "listed_count": 1,
+          "media_count": 786,
+          "tweet_count": 5571
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

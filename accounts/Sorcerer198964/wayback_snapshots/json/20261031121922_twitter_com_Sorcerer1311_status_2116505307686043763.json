@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116505242603024384",
+        "3_2116505242602979328",
+        "3_2116505242565238784"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116505307686043763",
+    "created_at": "2026-10-31T12:19:22.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:19:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116505307686043763"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/tgEPmYuVAS",
+          "end": 166,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+          "media_key": "3_2116505242603024384",
+          "start": 143,
+          "url": "https://t.co/tgEPmYuVAS"
+        },
+        {
+          "display_url": "pic.x.com/tgEPmYuVAS",
+          "end": 166,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+          "media_key": "3_2116505242602979328",
+          "start": 143,
+          "url": "https://t.co/tgEPmYuVAS"
+        },
+        {
+          "display_url": "pic.x.com/tgEPmYuVAS",
+          "end": 166,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+          "media_key": "3_2116505242565238784",
+          "start": 143,
+          "url": "https://t.co/tgEPmYuVAS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116505307686043763",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116505242603024384"
+      },
+      {
+        "media_key": "3_2116505242602979328"
+      },
+      {
+        "media_key": "3_2116505242565238784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "超级宝藏甜品店，比陆穗好吃好多倍…\n拿破仑非常有创意，加入了茶香和花香两种淡奶油，酥皮也无可挑剔\n圣多诺黑算是平均之上，内加的莓果酱使得泡芙有点偏糖葫芦的口感，不过苹果酱存在感有点弱\n还有柠檬挞，比上午吃的好太多了，柠檬的酸度，香气和糖渍柠檬的口感都得到了融合\n今天是爱吃甜食的老男孩 https://t.co/tgEPmYuVAS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2116505242603024384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9WTe6a8AAw0k6.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2116505242602979328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9WTe6aQAAggER.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2116505242565238784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9WTexaYAAKAv9.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116505242603024384",
+            "3_2116505242602979328",
+            "3_2116505242565238784"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116505307686043763",
+        "created_at": "2026-10-31T12:19:22.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116505307686043763"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tgEPmYuVAS",
+              "end": 166,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+              "media_key": "3_2116505242603024384",
+              "start": 143,
+              "url": "https://t.co/tgEPmYuVAS"
+            },
+            {
+              "display_url": "pic.x.com/tgEPmYuVAS",
+              "end": 166,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+              "media_key": "3_2116505242602979328",
+              "start": 143,
+              "url": "https://t.co/tgEPmYuVAS"
+            },
+            {
+              "display_url": "pic.x.com/tgEPmYuVAS",
+              "end": 166,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2116505307686043763/photo/1",
+              "media_key": "3_2116505242565238784",
+              "start": 143,
+              "url": "https://t.co/tgEPmYuVAS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116505307686043763",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116505242603024384"
+          },
+          {
+            "media_key": "3_2116505242602979328"
+          },
+          {
+            "media_key": "3_2116505242565238784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "超级宝藏甜品店，比陆穗好吃好多倍…\n拿破仑非常有创意，加入了茶香和花香两种淡奶油，酥皮也无可挑剔\n圣多诺黑算是平均之上，内加的莓果酱使得泡芙有点偏糖葫芦的口感，不过苹果酱存在感有点弱\n还有柠檬挞，比上午吃的好太多了，柠檬的酸度，香气和糖渍柠檬的口感都得到了融合\n今天是爱吃甜食的老男孩 https://t.co/tgEPmYuVAS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2116505307686043763",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1921,
+          "following_count": 1196,
+          "like_count": 3664,
+          "listed_count": 2,
+          "media_count": 746,
+          "tweet_count": 5235
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123257415688925678",
+    "created_at": "2026-11-19T03:32:03.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:32:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123257973682434524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2079388171067117568",
+          "start": 0,
+          "username": "pelikanade"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123257973682434524",
+    "in_reply_to_user_id": "2079388171067117568",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123257415688925678",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pelikanade pdd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123257415688925678",
+        "created_at": "2026-11-19T03:32:03.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:32:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123257973682434524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2079388171067117568",
+              "start": 0,
+              "username": "pelikanade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123257973682434524",
+        "in_reply_to_user_id": "2079388171067117568",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123257415688925678",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pelikanade pdd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079388171067117568",
+        "conversation_id": "2123257415688925678",
+        "created_at": "2026-11-19T03:29:50.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:29:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123257415688925678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123150896410546247",
+              "start": 83,
+              "url": "https://t.co/8b2d66VVkh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123257415688925678",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123150896410546247",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是个随和的人，我从来没有真心实意地在网上骂一个人高傲而脑瘫，但是我今天忍不住了\n\n刚才还看你在某个 thread 下面推荐贴片，来给我个买贴片的稳定的合法的渠道来 https://t.co/8b2d66VVkh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123257973682434524",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2265,
+          "following_count": 1237,
+          "like_count": 4045,
+          "listed_count": 1,
+          "media_count": 805,
+          "tweet_count": 5863
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T02:09:44.000Z",
+        "description": "倾掷浮生",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nvirellia.im",
+                "end": 23,
+                "expanded_url": "http://nvirellia.im",
+                "start": 0,
+                "url": "https://t.co/6UYugZ5qtg"
+              }
+            ]
+          }
+        },
+        "id": "2079388171067117568",
+        "is_identity_verified": false,
+        "location": "Neko Hemisphere",
+        "most_recent_tweet_id": "2123257893223088169",
+        "name": "Timely Iris",
+        "pinned_tweet_id": "2118721712779137409",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079388171067117568/1789926666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107845659432984576/PO8TNNGg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 308,
+          "like_count": 1610,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 257
+        },
+        "url": "https://t.co/6UYugZ5qtg",
+        "username": "pelikanade",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125532033124646953",
+    "created_at": "2026-11-27T10:17:58.000Z",
+    "display_text_range": [
+      12,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:17:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126259229564829751"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3028076123",
+          "start": 0,
+          "username": "Umatransit"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126259229564829751",
+    "in_reply_to_user_id": "3028076123",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126254139122598092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Umatransit lol好多人说我哲b但是我好像没太大哲b味吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125532033124646953",
+        "created_at": "2026-11-27T10:17:58.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:17:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126259229564829751"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3028076123",
+              "start": 0,
+              "username": "Umatransit"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126259229564829751",
+        "in_reply_to_user_id": "3028076123",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126254139122598092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Umatransit lol好多人说我哲b但是我好像没太大哲b味吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3028076123",
+        "conversation_id": "2125532033124646953",
+        "created_at": "2026-11-27T09:57:45.000Z",
+        "display_text_range": [
+          14,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:57:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126254139122598092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126254139122598092",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125532033124646953",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 看起来很顺眼和易亲近，推测是哲b一类（？）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126259229564829751",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2318,
+          "following_count": 1248,
+          "like_count": 4342,
+          "listed_count": 1,
+          "media_count": 849,
+          "tweet_count": 6269
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-10T12:30:57.000Z",
+        "description": "轨道交通 • 计算机（有志于pl相关研究）• 放送文化 • 选举政治 • 哲学（西马&精神分析）/ 02 / 🍥Mt(Mt(...)) / 前 OIer / ASD&CDS\n\n朝鲜族（但不会朝鲜语）/ 静息表情like哭哭猫\n\n⚠️ 反串/黑色幽默警告",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "umamichi.moe",
+                "end": 23,
+                "expanded_url": "https://umamichi.moe/",
+                "start": 0,
+                "url": "https://t.co/CdzQs9sxuj"
+              }
+            ]
+          }
+        },
+        "id": "3028076123",
+        "is_identity_verified": false,
+        "location": "上海 • 苏州",
+        "most_recent_tweet_id": "2126254139122598092",
+        "name": "realmichi🍥🏳️‍⚧️🇰🇷",
+        "pinned_tweet_id": "2120164944100675655",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118779884822761472/88o2sA_j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 509,
+          "following_count": 516,
+          "like_count": 836,
+          "listed_count": 3,
+          "media_count": 14,
+          "tweet_count": 347
+        },
+        "url": "https://t.co/CdzQs9sxuj",
+        "username": "Umatransit",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

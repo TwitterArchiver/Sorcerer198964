@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2121821308275351714",
+    "created_at": "2026-11-16T05:05:24.000Z",
+    "display_text_range": [
+      28,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T06:05:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122194302784921793"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1464211360426962944",
+          "start": 0,
+          "username": "nFMz74Iziq5NqAt"
+        },
+        {
+          "end": 27,
+          "id": "1863319222765428736",
+          "start": 17,
+          "username": "Re_ZaoTon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122194302784921793",
+    "in_reply_to_user_id": "1464211360426962944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122185406204776570",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nFMz74Iziq5NqAt @Re_ZaoTon 我成年了才开始有性别焦虑的"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2122185406204776570].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2122185406204776570",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2122185406204776570"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2121821308275351714",
+        "created_at": "2026-11-16T05:05:24.000Z",
+        "display_text_range": [
+          28,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122194302784921793"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1464211360426962944",
+              "start": 0,
+              "username": "nFMz74Iziq5NqAt"
+            },
+            {
+              "end": 27,
+              "id": "1863319222765428736",
+              "start": 17,
+              "username": "Re_ZaoTon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122194302784921793",
+        "in_reply_to_user_id": "1464211360426962944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122185406204776570",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nFMz74Iziq5NqAt @Re_ZaoTon 我成年了才开始有性别焦虑的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2122194302784921793",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2249,
+          "following_count": 1234,
+          "like_count": 3971,
+          "listed_count": 1,
+          "media_count": 793,
+          "tweet_count": 5627
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2021-11-26T12:36:14.000Z",
+        "description": "Side 是ADHD日常分享推\n在这里你还能看到学术笔记和一些骚话\nEconCS\nfrens：TBD I miss him so much",
+        "id": "1464211360426962944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2071615785425133864",
+        "name": "Hayashi Heikichi",
+        "pinned_tweet_id": "2111449927062794671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464211360426962944/1762752040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111453026426961920/F0D-FCrI_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 341,
+          "like_count": 7518,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 2672
+        },
+        "url": "",
+        "username": "nFMz74Iziq5NqAt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T20:28:37.000Z",
+        "description": "反跨跨女🍥｜性别理论家🤩｜反生殖崇拜🤮｜性厌恶🚫｜LGBT不友好👊｜SRY基因消失🙏\n跨畜和顺直人读不懂我的思想，如果你认为我是TERF，那说明你的大脑过于低级\n不时发表碎碎念，总有人会认同我的想法，也不需要靠别人证明我的想法是对的\n温柔的我@ZaoTon618",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 131,
+                "start": 121,
+                "username": "ZaoTon618"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XnF12",
+                "end": 23,
+                "expanded_url": "http://t.me/XnF12",
+                "start": 0,
+                "url": "https://t.co/5ILn9coThT"
+              }
+            ]
+          }
+        },
+        "id": "1863319222765428736",
+        "is_identity_verified": false,
+        "location": "你家窗户上",
+        "most_recent_tweet_id": "2121884765163065787",
+        "name": "枣桐🍥",
+        "pinned_tweet_id": "2121607578509824500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863319222765428736/1794629013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121875665242955776/dDqxaKCo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1554,
+          "following_count": 450,
+          "like_count": 21827,
+          "listed_count": 5,
+          "media_count": 186,
+          "tweet_count": 2491
+        },
+        "url": "https://t.co/5ILn9coThT",
+        "username": "Re_ZaoTon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

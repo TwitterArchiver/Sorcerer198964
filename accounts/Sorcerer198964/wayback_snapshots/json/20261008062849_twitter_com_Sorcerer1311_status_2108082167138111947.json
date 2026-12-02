@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2108082167138111947",
+    "created_at": "2026-10-08T06:28:49.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T07:28:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108082167138111947"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1716969888135172096",
+          "start": 3,
+          "username": "KORBOLKO_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108082167138111947",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 130
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107931514029699370",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @KORBOLKO_: Bu Çinlilerin kafası değişik çalışıyor. Çinli Norinco şirketi tarafından üretilen Model 77B;\n\nTabancanın en önemli özelliği…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 90534,
+        "height": 1280,
+        "media_key": "13_2107931403304235009",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107931403304235009/img/RvGZRW9ATBHywY39.jpg",
+        "public_metrics": {
+          "view_count": 155311
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931403304235009/vid/avc1/320x568/rigNNXmAuT_1EV06.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931403304235009/vid/avc1/480x852/IOluV9klI8Vg3hRK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107931403304235009/vid/avc1/720x1280/x-0GEy1e6LDuxwlT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107931403304235009/pl/NxYMebailNcXWVqj.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2108082167138111947",
+        "created_at": "2026-10-08T06:28:49.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T07:28:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108082167138111947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1716969888135172096",
+              "start": 3,
+              "username": "KORBOLKO_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108082167138111947",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 130
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107931514029699370",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @KORBOLKO_: Bu Çinlilerin kafası değişik çalışıyor. Çinli Norinco şirketi tarafından üretilen Model 77B;\n\nTabancanın en önemli özelliği…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107931403304235009"
+          ]
+        },
+        "author_id": "1716969888135172096",
+        "conversation_id": "2107931514029699370",
+        "created_at": "2026-10-07T20:30:11.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T21:30:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107931514029699370"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SEnOVuNfVX",
+              "end": 300,
+              "expanded_url": "https://x.com/KORBOLKO_/status/2107931514029699370/video/1",
+              "media_key": "13_2107931403304235009",
+              "start": 277,
+              "url": "https://t.co/SEnOVuNfVX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107931514029699370",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2107931403304235009"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 568,
+          "impression_count": 204401,
+          "like_count": 1378,
+          "quote_count": 23,
+          "reply_count": 0,
+          "retweet_count": 130
+        },
+        "reply_settings": "following",
+        "text": "Bu Çinlilerin kafası değişik çalışıyor. Çinli Norinco şirketi tarafından üretilen Model 77B;\n\nTabancanın en önemli özelliği tetik korkuluğunun tetiğe paralel parçasının hareketli olması, tek parmakla bu parçaya basılarak video da göründüğü şekilde tabancanın kurulabilmesidir. https://t.co/SEnOVuNfVX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2108082167138111947",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1747,
+          "following_count": 1177,
+          "like_count": 3382,
+          "listed_count": 3,
+          "media_count": 694,
+          "tweet_count": 4854
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-25T00:08:26.000Z",
+        "description": "Ateşli silahlar, otomotiv ve teknoloji.",
+        "id": "1716969888135172096",
+        "is_identity_verified": false,
+        "location": "Şehrin en karanlık yeri.",
+        "most_recent_tweet_id": "2107932411900092493",
+        "name": "KORBOLKO",
+        "pinned_tweet_id": "1891888425193623696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1716969888135172096/1787163844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090860378225889281/Sgsp1XBB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5390,
+          "following_count": 168,
+          "like_count": 24338,
+          "listed_count": 4,
+          "media_count": 4249,
+          "tweet_count": 7263
+        },
+        "url": "",
+        "username": "KORBOLKO_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

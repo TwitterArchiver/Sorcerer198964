@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123230578875216203",
+    "created_at": "2026-11-19T01:51:43.000Z",
+    "display_text_range": [
+      10,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T02:51:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123232723146006982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2032112283103739907",
+          "start": 0,
+          "username": "Cubic929"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123232723146006982",
+    "in_reply_to_user_id": "2032112283103739907",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123230578875216203",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cubic929 1，我有大证 2，美股给我赚了不少生活费 3，我管不着，建议去读诺齐克的反对者的意见，你对自由市场确实一无所知，我是很真心的劝你多读些观点"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123230578875216203",
+        "created_at": "2026-11-19T01:51:43.000Z",
+        "display_text_range": [
+          10,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:51:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123232723146006982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2032112283103739907",
+              "start": 0,
+              "username": "Cubic929"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123232723146006982",
+        "in_reply_to_user_id": "2032112283103739907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123230578875216203",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cubic929 1，我有大证 2，美股给我赚了不少生活费 3，我管不着，建议去读诺齐克的反对者的意见，你对自由市场确实一无所知，我是很真心的劝你多读些观点"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032112283103739907",
+        "conversation_id": "2123230578875216203",
+        "created_at": "2026-11-19T01:43:12.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123230578875216203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123094249441001567",
+              "start": 113,
+              "url": "https://t.co/dTngAc8wtb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123230578875216203",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123094249441001567",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "得不到合法性承认群体倡导精英化且不赞成灰市冷市贸易你真是无敌了\n那你bio美股交易政经的是什么呢？\n咱能别左右脑互搏不？\n还是说你准备让个人去承担海关风险？\n有需求就有市场最简单的经济学原理了吧？人家愿意支付溢价你管得着么？ https://t.co/dTngAc8wtb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123232723146006982",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2268,
+          "following_count": 1235,
+          "like_count": 4039,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5816
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T15:12:03.000Z",
+        "description": "@Square527某平方的弹射座椅/\n23届北语国政/enby→mtf(?)🏳️‍⚧️/ADHD/爱人@dissolvingspace",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "Square527"
+              },
+              {
+                "end": 68,
+                "start": 52,
+                "username": "dissolvingspace"
+              }
+            ]
+          }
+        },
+        "id": "2032112283103739907",
+        "is_identity_verified": false,
+        "location": "武汉市",
+        "most_recent_tweet_id": "2123231645490954587",
+        "name": "某立方",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032112283103739907/1773334613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066367603938095104/jeeEyO3v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 245,
+          "like_count": 15395,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 1178
+        },
+        "url": "",
+        "username": "Cubic929",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

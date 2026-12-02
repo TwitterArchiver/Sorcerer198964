@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2124932880061374931",
+    "created_at": "2026-11-24T02:40:05.000Z",
+    "display_text_range": [
+      38,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T03:40:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125056834616844360"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1431992822",
+          "start": 0,
+          "username": "lianyu_official"
+        },
+        {
+          "end": 25,
+          "id": "1070472947402444800",
+          "start": 17,
+          "username": "6thZSAM"
+        },
+        {
+          "end": 37,
+          "id": "1571848301594705927",
+          "start": 26,
+          "username": "TheB17w153"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125056834616844360",
+    "in_reply_to_user_id": "1431992822",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125050714087100616",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lianyu_official @6thZSAM @TheB17w153 急性戒断真没办法，长期自戒可以逐步减药然后用bzd压反应"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2124932880061374931",
+        "created_at": "2026-11-24T02:40:05.000Z",
+        "display_text_range": [
+          38,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125056834616844360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1431992822",
+              "start": 0,
+              "username": "lianyu_official"
+            },
+            {
+              "end": 25,
+              "id": "1070472947402444800",
+              "start": 17,
+              "username": "6thZSAM"
+            },
+            {
+              "end": 37,
+              "id": "1571848301594705927",
+              "start": 26,
+              "username": "TheB17w153"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125056834616844360",
+        "in_reply_to_user_id": "1431992822",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125050714087100616",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lianyu_official @6thZSAM @TheB17w153 急性戒断真没办法，长期自戒可以逐步减药然后用bzd压反应"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431992822",
+        "conversation_id": "2124932880061374931",
+        "created_at": "2026-11-24T02:15:46.000Z",
+        "display_text_range": [
+          35,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:15:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125050714087100616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 22,
+              "id": "1070472947402444800",
+              "start": 14,
+              "username": "6thZSAM"
+            },
+            {
+              "end": 34,
+              "id": "1571848301594705927",
+              "start": 23,
+              "username": "TheB17w153"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125050714087100616",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125048697247695136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 @6thZSAM @TheB17w153 这时候上什么止痛？steroids 没用，对乙酰氨基酚用了也杯水车薪。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125056834616844360",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2282,
+          "following_count": 1238,
+          "like_count": 4185,
+          "listed_count": 1,
+          "media_count": 832,
+          "tweet_count": 6103
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-16T02:37:16.000Z",
+        "description": "Here's lianyu-chan!!!🥳🥳🥳|Cityuhk Bachelor student |major in BME|Vtuber on bilibili |English/中國語|日本語勉強❤️❤️|hoping to find out everyone's true happiness🥹🥹🥹",
+        "id": "1431992822",
+        "is_identity_verified": false,
+        "location": "HONG KONG, China",
+        "most_recent_tweet_id": "2125051335116722423",
+        "name": "怜雨_official",
+        "pinned_tweet_id": "2117888181668630544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431992822/1793767310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117839712908193792/rKAr2wsg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1404,
+          "following_count": 1723,
+          "like_count": 27423,
+          "listed_count": 6,
+          "media_count": 163,
+          "tweet_count": 4065
+        },
+        "url": "",
+        "username": "lianyu_official",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-06T00:20:13.000Z",
+        "description": "Nurse | Immigrant | Queer\nThey/them",
+        "id": "1070472947402444800",
+        "is_identity_verified": false,
+        "location": "Cleveland, OH",
+        "most_recent_tweet_id": "2125015497729081449",
+        "name": "Ting",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1070472947402444800/1794224623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119757777773965312/1C65BLyN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 109,
+          "like_count": 873,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "6thZSAM",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-19T13:07:47.000Z",
+        "description": "老公 @Lomyral896444 ✌️🥵✌️\n叫我比特 CN/EN #drugtwt 不制毒 不吸毒 不卖药 不提倡药物滥用 所有信息仅以 #harmreduction 为目的\n前地下化学家 教资已被击落 情报中心\n@B17w153 里世界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 85,
+                "start": 71,
+                "tag": "harmreduction"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "Lomyral896444"
+              },
+              {
+                "end": 117,
+                "start": 109,
+                "username": "B17w153"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/b17w153",
+                "end": 23,
+                "expanded_url": "https://ngl.link/b17w153",
+                "start": 0,
+                "url": "https://t.co/nRPLhhLMwM"
+              }
+            ]
+          }
+        },
+        "id": "1571848301594705927",
+        "is_identity_verified": false,
+        "location": "空間、事情、時間、事象。",
+        "most_recent_tweet_id": "2124932880061374931",
+        "name": "B17w153_backup",
+        "pinned_tweet_id": "2057442037356732717",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1571848301594705927/1781977588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056014889022582784/xS7np6lx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 646,
+          "like_count": 2185,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 813
+        },
+        "url": "https://t.co/nRPLhhLMwM",
+        "username": "TheB17w153",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

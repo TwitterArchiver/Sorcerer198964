@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123182217509957697",
+    "created_at": "2026-11-18T22:31:02.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T23:31:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123182217509957697"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1758532281873125377",
+          "start": 3,
+          "username": "miyoko39196"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123182217509957697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122932394315620795",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miyoko39196: 我目光短浅\n我只觉得视频火了之后你硬蹭一波，顺便打造深情人设\n继续哄骗无知路人呗\n她还在的时候你做了点啥，她走的时候也没见你这么呼天抢地的\n流量来了才出来现身说法\n丢人现眼么不是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123182217509957697",
+        "created_at": "2026-11-18T22:31:02.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:31:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123182217509957697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1758532281873125377",
+              "start": 3,
+              "username": "miyoko39196"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123182217509957697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122932394315620795",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miyoko39196: 我目光短浅\n我只觉得视频火了之后你硬蹭一波，顺便打造深情人设\n继续哄骗无知路人呗\n她还在的时候你做了点啥，她走的时候也没见你这么呼天抢地的\n流量来了才出来现身说法\n丢人现眼么不是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758532281873125377",
+        "conversation_id": "2122932394315620795",
+        "created_at": "2026-11-18T05:58:19.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T06:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122932394315620795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HANLIANYI331/s…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/HANLIANYI331/status/2122897829723316281",
+              "start": 90,
+              "url": "https://t.co/vrrlI0TYI7"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "00059b04495a7e37"
+        },
+        "id": "2122932394315620795",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 555,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122897829723316281",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我目光短浅\n我只觉得视频火了之后你硬蹭一波，顺便打造深情人设\n继续哄骗无知路人呗\n她还在的时候你做了点啥，她走的时候也没见你这么呼天抢地的\n流量来了才出来现身说法\n丢人现眼么不是 https://t.co/vrrlI0TYI7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123182217509957697",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2271,
+          "following_count": 1236,
+          "like_count": 4038,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5788
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T16:42:37.000Z",
+        "description": "佛教信徒／梦想成为范马刃牙／照见五蕴皆空度一切苦厄／因为她是我的骄傲",
+        "id": "1758532281873125377",
+        "is_identity_verified": false,
+        "location": "Macaubal, Brasil",
+        "most_recent_tweet_id": "2122932394315620795",
+        "name": "miyoko",
+        "pinned_tweet_id": "1999409951790497934",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758532281873125377/1721889488",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087164577280839680/kE6IAwc8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 161,
+          "like_count": 1086,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1042
+        },
+        "url": "",
+        "username": "miyoko39196",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

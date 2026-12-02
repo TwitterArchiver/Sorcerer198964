@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125551746877702145"
+      ],
+      "media_source_tweet_id": [
+        "2125551756025496004"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2125569896469889137",
+    "created_at": "2026-11-25T12:38:49.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:38:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125569896469889137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2047476335220793344",
+          "start": 3,
+          "username": "86parsee86"
+        },
+        {
+          "end": 29,
+          "id": "2041449281677045760",
+          "start": 16,
+          "username": "Sorcerer1311"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/D12ZFSMZl6",
+          "end": 67,
+          "expanded_url": "https://x.com/86parsee86/status/2125551756025496004/photo/1",
+          "media_key": "3_2125551746877702145",
+          "start": 44,
+          "url": "https://t.co/D12ZFSMZl6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125569896469889137",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125551746877702145"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125551756025496004",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @86parsee86: @Sorcerer1311 +红黄萝卜+牛肉做成抓饭了 https://t.co/D12ZFSMZl6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125551746877702145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX96DVhbQAEHVAe.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125551746877702145"
+          ],
+          "media_source_tweet_id": [
+            "2125551756025496004"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125569896469889137",
+        "created_at": "2026-11-25T12:38:49.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:38:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125569896469889137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2047476335220793344",
+              "start": 3,
+              "username": "86parsee86"
+            },
+            {
+              "end": 29,
+              "id": "2041449281677045760",
+              "start": 16,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D12ZFSMZl6",
+              "end": 67,
+              "expanded_url": "https://x.com/86parsee86/status/2125551756025496004/photo/1",
+              "media_key": "3_2125551746877702145",
+              "start": 44,
+              "url": "https://t.co/D12ZFSMZl6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125569896469889137",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125551746877702145"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125551756025496004",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @86parsee86: @Sorcerer1311 +红黄萝卜+牛肉做成抓饭了 https://t.co/D12ZFSMZl6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125551746877702145"
+          ]
+        },
+        "author_id": "2047476335220793344",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125488822045823091",
+        "created_at": "2026-11-25T11:26:44.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:26:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125551756025496004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D12ZFSMZl6",
+              "end": 51,
+              "expanded_url": "https://x.com/86parsee86/status/2125551756025496004/photo/1",
+              "media_key": "3_2125551746877702145",
+              "start": 28,
+              "url": "https://t.co/D12ZFSMZl6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125551756025496004",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125551746877702145"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125488822045823091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 +红黄萝卜+牛肉做成抓饭了 https://t.co/D12ZFSMZl6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125569896469889137",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2300,
+          "following_count": 1247,
+          "like_count": 4258,
+          "listed_count": 1,
+          "media_count": 843,
+          "tweet_count": 6172
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T00:44:32.000Z",
+        "description": "05.3出厂/mtf/双相/hrt25.8.6/轻微od/还在努力中/chunithm/到处羡慕人的柠檬精/软件在读/什么都不会/想要互fo🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "parseelemonade.cc",
+                "end": 23,
+                "expanded_url": "http://parseelemonade.cc",
+                "start": 0,
+                "url": "https://t.co/zHXhJAqrMv"
+              }
+            ]
+          }
+        },
+        "id": "2047476335220793344",
+        "is_identity_verified": false,
+        "location": "Stockholm, Sweden",
+        "most_recent_tweet_id": "2125551756025496004",
+        "name": "🏳️‍⚧️柠檬香精Parsee🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047476335220793344/1776992391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047477230100779008/io5uiFPc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 40,
+          "like_count": 125,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/zHXhJAqrMv",
+        "username": "86parsee86",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

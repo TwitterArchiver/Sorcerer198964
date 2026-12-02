@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2106435986750419259",
+    "created_at": "2026-10-03T17:27:29.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T18:27:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106435986750419259"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/joe_onething/s…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/joe_onething/status/2106293283916046372",
+          "start": 52,
+          "url": "https://t.co/0xwgTLALXr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106435986750419259",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106293283916046372",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "真几把弱智，坦克的耗油量需要多少补给？需要什么样的公路和桥梁承重？\n坦克是需要伺候的，到底是谁在救人？ https://t.co/0xwgTLALXr"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17410,
+        "height": 1894,
+        "media_key": "13_2106202631219892224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106202631219892224/img/1-Ml-Ohvh4iq_hgU.jpg",
+        "public_metrics": {
+          "view_count": 11252
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106202631219892224/vid/avc1/720x1186/Klkdc_e_MwCcvfY0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106202631219892224/vid/avc1/480x790/Xbq00fLd-U99C56h.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106202631219892224/vid/avc1/320x526/VmA7JSFYId6cWBvA.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106202631219892224/vid/avc1/1148x1894/jk-cdyFxALazOQyF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106202631219892224/pl/TFsKwACVkgpszmD6.m3u8?v=c4f"
+          }
+        ],
+        "width": 1148
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2106435986750419259",
+        "created_at": "2026-10-03T17:27:29.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T18:27:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106435986750419259"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/joe_onething/s…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/joe_onething/status/2106293283916046372",
+              "start": 52,
+              "url": "https://t.co/0xwgTLALXr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106435986750419259",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106293283916046372",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "真几把弱智，坦克的耗油量需要多少补给？需要什么样的公路和桥梁承重？\n坦克是需要伺候的，到底是谁在救人？ https://t.co/0xwgTLALXr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106202631219892224"
+          ],
+          "media_source_tweet_id": [
+            "2106202803026980978"
+          ]
+        },
+        "author_id": "1689525765841584128",
+        "conversation_id": "2106293283916046372",
+        "created_at": "2026-10-03T08:00:26.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T09:00:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106293283916046372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QR12QREPmK",
+              "end": 42,
+              "expanded_url": "https://x.com/sam_qin/status/2106202803026980978/video/1",
+              "media_key": "13_2106202631219892224",
+              "start": 19,
+              "url": "https://t.co/QR12QREPmK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106293283916046372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106202631219892224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 15985,
+          "like_count": 336,
+          "quote_count": 3,
+          "reply_count": 38,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "中共的坦克压人民\n\n泰国的坦克救人民 https://t.co/QR12QREPmK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片从来不p🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2106435986750419259",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1696,
+          "following_count": 1174,
+          "like_count": 3322,
+          "listed_count": 3,
+          "media_count": 686,
+          "tweet_count": 4813
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T06:35:15.000Z",
+        "description": "身体健康、活出精彩人生最重要！\n哪有什么国家要报效\n不过是骗你去报销",
+        "id": "1689525765841584128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106435339225309524",
+        "name": "行走的五十萬",
+        "pinned_tweet_id": "2106293283916046372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689525765841584128/1789404810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099542009446879232/M5AWof8G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3030,
+          "following_count": 3023,
+          "like_count": 3981,
+          "listed_count": 10,
+          "media_count": 692,
+          "tweet_count": 5461
+        },
+        "url": "",
+        "username": "Joe_onething",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

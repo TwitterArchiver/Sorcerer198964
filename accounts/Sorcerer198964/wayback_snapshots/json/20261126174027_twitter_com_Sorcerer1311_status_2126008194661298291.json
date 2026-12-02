@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2125977613088993304",
+    "created_at": "2026-11-26T17:40:27.000Z",
+    "display_text_range": [
+      10,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:40:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126008194661298291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1357966984361750528",
+          "start": 0,
+          "username": "wwwAlce4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126008194661298291",
+    "in_reply_to_user_id": "1357966984361750528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126006570928709707",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wwwAlce4 慕唐毓文的可能没有，但是在优绩主义下给岛娘当狗的人不仅有而且多了，还把他的成就视为跨子的骄傲，冰棍和寒涟漪就是两个例子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2125977613088993304",
+        "created_at": "2026-11-26T17:40:27.000Z",
+        "display_text_range": [
+          10,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:40:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126008194661298291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1357966984361750528",
+              "start": 0,
+              "username": "wwwAlce4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126008194661298291",
+        "in_reply_to_user_id": "1357966984361750528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126006570928709707",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwwAlce4 慕唐毓文的可能没有，但是在优绩主义下给岛娘当狗的人不仅有而且多了，还把他的成就视为跨子的骄傲，冰棍和寒涟漪就是两个例子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1357966984361750528",
+        "conversation_id": "2125977613088993304",
+        "created_at": "2026-11-26T17:34:00.000Z",
+        "display_text_range": [
+          14,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:34:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126006570928709707"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126006570928709707",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125977613088993304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 这是我最近一直在思考的问题。不只是炒作，就正如你提到的，有时候我也好奇为什么有的人能够那么乐子。在他们的世界里伤害他人，忽视他人感受，放弃所有关系中的责任感，并在他人身上取乐好像是一个非常正当的行为。而这种人往往还伴随着慕强等心理。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126008194661298291",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2316,
+          "following_count": 1247,
+          "like_count": 4327,
+          "listed_count": 1,
+          "media_count": 847,
+          "tweet_count": 6252
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-06T08:19:01.000Z",
+        "description": "人性恋｜游离在湾区的一具丧尸｜深圳 香港 广州 佛山｜里推请私信丨包容一切丨❤️小型曼波妻 @HappyHejsDay｜❤️大型曼波妻@Fe_ions｜🐶宿舍宠物 @Stephen34881487｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 46,
+                "username": "HappyHejsDay"
+              },
+              {
+                "end": 75,
+                "start": 67,
+                "username": "Fe_ions"
+              },
+              {
+                "end": 98,
+                "start": 82,
+                "username": "Stephen34881487"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wwwwalce4",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wwwwalce4",
+                "start": 0,
+                "url": "https://t.co/opIe9CQ5TE"
+              }
+            ]
+          }
+        },
+        "id": "1357966984361750528",
+        "is_identity_verified": false,
+        "location": "GBA",
+        "most_recent_tweet_id": "2126008168702697566",
+        "name": "麟",
+        "pinned_tweet_id": "2101325325452128469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1357966984361750528/1769660502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761774979438522368/RWHiCjBN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 650,
+          "following_count": 892,
+          "like_count": 6382,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 2413
+        },
+        "url": "https://t.co/opIe9CQ5TE",
+        "username": "wwwAlce4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

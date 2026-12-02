@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123240765950411079",
+    "created_at": "2026-11-19T02:23:41.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:23:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123240765950411079"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yourmaodie/sta…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/yourmaodie/status/2123235906505326830",
+          "start": 27,
+          "url": "https://t.co/TE316ZF21h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123240765950411079",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123235906505326830",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有点搞笑了\n太喜欢揣测了\n这种人还要不要跟他说话呀？ https://t.co/TE316ZF21h"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123240765950411079",
+        "created_at": "2026-11-19T02:23:41.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:23:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123240765950411079"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yourmaodie/sta…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/yourmaodie/status/2123235906505326830",
+              "start": 27,
+              "url": "https://t.co/TE316ZF21h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123240765950411079",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123235906505326830",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有点搞笑了\n太喜欢揣测了\n这种人还要不要跟他说话呀？ https://t.co/TE316ZF21h"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935251668188413955",
+        "conversation_id": "2123235906505326830",
+        "created_at": "2026-11-19T02:04:22.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:04:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123235906505326830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Zh40Le1ZOOB/st…",
+              "end": 23,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123230130055360557?a=pxb0y4U-WFIsq5APd6k&s=19",
+              "start": 0,
+              "url": "https://t.co/U4oevOzSG2"
+            },
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2122950993507983491",
+              "start": 43,
+              "url": "https://t.co/Htb88ckPRg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123235906505326830",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122950993507983491",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/U4oevOzSG2是货到不了被迫脱离还是主动脱离也存疑嗷 https://t.co/Htb88ckPRg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123240765950411079",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2266,
+          "following_count": 1235,
+          "like_count": 4041,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5832
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-18T08:22:23.000Z",
+        "description": "让我访问！ @Tropicalfish_ov",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 6,
+                "username": "Tropicalfish_ov"
+              }
+            ]
+          }
+        },
+        "id": "1935251668188413955",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123240678113341650",
+        "name": "访问码语者",
+        "pinned_tweet_id": "2099269431545450602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935251668188413955/1793735567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107808725721624576/1YuUc9KT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 721,
+          "like_count": 7071,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 3935
+        },
+        "url": "",
+        "username": "yourmaodie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

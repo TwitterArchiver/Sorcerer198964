@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2118310381798240591",
+    "created_at": "2026-11-06T04:30:16.000Z",
+    "display_text_range": [
+      42,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:30:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118561579042238665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1738907027362209792",
+          "start": 0,
+          "username": "ElysiumFengxuan"
+        },
+        {
+          "end": 25,
+          "id": "2079431751332757504",
+          "start": 17,
+          "username": "ygsmdxh"
+        },
+        {
+          "end": 41,
+          "id": "1757076114739003392",
+          "start": 26,
+          "username": "SheilaBank7509"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118561579042238665",
+    "in_reply_to_user_id": "1738907027362209792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118558934416142455",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ElysiumFengxuan @ygsmdxh @SheilaBank7509 事实上甚至不需要举报者，这位跨性别被抓的直接原因是被举报，而深层原因是整个社会特别是女性对跨性别者的不尊重和歧视"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2118310381798240591",
+        "created_at": "2026-11-06T04:30:16.000Z",
+        "display_text_range": [
+          42,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118561579042238665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1738907027362209792",
+              "start": 0,
+              "username": "ElysiumFengxuan"
+            },
+            {
+              "end": 25,
+              "id": "2079431751332757504",
+              "start": 17,
+              "username": "ygsmdxh"
+            },
+            {
+              "end": 41,
+              "id": "1757076114739003392",
+              "start": 26,
+              "username": "SheilaBank7509"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118561579042238665",
+        "in_reply_to_user_id": "1738907027362209792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118558934416142455",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ElysiumFengxuan @ygsmdxh @SheilaBank7509 事实上甚至不需要举报者，这位跨性别被抓的直接原因是被举报，而深层原因是整个社会特别是女性对跨性别者的不尊重和歧视"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1738907027362209792",
+        "conversation_id": "2118310381798240591",
+        "created_at": "2026-11-06T04:19:45.000Z",
+        "display_text_range": [
+          39,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:19:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118558934416142455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2079431751332757504",
+              "start": 0,
+              "username": "ygsmdxh"
+            },
+            {
+              "end": 22,
+              "id": "2041449281677045760",
+              "start": 9,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 38,
+              "id": "1757076114739003392",
+              "start": 23,
+              "username": "SheilaBank7509"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118558934416142455",
+        "in_reply_to_user_id": "2079431751332757504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118544042447524130",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ygsmdxh @Sorcerer1311 @SheilaBank7509 该这个事件的举报者为女人，不骂举报者骂你吗?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118561579042238665",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1211,
+          "like_count": 3742,
+          "listed_count": 1,
+          "media_count": 760,
+          "tweet_count": 5346
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-24T12:58:46.000Z",
+        "description": "可以叫我凤轩或贝茹忧||是只猫猫||她?它?||HRT 2024.05.23||178cm55kg||已有对象||妹妹 @JoelQinmetme ||欢迎互fo||推上私信加QQvx||希望交朋友||有记录以来凤轩三代||摆烂当猫ing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 60,
+                "username": "JoelQinmetme"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zako.beer",
+                "end": 23,
+                "expanded_url": "http://zako.beer",
+                "start": 0,
+                "url": "https://t.co/Ol6MCVqEKi"
+              }
+            ]
+          }
+        },
+        "id": "1738907027362209792",
+        "is_identity_verified": false,
+        "location": "笼子里",
+        "most_recent_tweet_id": "2118558934416142455",
+        "name": "贝茹忧_凤轩🐱🌱",
+        "pinned_tweet_id": "2037128205392634265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738907027362209792/1789882797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101546714071207936/snJkNMSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2901,
+          "following_count": 2879,
+          "like_count": 8578,
+          "listed_count": 10,
+          "media_count": 1462,
+          "tweet_count": 11711
+        },
+        "url": "https://t.co/Ol6MCVqEKi",
+        "username": "ElysiumFengxuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T05:03:45.000Z",
+        "description": "",
+        "id": "2079431751332757504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118544272727462338",
+        "name": "moon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079431751332757504/1785086073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081427655094890496/LB2XRtdH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 22,
+          "like_count": 1774,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 669
+        },
+        "url": "",
+        "username": "ygsmdxh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T16:16:09.000Z",
+        "description": "喵喵喵～超喜欢二次元一枚的小男娘呀🤲🏻平时就喜欢cos 买谷子周边",
+        "id": "1757076114739003392",
+        "is_identity_verified": false,
+        "location": " Buffalo ",
+        "most_recent_tweet_id": "2118419684043391334",
+        "name": "🍥iam阿lan",
+        "pinned_tweet_id": "2043603720924279212",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757076114739003392/1779812421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054501371303612416/uE__6eHO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4490,
+          "following_count": 1144,
+          "like_count": 1843,
+          "listed_count": 17,
+          "media_count": 88,
+          "tweet_count": 612
+        },
+        "url": "",
+        "username": "SheilaBank7509",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

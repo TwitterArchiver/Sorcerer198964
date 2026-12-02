@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123059904244294118",
+    "created_at": "2026-11-18T21:24:58.000Z",
+    "display_text_range": [
+      24,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:24:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123165591137812806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1013526829",
+          "start": 0,
+          "username": "TGbabycost"
+        },
+        {
+          "end": 23,
+          "id": "1943276379451330563",
+          "start": 12,
+          "username": "MingQiSJDY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123165591137812806",
+    "in_reply_to_user_id": "1013526829",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123100604847329349",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TGbabycost @MingQiSJDY 夏娜是那个灼眼吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123059904244294118",
+        "created_at": "2026-11-18T21:24:58.000Z",
+        "display_text_range": [
+          24,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:24:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123165591137812806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1013526829",
+              "start": 0,
+              "username": "TGbabycost"
+            },
+            {
+              "end": 23,
+              "id": "1943276379451330563",
+              "start": 12,
+              "username": "MingQiSJDY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123165591137812806",
+        "in_reply_to_user_id": "1013526829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123100604847329349",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TGbabycost @MingQiSJDY 夏娜是那个灼眼吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1013526829",
+        "conversation_id": "2123059904244294118",
+        "created_at": "2026-11-18T17:06:44.000Z",
+        "display_text_range": [
+          12,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:06:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123100604847329349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1943276379451330563",
+              "start": 0,
+              "username": "MingQiSJDY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123100604847329349",
+        "in_reply_to_user_id": "1943276379451330563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1409,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123059904244294118",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MingQiSJDY 这算啥呀，od圈当皇帝的咋可能没钱？之前有个叫夏娜的他妈一家公司就有1.6个亿了。\n\n爱德华自称自己有红色基因，说自己亲戚全是当官的情况基本属实\n\n420上的是私立初中学校，家里随便注册资本就是上千万了，正好和小唐是一个阶级\n\n电子妈咪亲爹是警察爷爷是人大代表。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123165591137812806",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2269,
+          "following_count": 1236,
+          "like_count": 4032,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5781
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "兴趣使然的老鼠\n\n我屋桥底乐无忧 \n远离喧嚣避俗流\n世人笑我流离客 \n我笑他人瞎忙活\n\n初来人间不知苦 \n潦草半生一身无 \n转身回望来时路 \n才知生时为何哭",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/babycost",
+                "end": 23,
+                "expanded_url": "http://t.me/babycost",
+                "start": 0,
+                "url": "https://t.co/7SzUBiJ5EI"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "难民营",
+        "most_recent_tweet_id": "2123157076104864116",
+        "name": "callum",
+        "pinned_tweet_id": "2120971090973565265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1790689310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120641217847259136/OwsjmCnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3990,
+          "following_count": 168,
+          "like_count": 219,
+          "listed_count": 3,
+          "media_count": 508,
+          "tweet_count": 42651
+        },
+        "url": "https://t.co/7SzUBiJ5EI",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.2k26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 重度躁狂转双相\n神秘的地雷系恶俗人妖...\n不想当好人的好人，为消灭施暴者尽力。\n爱师@Lonestar6072\n妹妹@xiaosuda567\n小徒弟@aextreme1677194",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 89,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 117,
+                "start": 105,
+                "username": "xiaosuda567"
+              },
+              {
+                "end": 137,
+                "start": 121,
+                "username": "aextreme1677194"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2123060215079969134",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795003867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120355831099392000/JZ_rnGko_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 567,
+          "following_count": 515,
+          "like_count": 464,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 265
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

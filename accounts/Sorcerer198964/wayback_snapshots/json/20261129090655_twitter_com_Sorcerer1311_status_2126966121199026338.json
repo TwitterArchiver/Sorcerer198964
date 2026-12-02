@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2126966121199026338",
+    "created_at": "2026-11-29T09:06:55.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:06:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126966121199026338"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2041449281677045760",
+          "start": 3,
+          "username": "Sorcerer1311"
+        },
+        {
+          "end": 33,
+          "id": "2060632417153503234",
+          "start": 18,
+          "username": "AsahinaShikure"
+        },
+        {
+          "end": 49,
+          "id": "1529658600649539584",
+          "start": 34,
+          "username": "DrSunan2022422"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126966121199026338",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126966061241446619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sorcerer1311: @AsahinaShikure @DrSunan2022422 差不多得了，为什么这么多人拿跨圈来说事，能不能把它当成一个正常人？最开始被拿来挡刀和被利用的也是跨圈，现在又要跨圈保持克制，你跨圈就是这样被各路皇帝戏耍而不自知"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2126966121199026338",
+        "created_at": "2026-11-29T09:06:55.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126966121199026338"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2041449281677045760",
+              "start": 3,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 33,
+              "id": "2060632417153503234",
+              "start": 18,
+              "username": "AsahinaShikure"
+            },
+            {
+              "end": 49,
+              "id": "1529658600649539584",
+              "start": 34,
+              "username": "DrSunan2022422"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126966121199026338",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126966061241446619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sorcerer1311: @AsahinaShikure @DrSunan2022422 差不多得了，为什么这么多人拿跨圈来说事，能不能把它当成一个正常人？最开始被拿来挡刀和被利用的也是跨圈，现在又要跨圈保持克制，你跨圈就是这样被各路皇帝戏耍而不自知"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2126924803214848093",
+        "created_at": "2026-11-29T09:06:40.000Z",
+        "display_text_range": [
+          32,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:06:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126966061241446619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2060632417153503234",
+              "start": 0,
+              "username": "AsahinaShikure"
+            },
+            {
+              "end": 31,
+              "id": "1529658600649539584",
+              "start": 16,
+              "username": "DrSunan2022422"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126966061241446619",
+        "in_reply_to_user_id": "2060632417153503234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126924803214848093",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AsahinaShikure @DrSunan2022422 差不多得了，为什么这么多人拿跨圈来说事，能不能把它当成一个正常人？最开始被拿来挡刀和被利用的也是跨圈，现在又要跨圈保持克制，你跨圈就是这样被各路皇帝戏耍而不自知"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126966121199026338",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2330,
+          "following_count": 1252,
+          "like_count": 4414,
+          "listed_count": 1,
+          "media_count": 852,
+          "tweet_count": 6314
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T08:01:21.000Z",
+        "description": "She/Her 🇸🇬 | 15 | Sec 4 | MtF🏳️‍⚧️| President of @urggov | Project Sekai | Mafuyu ❄️& Mizuki 🎀 ❤️| 🇺🇸🇨🇳🇯🇵🇫🇷 | Love: @Lzy2859905CH | Social Science",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 49,
+                "username": "urggov"
+              },
+              {
+                "end": 129,
+                "start": 116,
+                "username": "Lzy2859905CH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "president.gov-urg.net",
+                "end": 23,
+                "expanded_url": "https://president.gov-urg.net/",
+                "start": 0,
+                "url": "https://t.co/qO9KGP3jOc"
+              }
+            ]
+          }
+        },
+        "id": "2060632417153503234",
+        "is_identity_verified": false,
+        "location": "🇸🇬 ‎♡ Empty Sekai",
+        "most_recent_tweet_id": "2126946977489232306",
+        "name": "朝比奈丶志暮 Asahina Shikure🏳️‍⚧️",
+        "pinned_tweet_id": "2116462011790041100",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060632417153503234/1795879036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091024711375368192/sRv1R2U2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3009,
+          "following_count": 2125,
+          "like_count": 8536,
+          "listed_count": 16,
+          "media_count": 432,
+          "tweet_count": 1367
+        },
+        "url": "https://t.co/qO9KGP3jOc",
+        "username": "AsahinaShikure",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-26T03:00:24.000Z",
+        "description": "现役已过期jk/土豆地雷系中的土豆皇帝/喜欢油豆腐的神奇狐狸 | 要素过多啥都能聊 | 我还真是les（纯种ppl | 日语英语学习中 |睿智的P社玩家｜看到有趣的人会回关｜最闹麻的主任@CnDiode｜里号@DrSunan_SCP 只过熟人，会发日常照",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 93,
+                "username": "CnDiode"
+              },
+              {
+                "end": 116,
+                "start": 104,
+                "username": "DrSunan_SCP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4UuaJG8eYodjO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4UuaJG8eYodjOTRl",
+                "start": 0,
+                "url": "https://t.co/chVB6fbTQC"
+              }
+            ]
+          }
+        },
+        "id": "1529658600649539584",
+        "is_identity_verified": false,
+        "location": "SCP基金会中国分部34号站点",
+        "most_recent_tweet_id": "2126964738416640296",
+        "name": "SCP-Dr.Sunan🐾",
+        "pinned_tweet_id": "1977929373727834336",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529658600649539584/1657876570",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1530385867826556928/p_rx1WWI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4063,
+          "following_count": 1156,
+          "like_count": 78835,
+          "listed_count": 13,
+          "media_count": 422,
+          "tweet_count": 8128
+        },
+        "url": "https://t.co/chVB6fbTQC",
+        "username": "DrSunan2022422",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

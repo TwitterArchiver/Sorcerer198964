@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2124044617439912282",
+    "created_at": "2026-11-21T09:38:33.000Z",
+    "display_text_range": [
+      48,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:38:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124074980224974870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2025161238867775488",
+          "start": 0,
+          "username": "Blanket_Suffer"
+        },
+        {
+          "end": 30,
+          "id": "1916817753635426304",
+          "start": 16,
+          "username": "Goldwater8964"
+        },
+        {
+          "end": 47,
+          "id": "1321669367029882881",
+          "start": 31,
+          "username": "xixixixixijiang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124074980224974870",
+    "in_reply_to_user_id": "2025161238867775488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124044617439912282",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Blanket_Suffer @Goldwater8964 @xixixixixijiang 我兄弟做饭水平真可以的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2893,
+        "media_key": "3_2124044604505006080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXofUGqbIAAawEO.jpg",
+        "width": 3857
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2124044617439912282",
+        "created_at": "2026-11-21T09:38:33.000Z",
+        "display_text_range": [
+          48,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124074980224974870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2025161238867775488",
+              "start": 0,
+              "username": "Blanket_Suffer"
+            },
+            {
+              "end": 30,
+              "id": "1916817753635426304",
+              "start": 16,
+              "username": "Goldwater8964"
+            },
+            {
+              "end": 47,
+              "id": "1321669367029882881",
+              "start": 31,
+              "username": "xixixixixijiang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124074980224974870",
+        "in_reply_to_user_id": "2025161238867775488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124044617439912282",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Blanket_Suffer @Goldwater8964 @xixixixixijiang 我兄弟做饭水平真可以的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124044604505006080"
+          ]
+        },
+        "author_id": "2025161238867775488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2124044617439912282",
+        "created_at": "2026-11-21T07:37:54.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:37:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124044617439912282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1916817753635426304",
+              "start": 3,
+              "username": "Goldwater8964"
+            },
+            {
+              "end": 36,
+              "id": "1321669367029882881",
+              "start": 20,
+              "username": "xixixixixijiang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dlnpn8qzEa",
+              "end": 65,
+              "expanded_url": "https://x.com/Blanket_Suffer/status/2124044617439912282/photo/1",
+              "media_key": "3_2124044604505006080",
+              "start": 42,
+              "url": "https://t.co/Dlnpn8qzEa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124044617439912282",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124044604505006080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 94,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天 @Goldwater8964 和 @xixixixixijiang 家的饭！ https://t.co/Dlnpn8qzEa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124074980224974870",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2277,
+          "following_count": 1234,
+          "like_count": 4098,
+          "listed_count": 1,
+          "media_count": 820,
+          "tweet_count": 6009
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-21T10:50:48.000Z",
+        "description": "シドニー在住謎陰湿マスクマンの雑多裏垢 mtx/non-binary HRTおばはんが薬たっぷりので安泰！オタクネタキモいほど詳し🐖 中/日/EN🉑\n\n*日常倾倒情绪垃圾纯发泄没有要针对任何人或事如果冒犯了你请私信辱骂我让我爽谢谢",
+        "id": "2025161238867775488",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2124044617439912282",
+        "name": "被窝流浪",
+        "pinned_tweet_id": "2025785731743117777",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025161238867775488/1792370662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111981405131706368/jr9PFFwb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 61,
+          "like_count": 403,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 104
+        },
+        "url": "",
+        "username": "Blanket_Suffer",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-28T11:32:29.000Z",
+        "description": "成和败努力尝试\n人若有志应该不怕迟\n谁人在我未为意\n成就靠真本事\n做个真的汉子\n承担起苦痛跟失意",
+        "id": "1916817753635426304",
+        "is_identity_verified": true,
+        "location": "Auckland🇳🇿/Sydeny🇦🇺",
+        "most_recent_tweet_id": "2124067150864515535",
+        "name": "Friedrich🇳🇿🇦🇺",
+        "pinned_tweet_id": "2104186090844475548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916817753635426304/1787310277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065133243230265344/6BqOTcEn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2166,
+          "following_count": 1129,
+          "like_count": 11362,
+          "listed_count": 5,
+          "media_count": 593,
+          "tweet_count": 2237
+        },
+        "url": "",
+        "username": "Goldwater8964",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-29T04:25:22.000Z",
+        "description": "159/49.5kg/生产日期08.11.06\n来点涩图",
+        "id": "1321669367029882881",
+        "is_identity_verified": false,
+        "location": "Australia syd",
+        "most_recent_tweet_id": "2123938117975773670",
+        "name": "蛆爱",
+        "pinned_tweet_id": "1336418816209764353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1321669367029882881/1789526890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1387158958142414848/6FSQG88i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 271,
+          "like_count": 698,
+          "listed_count": 2,
+          "media_count": 11,
+          "tweet_count": 222
+        },
+        "url": "",
+        "username": "xixixixixijiang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

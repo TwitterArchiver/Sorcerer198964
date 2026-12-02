@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2126350893578940578",
+    "created_at": "2026-11-27T16:22:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:22:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126350893578940578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "854250925480845312",
+          "start": 3,
+          "username": "liulingyue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126350893578940578",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126231595635925332",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liulingyue: 我对于岛娘的看法始终是反对小鬼玩男娘图0烂梗、不尊重其性别认同，以及倒查过往言论等等，但我始终没有正面和她有过交流。\n\n为什么会这样，这就涉及到我的一些直觉和思考过程（剖析并尽可能完整准确描述自我内心想法实在有点难，想了很久才组织成语言）… ht…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 611,
+        "media_key": "3_2126231573917827072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHkWemXgAAoAMF.jpg",
+        "width": 454
+      },
+      {
+        "height": 3275,
+        "media_key": "3_2126231580918050816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHkW4rWcAA4DLe.jpg",
+        "width": 1469
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2126350893578940578",
+        "created_at": "2026-11-27T16:22:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:22:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126350893578940578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "854250925480845312",
+              "start": 3,
+              "username": "liulingyue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126350893578940578",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126231595635925332",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liulingyue: 我对于岛娘的看法始终是反对小鬼玩男娘图0烂梗、不尊重其性别认同，以及倒查过往言论等等，但我始终没有正面和她有过交流。\n\n为什么会这样，这就涉及到我的一些直觉和思考过程（剖析并尽可能完整准确描述自我内心想法实在有点难，想了很久才组织成语言）… ht…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126231573917827072",
+            "3_2126231580918050816"
+          ]
+        },
+        "author_id": "854250925480845312",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126231595635925332",
+        "created_at": "2026-11-27T08:28:10.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:28:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126231595635925332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ymIUzHr7YI",
+              "end": 143,
+              "expanded_url": "https://x.com/liulingyue/status/2126231595635925332/photo/1",
+              "media_key": "3_2126231573917827072",
+              "start": 120,
+              "url": "https://t.co/ymIUzHr7YI"
+            },
+            {
+              "display_url": "pic.x.com/ymIUzHr7YI",
+              "end": 143,
+              "expanded_url": "https://x.com/liulingyue/status/2126231595635925332/photo/2",
+              "media_key": "3_2126231580918050816",
+              "start": 120,
+              "url": "https://t.co/ymIUzHr7YI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126231595635925332",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126231573917827072"
+          },
+          {
+            "media_key": "3_2126231580918050816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我对于岛娘的看法始终是反对小鬼玩男娘图0烂梗、不尊重其性别认同，以及倒查过往言论等等，但我始终没有正面和她有过交流。\n\n为什么会这样，这就涉及到我的一些直觉和思考过程（剖析并尽可能完整准确描述自我内心想法实在有点难，想了很久才组织成语言）\n\n比较早之前知道她的账号，那时候应该是22年样子？就已经在月之暗面了，kimi的第一个模型还没发布。\n\n同时我注意到，在进入月之暗面之前，她与web3 虚拟币有很多关联，以及有过主导的项目。\n\n并且她的x号注册时间很老（2010年），再通过一些只言片语的往来信息，大概能建立起一个基本印象：30+的年龄、早年进入过谷歌、经常出国、连续踩中虚拟币/Web3/大模型三次红利风口、经济优渥。\n\n这些维度本身不构成道德污点，也不会被我用来武断定性，只是作为理解她视野、行动力和信息捕获能力的基础底色。\n\n但到这里开始，社达与功利的权重就必须纳入考虑范围，尤其是币圈和web3的项目运营方这个身份……\n\n币圈有好人吗（\n\n下一个维度在于，她持续高强度刷X（以前的蓝鸟），但日常推文没有什么活人感，极少涉及真实的内心想法，更像是一种公式化的运营，扮演意味很重，甚至有点用力过猛。\n\n以及，其实X有个特点，就是去掉蓝V炒作、币圈web3AI机器人、黄推这些东西后，是有种鲜活感的。时间线里总充斥着大量普通人的挣扎、沉重和无力，哪怕不发声，也很难完全不沾染一点气息。但她呈现出来的状态非常真空、非常抽离，像是在一个完全隔绝的气泡里单向输出。\n\n一个常年高强度冲浪、又一路踩中风口的人，把自己的展示面维持得滴水不漏，几乎看不到对普通人处境的任何真实共鸣，放在一起看，难免会让人想问：她究竟是怎么看待其他人的？那些夸赞她、鼓励她、和她互动的人？那些普通的、劳碌着的、挣扎着的芸芸众生？\n\n前些天看到大家都很开心，并为之振奋。类似于谷歌以前以前长期奉行的“不作恶”，多数时候我只能看着，让事情自己发展下去。\n\n后来的事基本印证了那些先前的预感，她自己发了一张聊天截图：一位已经重开的朋友找她帮忙，想买一点USDT，她当时回了一句“100k 以上再来找我”\n\n她发出来是想表示自己对当时的冷漠追悔莫及，但同一时间，她还在高强度和恶俗、炒作、甚至逼死和坑害过其他跨性别者的人互动。\n\n再者，墙内翻她言论旧账，她根本没有解释澄清的意思，连辩驳都没有，只是发了一些自己面对恶意时的情绪感触。\n\n关键是，其实她根本不在乎，那些讨伐她的人在她眼里和蝼蚁已经没什么区别了。\n\n那么其他人呢？\n\n到这一步，基本可以确定，她很难真诚对待其他人，其他人也很难成为她真正的朋友，所有的联系都是浮于表面的。\n\nx上也有我认为是真诚且让人印象深刻的，比如amber，她时不时会发一些争议性言论，也会对自己的家庭环境和背景有所哀怨。经常有人说她发暴论，但在我看来这是立体且真诚的，她会把自己不堪的一面展现出来，无论是物质上的还是精神上的。\n\n但话说回来，看着这一连串印证，我心里其实并没有什么痛快的感觉，反而有点惋惜和无力，因为她的自毁倾向与精神状态的问题也是真实的，我其实很想问：你的本心究竟在哪里呢？\n\n像她现在的状态，几乎很难有交心的朋友。那些围绕在周围的，觊觎、羡艳、欲望、仰慕、好奇、玩味，形形色色的心态……\n\n当然，这也不完全是她自身的问题。那样的身份、经历、背景几重叠加在一起，某种意义上她早就已经不在常人的圈子里了。但说到底，她可能又是孤独的吧，所以才会那么需要大众的瞩目与认可。\n\n包括之前她以前的币圈好友发的内容，字里行间也透着一股说不清的微妙感，整篇用来证明“我俩关系有多好”的文字，从头到尾却是收款、装穷、割韭菜、弃坑和风口，最后落在一句半真半假的“看着她挣钱比杀了我还难受”。\n\n这更像是一种混杂着慕强、不甘和江湖搭伙的复杂绑定，恰恰又印证了在她那样的生态位和行事逻辑里，连最亲近的旧友回忆起她，第一反应也是她的弄潮与算计，而不是什么真正平等、彼此珍重的交心。\n……\n\n突然想到《大佛普拉斯》里的一句台词，是导演黄信尧作为旁白，在肚财死后，菜埔第一次走进肚财那间像飞碟一样的破货柜屋，看到满屋子从夹娃娃机里夹来的毛绒娃娃，还有那个他完全陌生的私密角落时念出来的。\n\n“虽然现在已经是太空时代了，人类可以搭乘太空船到月球，但却永远没办法探索别人内心的宇宙。”\n\n菜埔和肚财朝夕相处，一起在警卫室里看行车记录仪、吃过期便当，彼此之间没有任何社交平台的滤镜，也没有什么利益伪装。菜埔原本以为自己早就把肚财看透了，穷困、窝囊、好色、没出息，人生一眼就能望到底；直到推开那扇门才发现，哪怕是离自己最近的人，心里依然藏着一整个他从来没踏足过的宇宙。\n\n同样的，无论其他人怎么看待，怎么理解，怎么描述，或许她内心深处那块真正驱动她自毁、孤独或者麻木的暗面，外人终究是落不下去脚的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 8886,
+          "like_count": 182,
+          "quote_count": 5,
+          "reply_count": 15,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "我对于岛娘的看法始终是反对小鬼玩男娘图0烂梗、不尊重其性别认同，以及倒查过往言论等等，但我始终没有正面和她有过交流。\n\n为什么会这样，这就涉及到我的一些直觉和思考过程（剖析并尽可能完整准确描述自我内心想法实在有点难，想了很久才组织成语言） https://t.co/ymIUzHr7YI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126350893578940578",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2321,
+          "following_count": 1248,
+          "like_count": 4349,
+          "listed_count": 1,
+          "media_count": 849,
+          "tweet_count": 6277
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-18T08:31:06.000Z",
+        "description": "速来接我回火星",
+        "id": "854250925480845312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126261063205163031",
+        "name": "panchiao🚩🏴🏴‍☠️🏳️‍⚧️🏳‍🌈",
+        "pinned_tweet_id": "2124028669165457434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/854250925480845312/1699180409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907841751840337924/31LJRKV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4248,
+          "following_count": 1477,
+          "like_count": 18895,
+          "listed_count": 15,
+          "media_count": 1099,
+          "tweet_count": 9478
+        },
+        "url": "",
+        "username": "liulingyue",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

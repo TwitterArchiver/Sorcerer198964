@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2127039317122097179",
+    "created_at": "2026-11-30T05:36:43.000Z",
+    "display_text_range": [
+      26,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T06:36:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127275612813590612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047476335220793344",
+          "start": 0,
+          "username": "86parsee86"
+        },
+        {
+          "end": 25,
+          "id": "2048347617630048256",
+          "start": 12,
+          "username": "xiaxia897340"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127275612813590612",
+    "in_reply_to_user_id": "2047476335220793344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127248876923175252",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@86parsee86 @xiaxia897340 看看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2127039317122097179",
+        "created_at": "2026-11-30T05:36:43.000Z",
+        "display_text_range": [
+          26,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127275612813590612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047476335220793344",
+              "start": 0,
+              "username": "86parsee86"
+            },
+            {
+              "end": 25,
+              "id": "2048347617630048256",
+              "start": 12,
+              "username": "xiaxia897340"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127275612813590612",
+        "in_reply_to_user_id": "2047476335220793344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127248876923175252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@86parsee86 @xiaxia897340 看看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047476335220793344",
+        "conversation_id": "2127039317122097179",
+        "created_at": "2026-11-30T03:50:29.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:50:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127248876923175252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2048347617630048256",
+              "start": 0,
+              "username": "xiaxia897340"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127248876923175252",
+        "in_reply_to_user_id": "2048347617630048256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127039317122097179",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaxia897340 怪不得变小了🥰🥰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2127275612813590612",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2335,
+          "following_count": 1251,
+          "like_count": 4448,
+          "listed_count": 1,
+          "media_count": 860,
+          "tweet_count": 6332
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T00:44:32.000Z",
+        "description": "05.3出厂/mtf/双相/hrt25.8.6/overdose/还在努力中/chunithm/到处羡慕人的柠檬精/软件在读/什么都不会/想要互fo🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "parseelemonade.cc",
+                "end": 23,
+                "expanded_url": "http://parseelemonade.cc",
+                "start": 0,
+                "url": "https://t.co/zHXhJAqrMv"
+              }
+            ]
+          }
+        },
+        "id": "2047476335220793344",
+        "is_identity_verified": false,
+        "location": "Stockholm, Sweden",
+        "most_recent_tweet_id": "2127248876923175252",
+        "name": "🏳️‍⚧️柠檬香精Parsee🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047476335220793344/1776992391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047477230100779008/io5uiFPc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 42,
+          "like_count": 132,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 221
+        },
+        "url": "https://t.co/zHXhJAqrMv",
+        "username": "86parsee86",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-26T10:25:23.000Z",
+        "description": "是一个宅男无人在意，一个纯man😭",
+        "id": "2048347617630048256",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2127271781732061290",
+        "name": "xia xia🏳️‍⚧️ 🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2124786226645573931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048347617630048256/1782058940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048347702614999040/eOzJLvT8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 15,
+          "like_count": 2038,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "xiaxia897340",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126739044478722048",
+        "3_2126739044432556032"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2126739068235198561",
+    "created_at": "2026-11-28T18:04:41.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T19:04:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126739068235198561"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rxsGJRb2H0",
+          "end": 94,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2126739068235198561/photo/1",
+          "media_key": "3_2126739044478722048",
+          "start": 71,
+          "url": "https://t.co/rxsGJRb2H0"
+        },
+        {
+          "display_url": "pic.x.com/rxsGJRb2H0",
+          "end": 94,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2126739068235198561/photo/2",
+          "media_key": "3_2126739044432556032",
+          "start": 71,
+          "url": "https://t.co/rxsGJRb2H0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126739068235198561",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126739044478722048"
+      },
+      {
+        "media_key": "3_2126739044432556032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今天晚上是超级正宗的印度菜\n素食咖喱奶豆腐，浓厚酱汁略带番茄的酸味，配上香料浓郁的羊肉米饭和茄子咖喱炖鱼\n平价美味又正宗呢，还得是本地人带路 https://t.co/rxsGJRb2H0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126739044478722048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOx5JwboAAZuSf.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126739044432556032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOx5JlbMAAvVfY.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126739044478722048",
+            "3_2126739044432556032"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126739068235198561",
+        "created_at": "2026-11-28T18:04:41.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126739068235198561"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxsGJRb2H0",
+              "end": 94,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2126739068235198561/photo/1",
+              "media_key": "3_2126739044478722048",
+              "start": 71,
+              "url": "https://t.co/rxsGJRb2H0"
+            },
+            {
+              "display_url": "pic.x.com/rxsGJRb2H0",
+              "end": 94,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2126739068235198561/photo/2",
+              "media_key": "3_2126739044432556032",
+              "start": 71,
+              "url": "https://t.co/rxsGJRb2H0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126739068235198561",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126739044478722048"
+          },
+          {
+            "media_key": "3_2126739044432556032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天晚上是超级正宗的印度菜\n素食咖喱奶豆腐，浓厚酱汁略带番茄的酸味，配上香料浓郁的羊肉米饭和茄子咖喱炖鱼\n平价美味又正宗呢，还得是本地人带路 https://t.co/rxsGJRb2H0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126739068235198561",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2328,
+          "following_count": 1253,
+          "like_count": 4404,
+          "listed_count": 1,
+          "media_count": 852,
+          "tweet_count": 6306
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

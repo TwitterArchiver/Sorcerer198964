@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123655992307314712",
+    "created_at": "2026-11-20T07:51:42.000Z",
+    "display_text_range": [
+      15,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:51:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123685702709956766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2045017079665844224",
+          "start": 0,
+          "username": "Fellow_Ashley"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123685702709956766",
+    "in_reply_to_user_id": "2045017079665844224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123655992307314712",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fellow_Ashley 没有区别，特鲁多都已经承认失败了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 632,
+        "media_key": "3_2123655984988205056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXi93eJasAABmt2.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123655992307314712",
+        "created_at": "2026-11-20T07:51:42.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:51:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123685702709956766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2045017079665844224",
+              "start": 0,
+              "username": "Fellow_Ashley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123685702709956766",
+        "in_reply_to_user_id": "2045017079665844224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123655992307314712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fellow_Ashley 没有区别，特鲁多都已经承认失败了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123655984988205056"
+          ]
+        },
+        "author_id": "2045017079665844224",
+        "conversation_id": "2123655992307314712",
+        "created_at": "2026-11-20T05:53:38.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:53:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123655992307314712"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7uKSZ5qOej",
+              "end": 47,
+              "expanded_url": "https://x.com/Fellow_Ashley/status/2123655992307314712/photo/1",
+              "media_key": "3_2123655984988205056",
+              "start": 24,
+              "url": "https://t.co/7uKSZ5qOej"
+            },
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123571514268393848",
+              "start": 48,
+              "url": "https://t.co/ybREiPoroj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123655992307314712",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123655984988205056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123571514268393848",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "&gt; 55%非正规平台\n&gt; ban掉 https://t.co/7uKSZ5qOej https://t.co/ybREiPoroj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123685702709956766",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272,
+          "following_count": 1232,
+          "like_count": 4071,
+          "listed_count": 1,
+          "media_count": 813,
+          "tweet_count": 5945
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T06:04:26.000Z",
+        "description": "萨文科夫梦女，纯正的革命投机家，啃继承制的尼格霍德，变异的社会自由主义者，旧政学系支持者，泛蓝然pro绿党太阳花，Grüne选民，吃牛排的无产阶级\n好宝宝: @bolckAshley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 79,
+                "username": "bolckAshley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ashlilith.straw.page",
+                "end": 23,
+                "expanded_url": "https://ashlilith.straw.page",
+                "start": 0,
+                "url": "https://t.co/rNpvyYYsBP"
+              }
+            ]
+          }
+        },
+        "id": "2045017079665844224",
+        "is_identity_verified": false,
+        "location": "Gensokyo",
+        "most_recent_tweet_id": "2123675308251615275",
+        "name": "Madeline J. Sorel",
+        "pinned_tweet_id": "2118095409654747427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045017079665844224/1785952910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116211893778178048/cGrY_l6g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 538,
+          "following_count": 823,
+          "like_count": 20734,
+          "listed_count": 3,
+          "media_count": 309,
+          "tweet_count": 6437
+        },
+        "url": "https://t.co/rNpvyYYsBP",
+        "username": "Fellow_Ashley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

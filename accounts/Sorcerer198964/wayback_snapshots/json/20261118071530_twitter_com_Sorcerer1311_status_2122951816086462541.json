@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2122951816086462541",
+    "created_at": "2026-11-18T07:15:30.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T08:15:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122951816086462541"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lovelyshuimao2…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/lovelyshuimao2/status/2122662014887837854",
+          "start": 27,
+          "url": "https://t.co/fgLKXN6v62"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122951816086462541",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122662014887837854",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哎\n每个找徐师傅的人都嘴硬觉得自己在做些什么伟大事情 https://t.co/fgLKXN6v62"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1581,
+        "media_key": "3_2122662003294752768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXU12HyaUAAh080.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2122951816086462541",
+        "created_at": "2026-11-18T07:15:30.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122951816086462541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lovelyshuimao2…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/lovelyshuimao2/status/2122662014887837854",
+              "start": 27,
+              "url": "https://t.co/fgLKXN6v62"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122951816086462541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122662014887837854",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哎\n每个找徐师傅的人都嘴硬觉得自己在做些什么伟大事情 https://t.co/fgLKXN6v62"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122662003294752768"
+          ]
+        },
+        "author_id": "1700191122956627969",
+        "conversation_id": "2122662014887837854",
+        "created_at": "2026-11-17T12:03:56.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122662014887837854"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Il9qxACbPC",
+              "end": 71,
+              "expanded_url": "https://x.com/lovelyshuimao2/status/2122662014887837854/photo/1",
+              "media_key": "3_2122662003294752768",
+              "start": 48,
+              "url": "https://t.co/Il9qxACbPC"
+            },
+            {
+              "display_url": "x.com/lovelyshuimao2…",
+              "end": 95,
+              "expanded_url": "https://twitter.com/lovelyshuimao2/status/2121913194876936299",
+              "start": 72,
+              "url": "https://t.co/M1MEqTRmZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122662014887837854",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122662003294752768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 27778,
+          "like_count": 119,
+          "quote_count": 36,
+          "reply_count": 66,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121913194876936299",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "已经联系上徐师傅了\n从空想到科学的伟大胜利！\n下周我将会接受徐师傅的采访，谁在杭州的可以一起来 https://t.co/Il9qxACbPC https://t.co/M1MEqTRmZD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2122951816086462541",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2262,
+          "following_count": 1238,
+          "like_count": 4009,
+          "listed_count": 1,
+          "media_count": 796,
+          "tweet_count": 5647
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T16:55:32.000Z",
+        "description": "🐱神仙水水猫\n🙋🏻‍♀️提問box——————↓\n @kilock_1208",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "kilock_1208"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lovely%E6%B0%B4",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lovely%E6%B0%B4",
+                "start": 0,
+                "url": "https://t.co/3pZSTL2frq"
+              }
+            ]
+          }
+        },
+        "id": "1700191122956627969",
+        "is_identity_verified": false,
+        "location": "距離你4.3km",
+        "most_recent_tweet_id": "2122949703956680905",
+        "name": "lovely水",
+        "pinned_tweet_id": "2117302095636480404",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700191122956627969/1791274967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107387309842903041/mFdLwq3B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 8,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 413
+        },
+        "url": "https://t.co/3pZSTL2frq",
+        "username": "lovelyshuimao2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

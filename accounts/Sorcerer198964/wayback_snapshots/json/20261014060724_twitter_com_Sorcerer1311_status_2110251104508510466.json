@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2110208788682920069",
+    "created_at": "2026-10-14T06:07:24.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T07:07:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110251104508510466"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2050358642327625728",
+          "start": 0,
+          "username": "PoWang41108"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110251104508510466",
+    "in_reply_to_user_id": "2050358642327625728",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110240918985191709",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PoWang41108 你耍山地那当然"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2218,
+        "height": 1280,
+        "media_key": "13_2110240872277389312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110240872277389312/img/O_hB5kXSD8_dlPkk.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110240872277389312/vid/avc1/320x568/Re2S3TO_aVg3_SPW.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110240872277389312/vid/avc1/480x852/pPdfOnpNt5u8iRcl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110240872277389312/vid/avc1/720x1280/mIbq_cxcHrHC5IGR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110240872277389312/pl/tBVuzrOBwYUwvBNN.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2110208788682920069",
+        "created_at": "2026-10-14T06:07:24.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:07:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110251104508510466"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2050358642327625728",
+              "start": 0,
+              "username": "PoWang41108"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110251104508510466",
+        "in_reply_to_user_id": "2050358642327625728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110240918985191709",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PoWang41108 你耍山地那当然"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110240872277389312"
+          ]
+        },
+        "author_id": "2050358642327625728",
+        "conversation_id": "2110208788682920069",
+        "created_at": "2026-10-14T05:26:56.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:26:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110240918985191709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XJDUYY4PCF",
+              "end": 45,
+              "expanded_url": "https://x.com/PoWang41108/status/2110240918985191709/video/1",
+              "media_key": "13_2110240872277389312",
+              "start": 22,
+              "url": "https://t.co/XJDUYY4PCF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110240918985191709",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110240872277389312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110208788682920069",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 对腿部冲击少😁 https://t.co/XJDUYY4PCF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 985本科在读 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2110251104508510466",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1766,
+          "following_count": 1179,
+          "like_count": 3441,
+          "listed_count": 3,
+          "media_count": 702,
+          "tweet_count": 4909
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-01T23:36:44.000Z",
+        "description": "出厂1978.13.32 | 67岁 ｜91证书｜抖音永久封禁2026.10.4｜ 2026.9.23大制北投保安 | 北投拆迁队｜旧名字：intend | 专治北投+soho保安",
+        "id": "2050358642327625728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110240918985191709",
+        "name": "吴奥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050358642327625728/1791215805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107137924676616192/vM_1JSNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 26,
+          "like_count": 645,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "PoWang41108",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

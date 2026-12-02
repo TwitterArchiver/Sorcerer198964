@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2119690606981058645",
+    "created_at": "2026-11-09T07:59:24.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T08:59:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119701375424884983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "949885601444020224",
+          "start": 0,
+          "username": "AnarchyUnity3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119701375424884983",
+    "in_reply_to_user_id": "949885601444020224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119690606981058645",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnarchyUnity3 蹲测评"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119690606981058645].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119690606981058645",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119690606981058645"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2119690606981058645",
+        "created_at": "2026-11-09T07:59:24.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T08:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119701375424884983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "949885601444020224",
+              "start": 0,
+              "username": "AnarchyUnity3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119701375424884983",
+        "in_reply_to_user_id": "949885601444020224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119690606981058645",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnarchyUnity3 蹲测评"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2119701375424884983",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2169,
+          "following_count": 1215,
+          "like_count": 3817,
+          "listed_count": 1,
+          "media_count": 775,
+          "tweet_count": 5447
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️助理@purity1415742/正在期盼大麻与致幻剂合法化\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 59,
+                "username": "purity1415742"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 117,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 94,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2118666092830949837",
+        "name": "安那其联盟的三次方👾（虚无版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1793590483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 327,
+          "following_count": 158,
+          "like_count": 230,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 189
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2118551182469963973",
+    "created_at": "2026-11-06T03:48:57.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T04:48:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118551182469963973"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kazama0098/sta…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/kazama0098/status/2118538847852331095",
+          "start": 10,
+          "url": "https://t.co/DMbG5chJ0s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118551182469963973",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118538847852331095",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跨女权还能说话吗😄 https://t.co/DMbG5chJ0s"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118538842911449089",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWaP2maaoAErfis.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2118551182469963973",
+        "created_at": "2026-11-06T03:48:57.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:48:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118551182469963973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kazama0098/sta…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/kazama0098/status/2118538847852331095",
+              "start": 10,
+              "url": "https://t.co/DMbG5chJ0s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118551182469963973",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118538847852331095",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨女权还能说话吗😄 https://t.co/DMbG5chJ0s"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118538842911449089"
+          ]
+        },
+        "author_id": "1886987398762147841",
+        "conversation_id": "2118310381798240591",
+        "created_at": "2026-11-06T02:59:56.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:59:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118538847852331095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1757076114739003392",
+              "start": 0,
+              "username": "SheilaBank7509"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cVw5d5iTkG",
+              "end": 57,
+              "expanded_url": "https://x.com/kazama0098/status/2118538847852331095/photo/1",
+              "media_key": "3_2118538842911449089",
+              "start": 34,
+              "url": "https://t.co/cVw5d5iTkG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118538847852331095",
+        "in_reply_to_user_id": "1757076114739003392",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118538842911449089"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 298,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118402787981812137",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SheilaBank7509 这种事情很多，怎么就不长记性呢…… https://t.co/cVw5d5iTkG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118551182469963973",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 1210,
+          "like_count": 3741,
+          "listed_count": 1,
+          "media_count": 760,
+          "tweet_count": 5340
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-05T03:57:33.000Z",
+        "description": "小号：@Celeste9024",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "Celeste9024"
+              }
+            ]
+          }
+        },
+        "id": "1886987398762147841",
+        "is_identity_verified": false,
+        "location": "南极洲",
+        "most_recent_tweet_id": "2118545143783624793",
+        "name": "風間海明",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886987398762147841/1741750385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886991168246018048/V6O9brvz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74,
+          "following_count": 191,
+          "like_count": 6170,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1324
+        },
+        "url": "",
+        "username": "kazama0098",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T16:16:09.000Z",
+        "description": "喵喵喵～超喜欢二次元一枚的小男娘呀🤲🏻平时就喜欢cos 买谷子周边",
+        "id": "1757076114739003392",
+        "is_identity_verified": false,
+        "location": " Buffalo ",
+        "most_recent_tweet_id": "2118419684043391334",
+        "name": "🍥iam阿lan",
+        "pinned_tweet_id": "2043603720924279212",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757076114739003392/1779812421",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054501371303612416/uE__6eHO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4476,
+          "following_count": 1144,
+          "like_count": 1843,
+          "listed_count": 17,
+          "media_count": 88,
+          "tweet_count": 612
+        },
+        "url": "",
+        "username": "SheilaBank7509",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

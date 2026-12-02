@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2124140303439577273",
+    "created_at": "2026-11-21T16:39:31.000Z",
+    "display_text_range": [
+      16,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T17:39:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124180920509083871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119089411485048833",
+          "start": 0,
+          "username": "LynnYvonne_233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124180920509083871",
+    "in_reply_to_user_id": "2119089411485048833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124140303439577273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LynnYvonne_233 牛逼，那你怎么还上推"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124140291620016128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp2V08bEAAfP-t.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124140291628408832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp2V0-bIAAoax1.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2124140303439577273",
+        "created_at": "2026-11-21T16:39:31.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:39:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124180920509083871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119089411485048833",
+              "start": 0,
+              "username": "LynnYvonne_233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124180920509083871",
+        "in_reply_to_user_id": "2119089411485048833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124140303439577273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LynnYvonne_233 牛逼，那你怎么还上推"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124140291620016128",
+            "3_2124140291628408832"
+          ]
+        },
+        "author_id": "2119089411485048833",
+        "conversation_id": "2124140303439577273",
+        "created_at": "2026-11-21T13:58:07.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:58:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124140303439577273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3d7SlCLbka",
+              "end": 166,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2124140303439577273/photo/1",
+              "media_key": "3_2124140291620016128",
+              "start": 143,
+              "url": "https://t.co/3d7SlCLbka"
+            },
+            {
+              "display_url": "pic.x.com/3d7SlCLbka",
+              "end": 166,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2124140303439577273/photo/2",
+              "media_key": "3_2124140291628408832",
+              "start": 143,
+              "url": "https://t.co/3d7SlCLbka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124140303439577273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124140291620016128"
+          },
+          {
+            "media_key": "3_2124140291628408832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 4763,
+          "like_count": 29,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这是整件事情发生的经过，基本属实\n只有一处，是咱们社团的四个人一起约定、拉人的，但是咱为了不让他们卷入这件事，选择了隐瞒\n但没想到现在事情这么大，咱似乎有点承担不起了呢…不知道会开除/停学/留校观察\n对不起杨崇志，连累你了…对不起…\n咱知道自己错了，也不想再为自己辩解，不要连累任何人 https://t.co/3d7SlCLbka"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124180920509083871",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2275,
+          "following_count": 1235,
+          "like_count": 4119,
+          "listed_count": 1,
+          "media_count": 823,
+          "tweet_count": 6042
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T15:29:49.000Z",
+        "description": "你好呀",
+        "id": "2119089411485048833",
+        "is_identity_verified": false,
+        "location": "(つ´ω`)つ",
+        "most_recent_tweet_id": "2124179286492172759",
+        "name": "万令仪🍥",
+        "pinned_tweet_id": "2122321816605880802",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119089411485048833/1794128009",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123454058837295108/xfIRwdxT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 380,
+          "like_count": 106,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 152
+        },
+        "url": "",
+        "username": "LynnYvonne_233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

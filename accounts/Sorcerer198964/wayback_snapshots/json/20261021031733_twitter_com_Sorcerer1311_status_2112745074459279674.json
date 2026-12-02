@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2112536128456950075",
+    "created_at": "2026-10-21T03:17:33.000Z",
+    "display_text_range": [
+      8,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T04:17:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112745074459279674"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1619329033082376194",
+          "start": 0,
+          "username": "AUKFPV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112745074459279674",
+    "in_reply_to_user_id": "1619329033082376194",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112616322056237271",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AUKFPV 如果认为粉蓝白配色及面向圈内销售的二创产品是具有明确意识形态含义和身份识别度的\n那我们可以思考一下我们购买某样东西的最核心理由并不是所谓的设计，而是这种社群的意识形态标志和延伸，此外这种设计并不值钱（GPT五分钟就能出几十张图）\n以此把公共产品卖贵十几倍当然值得谴责，我又没说他违法"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2112536128456950075",
+        "created_at": "2026-10-21T03:17:33.000Z",
+        "display_text_range": [
+          8,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T04:17:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112745074459279674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1619329033082376194",
+              "start": 0,
+              "username": "AUKFPV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112745074459279674",
+        "in_reply_to_user_id": "1619329033082376194",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112616322056237271",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AUKFPV 如果认为粉蓝白配色及面向圈内销售的二创产品是具有明确意识形态含义和身份识别度的\n那我们可以思考一下我们购买某样东西的最核心理由并不是所谓的设计，而是这种社群的意识形态标志和延伸，此外这种设计并不值钱（GPT五分钟就能出几十张图）\n以此把公共产品卖贵十几倍当然值得谴责，我又没说他违法"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1619329033082376194",
+        "conversation_id": "2112536128456950075",
+        "created_at": "2026-10-20T18:45:56.000Z",
+        "display_text_range": [
+          14,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:45:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112616322056237271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112616322056237271",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 114,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112536128456950075",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 即便抛开快递成本、退货率，网店打理等因素不谈，就算所有东西都没有成本，一单也就挣你个几块钱。人家明码标价，又不存在垄断市场的行为，这种正常经营从道德的角度上来讲，是不应该被谴责的。而且，在未经思考的情况下就给别人挂上“无良商家”标签是不道德不负责的巨婴思维。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2112745074459279674",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1843,
+          "following_count": 1181,
+          "like_count": 3533,
+          "listed_count": 2,
+          "media_count": 708,
+          "tweet_count": 5024
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-28T13:38:37.000Z",
+        "description": "海雀也可能会犯错。请核查重要信息。",
+        "id": "1619329033082376194",
+        "is_identity_verified": false,
+        "location": "Orison",
+        "most_recent_tweet_id": "2112644819432722442",
+        "name": "海雀",
+        "pinned_tweet_id": "2064746355600568798",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619329033082376194/1783943036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091222644708491264/PUJkFnZh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 341,
+          "like_count": 7611,
+          "listed_count": 2,
+          "media_count": 469,
+          "tweet_count": 2612
+        },
+        "url": "",
+        "username": "AUKFPV",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2121821308275351714",
+    "created_at": "2026-11-15T07:11:36.000Z",
+    "display_text_range": [
+      11,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:11:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121863671676870883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1863319222765428736",
+          "start": 0,
+          "username": "Re_ZaoTon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121863671676870883",
+    "in_reply_to_user_id": "1863319222765428736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121821308275351714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Re_ZaoTon 确实，未成年里面真正想明白的又有多少，跟风的很多"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1416,
+        "media_key": "3_2121821271902298112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5NHSaoAAqImo.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1164,
+        "media_key": "3_2121821285827358720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5N7KaMAAiDDy.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1608,
+        "media_key": "3_2121821296715788289",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5OjuacAEttQy.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2121821308275351714",
+        "created_at": "2026-11-15T07:11:36.000Z",
+        "display_text_range": [
+          11,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:11:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121863671676870883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1863319222765428736",
+              "start": 0,
+              "username": "Re_ZaoTon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121863671676870883",
+        "in_reply_to_user_id": "1863319222765428736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121821308275351714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Re_ZaoTon 确实，未成年里面真正想明白的又有多少，跟风的很多"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121821271902298112",
+            "3_2121821285827358720",
+            "3_2121821296715788289"
+          ]
+        },
+        "author_id": "1863319222765428736",
+        "conversation_id": "2121821308275351714",
+        "created_at": "2026-11-15T04:23:16.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121821308275351714"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qltJoV434E",
+              "end": 167,
+              "expanded_url": "https://x.com/Re_ZaoTon/status/2121821308275351714/photo/1",
+              "media_key": "3_2121821271902298112",
+              "start": 144,
+              "url": "https://t.co/qltJoV434E"
+            },
+            {
+              "display_url": "pic.x.com/qltJoV434E",
+              "end": 167,
+              "expanded_url": "https://x.com/Re_ZaoTon/status/2121821308275351714/photo/2",
+              "media_key": "3_2121821285827358720",
+              "start": 144,
+              "url": "https://t.co/qltJoV434E"
+            },
+            {
+              "display_url": "pic.x.com/qltJoV434E",
+              "end": 167,
+              "expanded_url": "https://x.com/Re_ZaoTon/status/2121821308275351714/photo/3",
+              "media_key": "3_2121821296715788289",
+              "start": 144,
+              "url": "https://t.co/qltJoV434E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121821308275351714",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121821271902298112"
+          },
+          {
+            "media_key": "3_2121821285827358720"
+          },
+          {
+            "media_key": "3_2121821296715788289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 727,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "性别焦虑是完全可以自愈的，只有约不到40%的人会持续到成年，因此我不建议任何青少年儿童去诊断和进行激素治疗，开启激素治疗必须证明自己是一个思维正常已满18岁且没有其他精神问题影响的人，我目前已经停止了HRT，并听从学校领导和母亲的安排修理了我的头发和装容，准备迎接我18岁之后的新生活！ https://t.co/qltJoV434E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2121863671676870883",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2239,
+          "following_count": 1232,
+          "like_count": 3952,
+          "listed_count": 1,
+          "media_count": 790,
+          "tweet_count": 5612
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T20:28:37.000Z",
+        "description": "反跨跨女🍥｜性别理论家🤩｜反生殖崇拜🤮｜性厌恶🚫｜LGBT不友好👊｜SRY基因消失🙏\n跨畜和顺直人读不懂我的思想，如果你认为我是TERF，那说明你的大脑过于低级\n不时发表碎碎念，总有人会认同我的想法，也不需要靠别人证明我的想法是对的\n温柔的我@ZaoTon618",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 131,
+                "start": 121,
+                "username": "ZaoTon618"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XnF12",
+                "end": 23,
+                "expanded_url": "http://t.me/XnF12",
+                "start": 0,
+                "url": "https://t.co/5ILn9coThT"
+              }
+            ]
+          }
+        },
+        "id": "1863319222765428736",
+        "is_identity_verified": false,
+        "location": "你家窗户上",
+        "most_recent_tweet_id": "2121821308275351714",
+        "name": "枣桐",
+        "pinned_tweet_id": "2121607578509824500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863319222765428736/1794629013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121453959152025600/8L3FEwZN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1550,
+          "following_count": 446,
+          "like_count": 21835,
+          "listed_count": 5,
+          "media_count": 185,
+          "tweet_count": 2483
+        },
+        "url": "https://t.co/5ILn9coThT",
+        "username": "Re_ZaoTon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

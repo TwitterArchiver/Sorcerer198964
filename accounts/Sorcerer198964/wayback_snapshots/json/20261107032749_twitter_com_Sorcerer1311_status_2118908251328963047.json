@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2118902242669674607",
+    "created_at": "2026-11-07T03:27:49.000Z",
+    "display_text_range": [
+      16,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T04:27:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118908251328963047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1880036832072617984",
+          "start": 0,
+          "username": "2091996981snow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118908251328963047",
+    "in_reply_to_user_id": "1880036832072617984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118902242669674607",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2091996981snow 这价格在那边是不是偏贵了？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118902233039319041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfaWsIXMAE-D7X.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118902233047691264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfaWsKW8AAVJwh.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2118902242669674607",
+        "created_at": "2026-11-07T03:27:49.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118908251328963047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1880036832072617984",
+              "start": 0,
+              "username": "2091996981snow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118908251328963047",
+        "in_reply_to_user_id": "1880036832072617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118902242669674607",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2091996981snow 这价格在那边是不是偏贵了？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118902233039319041",
+            "3_2118902233047691264"
+          ]
+        },
+        "author_id": "1880036832072617984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118902242669674607",
+        "created_at": "2026-11-07T03:03:56.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118902242669674607"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zUv0j8eY3x",
+              "end": 54,
+              "expanded_url": "https://x.com/2091996981snow/status/2118902242669674607/photo/1",
+              "media_key": "3_2118902233039319041",
+              "start": 31,
+              "url": "https://t.co/zUv0j8eY3x"
+            },
+            {
+              "display_url": "pic.x.com/zUv0j8eY3x",
+              "end": 54,
+              "expanded_url": "https://x.com/2091996981snow/status/2118902242669674607/photo/1",
+              "media_key": "3_2118902233047691264",
+              "start": 31,
+              "url": "https://t.co/zUv0j8eY3x"
+            },
+            {
+              "display_url": "x.com/2091996981snow…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/2091996981snow/status/2118704855795617895",
+              "start": 55,
+              "url": "https://t.co/vsvkNt9R8e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118902242669674607",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118902233039319041"
+          },
+          {
+            "media_key": "3_2118902233047691264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 228,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118704855795617895",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来碗22块钱360ml的覆盆子蓝莓开心果酱希腊酸奶冰淇淋🫐🍦 https://t.co/zUv0j8eY3x https://t.co/vsvkNt9R8e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118908251328963047",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2137,
+          "following_count": 1210,
+          "like_count": 3767,
+          "listed_count": 1,
+          "media_count": 763,
+          "tweet_count": 5389
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T23:38:23.000Z",
+        "description": "旅行者｜数字游民｜目前旅居玻利维亚｜\n大学退学高中学历｜知行合一爱国华侨｜\n实地考察过16个国家｜低成本旅居专家｜\n井蛙不可以语于海者，拘于虚也；\n夏虫不可以语于冰者，笃于时也；\n曲士不可以语于道者，束于教也。\n会员群和移民规划咨询请电邮联系\nChiangMaiSnow@proton.me",
+        "id": "1880036832072617984",
+        "is_identity_verified": true,
+        "location": "Santa Cruz de la Sierra 🇧🇴",
+        "most_recent_tweet_id": "2118903592920981590",
+        "name": "圣克鲁斯下小雪",
+        "pinned_tweet_id": "2100648119805362669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880036832072617984/1759499089",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880037026348597248/03WAEYvj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15828,
+          "following_count": 197,
+          "like_count": 23929,
+          "listed_count": 73,
+          "media_count": 726,
+          "tweet_count": 9858
+        },
+        "url": "",
+        "username": "2091996981snow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

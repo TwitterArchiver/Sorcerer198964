@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125862044461301760",
+        "3_2125862044457218048",
+        "3_2125862045132480512",
+        "3_2125862044419395584"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Drinks",
+          "id": "834828264786898945",
+          "name": "Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Generic Drinks",
+          "id": "834828445238431744",
+          "name": "Generic Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Coffee",
+          "id": "850442647088971776",
+          "name": "Coffee"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Drinks",
+          "id": "834828264786898945",
+          "name": "Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Generic Drinks",
+          "id": "834828445238431744",
+          "name": "Generic Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Coffee",
+          "id": "850442647088971776",
+          "name": "Coffee"
+        }
+      }
+    ],
+    "conversation_id": "2125862111779922111",
+    "created_at": "2026-11-26T07:59:58.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T08:59:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125862111779922111"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/smjcWEMqeM",
+          "end": 30,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/1",
+          "media_key": "3_2125862044461301760",
+          "start": 7,
+          "url": "https://t.co/smjcWEMqeM"
+        },
+        {
+          "display_url": "pic.x.com/smjcWEMqeM",
+          "end": 30,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/2",
+          "media_key": "3_2125862044457218048",
+          "start": 7,
+          "url": "https://t.co/smjcWEMqeM"
+        },
+        {
+          "display_url": "pic.x.com/smjcWEMqeM",
+          "end": 30,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/3",
+          "media_key": "3_2125862045132480512",
+          "start": 7,
+          "url": "https://t.co/smjcWEMqeM"
+        },
+        {
+          "display_url": "pic.x.com/smjcWEMqeM",
+          "end": 30,
+          "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/4",
+          "media_key": "3_2125862044419395584",
+          "start": 7,
+          "url": "https://t.co/smjcWEMqeM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125862111779922111",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125862044461301760"
+      },
+      {
+        "media_key": "3_2125862044457218048"
+      },
+      {
+        "media_key": "3_2125862045132480512"
+      },
+      {
+        "media_key": "3_2125862044419395584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "猫猫cafe https://t.co/smjcWEMqeM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125862044461301760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCURCGaAAA6_od.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2125862044457218048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCURCFbsAAyH3z.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2125862045132480512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCUREmbYAAoNRi.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1494,
+        "media_key": "3_2125862044419395584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCURB8akAAR0zo.jpg",
+        "width": 1435
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125862044461301760",
+            "3_2125862044457218048",
+            "3_2125862045132480512",
+            "3_2125862044419395584"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Coffee",
+              "id": "850442647088971776",
+              "name": "Coffee"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Coffee",
+              "id": "850442647088971776",
+              "name": "Coffee"
+            }
+          }
+        ],
+        "conversation_id": "2125862111779922111",
+        "created_at": "2026-11-26T07:59:58.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:59:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125862111779922111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/smjcWEMqeM",
+              "end": 30,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/1",
+              "media_key": "3_2125862044461301760",
+              "start": 7,
+              "url": "https://t.co/smjcWEMqeM"
+            },
+            {
+              "display_url": "pic.x.com/smjcWEMqeM",
+              "end": 30,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/2",
+              "media_key": "3_2125862044457218048",
+              "start": 7,
+              "url": "https://t.co/smjcWEMqeM"
+            },
+            {
+              "display_url": "pic.x.com/smjcWEMqeM",
+              "end": 30,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/3",
+              "media_key": "3_2125862045132480512",
+              "start": 7,
+              "url": "https://t.co/smjcWEMqeM"
+            },
+            {
+              "display_url": "pic.x.com/smjcWEMqeM",
+              "end": 30,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2125862111779922111/photo/4",
+              "media_key": "3_2125862044419395584",
+              "start": 7,
+              "url": "https://t.co/smjcWEMqeM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125862111779922111",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125862044461301760"
+          },
+          {
+            "media_key": "3_2125862044457218048"
+          },
+          {
+            "media_key": "3_2125862045132480512"
+          },
+          {
+            "media_key": "3_2125862044419395584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "猫猫cafe https://t.co/smjcWEMqeM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2125862111779922111",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2308,
+          "following_count": 1247,
+          "like_count": 4309,
+          "listed_count": 1,
+          "media_count": 846,
+          "tweet_count": 6238
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2121089308979515449",
+    "created_at": "2026-11-13T05:48:27.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T06:48:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121117971745759447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1089049411831779328",
+          "start": 0,
+          "username": "WenBuilds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121117971745759447",
+    "in_reply_to_user_id": "1089049411831779328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121091339278548995",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WenBuilds 有吸管和叉勺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2121089308979515449",
+        "created_at": "2026-11-13T05:48:27.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:48:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121117971745759447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1089049411831779328",
+              "start": 0,
+              "username": "WenBuilds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121117971745759447",
+        "in_reply_to_user_id": "1089049411831779328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121091339278548995",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WenBuilds 有吸管和叉勺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1089049411831779328",
+        "conversation_id": "2121089308979515449",
+        "created_at": "2026-11-13T04:02:37.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:02:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121091339278548995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121091339278548995",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121089308979515449",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 这个是用勺子吃还是真配了筷子？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2121117971745759447",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2220,
+          "following_count": 1226,
+          "like_count": 3909,
+          "listed_count": 1,
+          "media_count": 788,
+          "tweet_count": 5578
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-26T06:36:28.000Z",
+        "description": "AI tools • AI money • AI coding\n创业者 ｜ 深圳 · 上海 · 香港\n正在做：AI销冠智能体https://t.co/V8bJMXN59v  AI运营智能体https://t.co/5Abk3rSK8c",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "okchat.online",
+                "end": 85,
+                "expanded_url": "https://okchat.online/",
+                "start": 62,
+                "url": "https://t.co/V8bJMXN59v"
+              },
+              {
+                "display_url": "oksocial.online",
+                "end": 117,
+                "expanded_url": "https://oksocial.online/",
+                "start": 94,
+                "url": "https://t.co/5Abk3rSK8c"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/Conn-Ho",
+                "end": 23,
+                "expanded_url": "https://github.com/Conn-Ho",
+                "start": 0,
+                "url": "https://t.co/rjSMHaLbFJ"
+              }
+            ]
+          }
+        },
+        "id": "1089049411831779328",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2121117937461539170",
+        "name": "WenWen",
+        "pinned_tweet_id": "2120456529946304926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1089049411831779328/1789717846",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100416673958518784/0QTWiwyM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6881,
+          "following_count": 5942,
+          "like_count": 62551,
+          "listed_count": 4,
+          "media_count": 70,
+          "tweet_count": 43190
+        },
+        "url": "https://t.co/rjSMHaLbFJ",
+        "username": "WenBuilds",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2115315111376392309",
+    "created_at": "2026-10-28T05:29:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T06:29:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115315111376392309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1880036832072617984",
+          "start": 3,
+          "username": "2091996981snow"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/kK",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/kK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115315111376392309",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115268532237709386",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2091996981snow: 2025年初我在萨拉热窝的青旅里遇到一位试图偷渡的中国人，不知道什么是翻墙、油管、推特，手机上没有谷歌地图，用百度地图和高德地图“走线”。\n\n高中学历，不会一句外语，之前在工厂流水线打螺丝，存款几千块钱。… https://t.co/kK…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2115268521567326208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrxg2CWEAAGZBa.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115268521567379456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrxg2CW4AAlVqB.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115268521559011328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrxg2AXMAATEwk.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115268521538043904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrxg17XQAAw-wz.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2115315111376392309",
+        "created_at": "2026-10-28T05:29:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T06:29:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115315111376392309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1880036832072617984",
+              "start": 3,
+              "username": "2091996981snow"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/kK",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/kK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115315111376392309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115268532237709386",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2091996981snow: 2025年初我在萨拉热窝的青旅里遇到一位试图偷渡的中国人，不知道什么是翻墙、油管、推特，手机上没有谷歌地图，用百度地图和高德地图“走线”。\n\n高中学历，不会一句外语，之前在工厂流水线打螺丝，存款几千块钱。… https://t.co/kK…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115268521567326208",
+            "3_2115268521567379456",
+            "3_2115268521559011328",
+            "3_2115268521538043904"
+          ]
+        },
+        "author_id": "1880036832072617984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2115268532237709386",
+        "created_at": "2026-10-28T02:24:52.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:22:03.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115267825270939850",
+          "2115268532237709386"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kKuk13yo7D",
+              "end": 126,
+              "expanded_url": "https://x.com/2091996981snow/status/2115268532237709386/photo/1",
+              "media_key": "3_2115268521567326208",
+              "start": 103,
+              "url": "https://t.co/kKuk13yo7D"
+            },
+            {
+              "display_url": "pic.x.com/kKuk13yo7D",
+              "end": 126,
+              "expanded_url": "https://x.com/2091996981snow/status/2115268532237709386/photo/1",
+              "media_key": "3_2115268521567379456",
+              "start": 103,
+              "url": "https://t.co/kKuk13yo7D"
+            },
+            {
+              "display_url": "pic.x.com/kKuk13yo7D",
+              "end": 126,
+              "expanded_url": "https://x.com/2091996981snow/status/2115268532237709386/photo/1",
+              "media_key": "3_2115268521559011328",
+              "start": 103,
+              "url": "https://t.co/kKuk13yo7D"
+            },
+            {
+              "display_url": "pic.x.com/kKuk13yo7D",
+              "end": 126,
+              "expanded_url": "https://x.com/2091996981snow/status/2115268532237709386/photo/1",
+              "media_key": "3_2115268521538043904",
+              "start": 103,
+              "url": "https://t.co/kKuk13yo7D"
+            },
+            {
+              "display_url": "x.com/billyqiujiang/…",
+              "end": 150,
+              "expanded_url": "https://twitter.com/billyqiujiang/status/2115182480655622406",
+              "start": 127,
+              "url": "https://t.co/494ADqTOhL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115268532237709386",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115268521567326208"
+          },
+          {
+            "media_key": "3_2115268521567379456"
+          },
+          {
+            "media_key": "3_2115268521559011328"
+          },
+          {
+            "media_key": "3_2115268521538043904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/2091996981snow…",
+                "end": 226,
+                "expanded_url": "https://x.com/2091996981snow/status/2095875565244784799?s=46",
+                "start": 203,
+                "url": "https://t.co/ueKbvCiUvp"
+              }
+            ]
+          },
+          "text": "2025年初我在萨拉热窝的青旅里遇到一位试图偷渡的中国人，不知道什么是翻墙、油管、推特，手机上没有谷歌地图，用百度地图和高德地图“走线”。\n\n高中学历，不会一句外语，之前在工厂流水线打螺丝，存款几千块钱。\n\n心态挺乐观，准备“像抖音上那些博主说的一样”，去德国住政府免费发的房子，领免费食物吃，随便打份黑工，“月薪20000人民币就可以接受”，打算每月给家里寄10000块，顺便拿本德国护照，以后好养老。\nhttps://t.co/ueKbvCiUvp"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 22388,
+          "like_count": 95,
+          "quote_count": 1,
+          "reply_count": 24,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115182480655622406",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2025年初我在萨拉热窝的青旅里遇到一位试图偷渡的中国人，不知道什么是翻墙、油管、推特，手机上没有谷歌地图，用百度地图和高德地图“走线”。\n\n高中学历，不会一句外语，之前在工厂流水线打螺丝，存款几千块钱。 https://t.co/kKuk13yo7D https://t.co/494ADqTOhL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2115315111376392309",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1873,
+          "following_count": 1190,
+          "like_count": 3607,
+          "listed_count": 2,
+          "media_count": 730,
+          "tweet_count": 5147
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T23:38:23.000Z",
+        "description": "旅行者｜数字游民｜目前旅居玻利维亚｜\n大学退学高中学历｜知行合一爱国华侨｜\n实地考察过16个国家｜低成本旅居专家｜\n黄鹄黄鹄，戢其翼，絷其足，不飞不鸣兮笼中伏。\n闻所闻而来，见所见而去。\n备用号@478182920snow\n会员群和移民规划咨询请电邮联系\nChiangMaiSnow@proton.me",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 97,
+                "username": "478182920snow"
+              }
+            ]
+          }
+        },
+        "id": "1880036832072617984",
+        "is_identity_verified": true,
+        "location": "Santa Cruz de la Sierra 🇧🇴",
+        "most_recent_tweet_id": "2115308274517975534",
+        "name": "圣克鲁斯下小雪",
+        "pinned_tweet_id": "2100648119805362669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880036832072617984/1759499089",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880037026348597248/03WAEYvj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15644,
+          "following_count": 191,
+          "like_count": 21865,
+          "listed_count": 73,
+          "media_count": 668,
+          "tweet_count": 9339
+        },
+        "url": "",
+        "username": "2091996981snow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

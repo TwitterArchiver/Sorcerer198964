@@ -1,0 +1,402 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2126393524296040717",
+    "created_at": "2026-11-28T04:01:02.000Z",
+    "display_text_range": [
+      24,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:01:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126526755695673797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1754494415152766976",
+          "start": 0,
+          "username": "naginagi"
+        },
+        {
+          "end": 23,
+          "id": "708541868842356736",
+          "start": 10,
+          "username": "ChipsAndZako"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126526755695673797",
+    "in_reply_to_user_id": "1754494415152766976",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126393524296040717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naginagi @ChipsAndZako 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2126393515080921088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJ3oscXsAAHsTN.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126393515051560960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJ3osVXsAAdaaK.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126393515047333888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJ3osUXMAA_VJX.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126393515051470848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJ3osVWUAAX3RH.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2126393524296040717",
+        "created_at": "2026-11-28T04:01:02.000Z",
+        "display_text_range": [
+          24,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:01:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126526755695673797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            },
+            {
+              "end": 23,
+              "id": "708541868842356736",
+              "start": 10,
+              "username": "ChipsAndZako"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126526755695673797",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126393524296040717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi @ChipsAndZako 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126393515080921088",
+            "3_2126393515051560960",
+            "3_2126393515047333888",
+            "3_2126393515051470848"
+          ]
+        },
+        "author_id": "1754494415152766976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126393524296040717",
+        "created_at": "2026-11-27T19:11:37.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T20:11:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126393524296040717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sTk2ygc5A7",
+              "end": 70,
+              "expanded_url": "https://x.com/naginagi/status/2126393524296040717/photo/1",
+              "media_key": "3_2126393515080921088",
+              "start": 47,
+              "url": "https://t.co/sTk2ygc5A7"
+            },
+            {
+              "display_url": "pic.x.com/sTk2ygc5A7",
+              "end": 70,
+              "expanded_url": "https://x.com/naginagi/status/2126393524296040717/photo/2",
+              "media_key": "3_2126393515051560960",
+              "start": 47,
+              "url": "https://t.co/sTk2ygc5A7"
+            },
+            {
+              "display_url": "pic.x.com/sTk2ygc5A7",
+              "end": 70,
+              "expanded_url": "https://x.com/naginagi/status/2126393524296040717/photo/3",
+              "media_key": "3_2126393515047333888",
+              "start": 47,
+              "url": "https://t.co/sTk2ygc5A7"
+            },
+            {
+              "display_url": "pic.x.com/sTk2ygc5A7",
+              "end": 70,
+              "expanded_url": "https://x.com/naginagi/status/2126393524296040717/photo/4",
+              "media_key": "3_2126393515051470848",
+              "start": 47,
+              "url": "https://t.co/sTk2ygc5A7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126393524296040717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126393515080921088"
+          },
+          {
+            "media_key": "3_2126393515051560960"
+          },
+          {
+            "media_key": "3_2126393515047333888"
+          },
+          {
+            "media_key": "3_2126393515051470848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 606,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Nagi今天吃什么\n英法意餐\n\n调味还是一如既往的克制\n\n哎想吃拉美菜了\n你们谁来跟我一起吃 https://t.co/sTk2ygc5A7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126526755695673797",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2323,
+          "following_count": 1251,
+          "like_count": 4372,
+          "listed_count": 1,
+          "media_count": 849,
+          "tweet_count": 6295
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "羡慕似了\n我也想这样!!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhSw2y"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2126430740967539192",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124898954277957633/TUrJspQD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6363,
+          "following_count": 2243,
+          "like_count": 35946,
+          "listed_count": 11,
+          "media_count": 3413,
+          "tweet_count": 31439
+        },
+        "url": "https://t.co/nRq8LhSw2y",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-12T06:35:20.000Z",
+        "description": "把鱼鱼做成鱼排或者鱼板都是可以的———🚎🚎🚎🚈🚋/无能的赛博面点师/鸟厨/Ally/IGBTQLA+(学EE学的)/氯化铀/🦋：https://t.co/RYQutiRqcW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/fish-s…",
+                "end": 87,
+                "expanded_url": "http://bsky.app/profile/fish-sakana.bsky.social",
+                "start": 64,
+                "url": "https://t.co/RYQutiRqcW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4VNwm3ZnlCI4Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4VNwm3ZnlCI4ZWM1",
+                "start": 0,
+                "url": "https://t.co/XuRKFIXA6a"
+              }
+            ]
+          }
+        },
+        "id": "708541868842356736",
+        "is_identity_verified": false,
+        "location": "桥敦",
+        "most_recent_tweet_id": "2126486958981386248",
+        "name": "薯条杂鱼",
+        "pinned_tweet_id": "1852689758939455829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/708541868842356736/1640269321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1943365713630052352/LBdlYEDt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 653,
+          "following_count": 663,
+          "like_count": 96019,
+          "listed_count": 3,
+          "media_count": 1009,
+          "tweet_count": 14341
+        },
+        "url": "https://t.co/XuRKFIXA6a",
+        "username": "ChipsAndZako",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

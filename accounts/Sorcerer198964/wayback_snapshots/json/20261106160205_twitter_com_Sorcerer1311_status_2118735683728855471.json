@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2082791500065485286",
+    "created_at": "2026-11-06T16:02:05.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T17:02:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118735683728855471"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2034260095916535808",
+          "start": 0,
+          "username": "dual_runplex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118735683728855471",
+    "in_reply_to_user_id": "2034260095916535808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2082791500065485286",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dual_runplex 这啥时候的照片"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2082791409678200832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HOePwIMasAA_Dxs.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2082791411632807936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HOePwPeboAAfStX.jpg",
+        "width": 980
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2082791500065485286",
+        "created_at": "2026-11-06T16:02:05.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T17:02:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118735683728855471"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2034260095916535808",
+              "start": 0,
+              "username": "dual_runplex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118735683728855471",
+        "in_reply_to_user_id": "2034260095916535808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2082791500065485286",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dual_runplex 这啥时候的照片"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2082791409678200832",
+            "3_2082791411632807936"
+          ]
+        },
+        "author_id": "2034260095916535808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2082791500065485286",
+        "created_at": "2026-07-30T11:32:44.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-07-30T12:32:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2082791500065485286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1QhZsfB90y",
+              "end": 40,
+              "expanded_url": "https://x.com/dual_runplex/status/2082791500065485286/photo/1",
+              "media_key": "3_2082791409678200832",
+              "start": 17,
+              "url": "https://t.co/1QhZsfB90y"
+            },
+            {
+              "display_url": "pic.x.com/1QhZsfB90y",
+              "end": 40,
+              "expanded_url": "https://x.com/dual_runplex/status/2082791500065485286/photo/1",
+              "media_key": "3_2082791411632807936",
+              "start": 17,
+              "url": "https://t.co/1QhZsfB90y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2082791500065485286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2082791409678200832"
+          },
+          {
+            "media_key": "3_2082791411632807936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6790,
+          "like_count": 31,
+          "quote_count": 5,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉amber长得有点像这个博主 https://t.co/1QhZsfB90y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118735683728855471",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2131,
+          "following_count": 1213,
+          "like_count": 3765,
+          "listed_count": 1,
+          "media_count": 761,
+          "tweet_count": 5375
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T13:26:32.000Z",
+        "description": "闽越小伙爱炒作",
+        "id": "2034260095916535808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118335552789647456",
+        "name": "邪福",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034260095916535808/1785581061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034261160338640896/k08RPPnO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 193,
+          "like_count": 12969,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 162
+        },
+        "url": "",
+        "username": "dual_runplex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

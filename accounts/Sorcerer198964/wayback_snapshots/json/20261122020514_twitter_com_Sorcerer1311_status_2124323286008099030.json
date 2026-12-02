@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2124231551588155631",
+    "created_at": "2026-11-22T02:05:14.000Z",
+    "display_text_range": [
+      16,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:05:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124323286008099030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1880036832072617984",
+          "start": 0,
+          "username": "2091996981snow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124323286008099030",
+    "in_reply_to_user_id": "1880036832072617984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124231551588155631",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2091996981snow 新版kyc验证好像护照都过不了了😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124231544126504960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVbBXAAAbRRA.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124231544122265601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVbAWUAEsv0B.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124231544134864897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVbDWkAEOTns.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124231544105562112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVa8XcAAh7Ez.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124231544101294081",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVa7WUAE2FFk.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124231544118149120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrJVa_XgAARvv9.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2124231551588155631",
+        "created_at": "2026-11-22T02:05:14.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:05:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124323286008099030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1880036832072617984",
+              "start": 0,
+              "username": "2091996981snow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124323286008099030",
+        "in_reply_to_user_id": "1880036832072617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124231551588155631",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2091996981snow 新版kyc验证好像护照都过不了了😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124231544126504960",
+            "3_2124231544122265601",
+            "3_2124231544134864897",
+            "3_2124231544105562112",
+            "3_2124231544101294081",
+            "3_2124231544118149120"
+          ]
+        },
+        "author_id": "1880036832072617984",
+        "conversation_id": "2124231551588155631",
+        "created_at": "2026-11-21T20:00:42.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T21:00:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124231551588155631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/1",
+              "media_key": "3_2124231544126504960",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            },
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/2",
+              "media_key": "3_2124231544122265601",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            },
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/3",
+              "media_key": "3_2124231544134864897",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            },
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/4",
+              "media_key": "3_2124231544105562112",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            },
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/5",
+              "media_key": "3_2124231544101294081",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            },
+            {
+              "display_url": "pic.x.com/0g2EWaJIa0",
+              "end": 97,
+              "expanded_url": "https://x.com/2091996981snow/status/2124231551588155631/photo/6",
+              "media_key": "3_2124231544118149120",
+              "start": 74,
+              "url": "https://t.co/0g2EWaJIa0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124231551588155631",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124231544126504960"
+          },
+          {
+            "media_key": "3_2124231544122265601"
+          },
+          {
+            "media_key": "3_2124231544134864897"
+          },
+          {
+            "media_key": "3_2124231544105562112"
+          },
+          {
+            "media_key": "3_2124231544101294081"
+          },
+          {
+            "media_key": "3_2124231544118149120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2519,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一次订阅Claude Pro，购买完成后直接弹出身份验证，扫描身份证件正反面并完成人脸识别之后才能使用。\n\n我的玻利维亚居留卡再次发挥重要作用🤣 https://t.co/0g2EWaJIa0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124323286008099030",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2270,
+          "following_count": 1232,
+          "like_count": 4125,
+          "listed_count": 1,
+          "media_count": 823,
+          "tweet_count": 6051
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T23:38:23.000Z",
+        "description": "旅行者｜数字游民｜目前旅居玻利维亚｜\n大学退学高中学历｜知行合一爱国华侨｜\n实地考察过16个国家｜低成本旅居专家｜\n井蛙不可以语于海者，拘于虚也；\n夏虫不可以语于冰者，笃于时也；\n曲士不可以语于道者，束于教也。\n会员群和移民规划咨询请电邮联系\nsantacruzsnow@proton.me",
+        "id": "1880036832072617984",
+        "is_identity_verified": true,
+        "location": "Santa Cruz de la Sierra 💚🤍💚",
+        "most_recent_tweet_id": "2124321914323915185",
+        "name": "圣克鲁斯下小雪",
+        "pinned_tweet_id": "2100648119805362669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880036832072617984/1759499089",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119965816858857472/ZS49VJn2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16223,
+          "following_count": 197,
+          "like_count": 27621,
+          "listed_count": 82,
+          "media_count": 794,
+          "tweet_count": 10910
+        },
+        "url": "",
+        "username": "2091996981snow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2130320234754289770",
+    "created_at": "2026-12-09T02:09:21.000Z",
+    "display_text_range": [
+      28,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T03:09:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130484919529034106"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1938969907548372992",
+          "start": 0,
+          "username": "beyondr3pairr"
+        },
+        {
+          "end": 27,
+          "id": "2027243372575162368",
+          "start": 15,
+          "username": "JalynA69936"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130484919529034106",
+    "in_reply_to_user_id": "1938969907548372992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130437649399685350",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@beyondr3pairr @JalynA69936 之前吃老美那个都是10-40倍推荐摄入量的vb，虽然水溶的但是还是有点吓人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2130320234754289770",
+        "created_at": "2026-12-09T02:09:21.000Z",
+        "display_text_range": [
+          28,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:09:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130484919529034106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1938969907548372992",
+              "start": 0,
+              "username": "beyondr3pairr"
+            },
+            {
+              "end": 27,
+              "id": "2027243372575162368",
+              "start": 15,
+              "username": "JalynA69936"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130484919529034106",
+        "in_reply_to_user_id": "1938969907548372992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130437649399685350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@beyondr3pairr @JalynA69936 之前吃老美那个都是10-40倍推荐摄入量的vb，虽然水溶的但是还是有点吓人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938969907548372992",
+        "conversation_id": "2130320234754289770",
+        "created_at": "2026-12-08T23:01:31.000Z",
+        "display_text_range": [
+          27,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T00:01:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130437649399685350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 26,
+              "id": "2027243372575162368",
+              "start": 14,
+              "username": "JalynA69936"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130437649399685350",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130336463984394308",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 @JalynA69936 vb多点没关系 你可以选择普通剂量复合+单独vc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2130484919529034106",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2381,
+          "following_count": 1257,
+          "like_count": 4665,
+          "listed_count": 1,
+          "media_count": 879,
+          "tweet_count": 6519
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T14:37:16.000Z",
+        "description": "🇨🇦EN/🇨🇳CN 🇫🇷❓\nThe Woman Who Sold The World💛🤍💜🖤\nMalevolent Creek Survivor\nYT/TikTok: @beyondr3pairr\nDiscord: https://t.co/bC8DKdsEdI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 84,
+                "username": "beyondr3pairr"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/5NB4RN3TZk",
+                "end": 131,
+                "expanded_url": "https://discord.gg/5NB4RN3TZk",
+                "start": 108,
+                "url": "https://t.co/bC8DKdsEdI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/LwQpjjOXkH",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/LwQpjjOXkH",
+                "start": 0,
+                "url": "https://t.co/kdPl4R7ml2"
+              }
+            ]
+          }
+        },
+        "id": "1938969907548372992",
+        "is_identity_verified": false,
+        "location": "Ottawa, Ontario",
+        "most_recent_tweet_id": "2130481031438569961",
+        "name": "拼接碎片 - BeyondR3pairr 🇨🇦",
+        "pinned_tweet_id": "2110916768696807929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938969907548372992/1783356999",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130322456720101376/1hkYT0rA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 655,
+          "following_count": 201,
+          "like_count": 616,
+          "listed_count": 2,
+          "media_count": 2325,
+          "tweet_count": 13709
+        },
+        "url": "https://t.co/kdPl4R7ml2",
+        "username": "beyondr3pairr",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T04:44:42.000Z",
+        "description": "そうさ神のまにまに仰せのままに\n誰だって地球を愛してる",
+        "id": "2027243372575162368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130365423430643902",
+        "name": "Penna Ventorum",
+        "pinned_tweet_id": "2129265740213854623",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027243469887148032/-6tE6y2Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 163,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "JalynA69936",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

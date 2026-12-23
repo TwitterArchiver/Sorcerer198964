@@ -1,0 +1,453 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128415116861558785"
+      ],
+      "media_source_tweet_id": [
+        "2128417508889919869"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128653218137972826",
+    "created_at": "2026-12-04T00:50:50.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T01:50:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128653218137972826"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1558317849508122629",
+          "start": 3,
+          "username": "CuiMao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BnbUvG4NrK",
+          "end": 51,
+          "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+          "media_key": "13_2128415116861558785",
+          "start": 28,
+          "url": "https://t.co/BnbUvG4NrK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128653218137972826",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2128415116861558785"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 341
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128492896227819728",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CuiMao: 你们快来看啊！真的要把我笑死， https://t.co/BnbUvG4NrK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 99009,
+        "height": 1080,
+        "media_key": "13_2128415116861558785",
+        "preview_image_url": "https://pbs.twimg.com/media/HYmocFLbAAA_OYN.jpg",
+        "public_metrics": {
+          "view_count": 253194
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/480x270/rXBlpqZdQ6vUESnN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/pl/QphBuXK9zVAq9RuP.m3u8?v=728"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/640x360/qrh9JZDZTYCoUBl3.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/1920x1080/NA1bJcY3OVyyYqFj.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/1280x720/GSXk_ewy-VcL-dX2.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ],
+          "media_source_tweet_id": [
+            "2128417508889919869"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128653218137972826",
+        "created_at": "2026-12-04T00:50:50.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T01:50:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128653218137972826"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1558317849508122629",
+              "start": 3,
+              "username": "CuiMao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BnbUvG4NrK",
+              "end": 51,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 28,
+              "url": "https://t.co/BnbUvG4NrK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128653218137972826",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 341
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128492896227819728",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CuiMao: 你们快来看啊！真的要把我笑死， https://t.co/BnbUvG4NrK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ],
+          "media_source_tweet_id": [
+            "2128417508889919869"
+          ]
+        },
+        "author_id": "1558317849508122629",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128492896227819728",
+        "created_at": "2026-12-03T14:13:46.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:13:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128492896227819728"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BnbUvG4NrK",
+              "end": 39,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 16,
+              "url": "https://t.co/BnbUvG4NrK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128492896227819728",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1173,
+          "impression_count": 359816,
+          "like_count": 3391,
+          "quote_count": 59,
+          "reply_count": 151,
+          "retweet_count": 341
+        },
+        "reply_settings": "everyone",
+        "text": "你们快来看啊！真的要把我笑死， https://t.co/BnbUvG4NrK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ]
+        },
+        "author_id": "2086400185807020032",
+        "conversation_id": "2128417508889919869",
+        "created_at": "2026-12-03T09:14:12.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128417508889919869"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qMpo2Y73m4",
+              "end": 38,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 15,
+              "url": "https://t.co/qMpo2Y73m4"
+            },
+            {
+              "display_url": "x.com/EnoTZ2009/stat…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/EnoTZ2009/status/2118922760806432988",
+              "start": 39,
+              "url": "https://t.co/6Uoyd8A3Yd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128417508889919869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 737,
+          "impression_count": 468791,
+          "like_count": 2279,
+          "quote_count": 40,
+          "reply_count": 49,
+          "retweet_count": 258
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118922760806432988",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这条视频由英伟达显卡友情赞助 https://t.co/qMpo2Y73m4 https://t.co/6Uoyd8A3Yd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2128653218137972826",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2358,
+          "following_count": 1250,
+          "like_count": 4545,
+          "listed_count": 1,
+          "media_count": 866,
+          "tweet_count": 6389
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-13T05:01:53.000Z",
+        "description": "AI Developer | Local-first AI & hardware optimization\nTesting models & GPUs\nSharing practical AI insights | No ads",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/36323081773414…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3632308177341412?spm_id_from=333.337.search-card.all.click",
+                "start": 0,
+                "url": "https://t.co/XXugfMuVQK"
+              }
+            ]
+          }
+        },
+        "id": "1558317849508122629",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2128651323977629873",
+        "name": "CuiMao",
+        "pinned_tweet_id": "2121061187383361831",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558317849508122629/1794775897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122423345274892288/1AN5IW5O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83934,
+          "following_count": 1684,
+          "like_count": 17086,
+          "listed_count": 523,
+          "media_count": 2116,
+          "tweet_count": 19879
+        },
+        "url": "https://t.co/XXugfMuVQK",
+        "username": "CuiMao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

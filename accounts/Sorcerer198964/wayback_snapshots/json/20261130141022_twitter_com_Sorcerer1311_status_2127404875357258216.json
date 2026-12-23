@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2127334090336584067",
+    "created_at": "2026-11-30T14:10:22.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:10:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127404875357258216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047476335220793344",
+          "start": 0,
+          "username": "86parsee86"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127404875357258216",
+    "in_reply_to_user_id": "2047476335220793344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127334090336584067",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@86parsee86 对不起"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2127334090336584067",
+        "created_at": "2026-11-30T14:10:22.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127404875357258216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047476335220793344",
+              "start": 0,
+              "username": "86parsee86"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127404875357258216",
+        "in_reply_to_user_id": "2047476335220793344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127334090336584067",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@86parsee86 对不起"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047476335220793344",
+        "conversation_id": "2127334090336584067",
+        "created_at": "2026-11-30T09:29:05.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:29:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127334090336584067"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127334090336584067",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 600,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "臭男的能不能少和我贴着睾酮跑我身上来了😓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2127404875357258216",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2344,
+          "following_count": 1252,
+          "like_count": 4464,
+          "listed_count": 1,
+          "media_count": 862,
+          "tweet_count": 6344
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T00:44:32.000Z",
+        "description": "05.3出厂/mtf/双相/hrt25.8.6/overdose/还在努力中/chunithm/到处羡慕人的柠檬精/软件在读/什么都不会/想要互fo🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "parseelemonade.cc",
+                "end": 23,
+                "expanded_url": "http://parseelemonade.cc",
+                "start": 0,
+                "url": "https://t.co/zHXhJAqrMv"
+              }
+            ]
+          }
+        },
+        "id": "2047476335220793344",
+        "is_identity_verified": false,
+        "location": "Stockholm, Sweden",
+        "most_recent_tweet_id": "2127334090336584067",
+        "name": "🏳️‍⚧️柠檬香精Parsee🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047476335220793344/1776992391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047477230100779008/io5uiFPc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99,
+          "following_count": 43,
+          "like_count": 132,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 223
+        },
+        "url": "https://t.co/zHXhJAqrMv",
+        "username": "86parsee86",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

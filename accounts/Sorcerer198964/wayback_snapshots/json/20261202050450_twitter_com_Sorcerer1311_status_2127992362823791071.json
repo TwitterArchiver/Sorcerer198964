@@ -1,0 +1,401 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2127801396565315921",
+    "created_at": "2026-12-02T05:04:50.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T06:04:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127992362823791071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1679705888",
+          "start": 0,
+          "username": "deerychs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127992362823791071",
+    "in_reply_to_user_id": "1679705888",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127801396565315921",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@deerychs 没早刷到😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2127801388138999808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FsSbsAAJeZg.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2127801388134780928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FsRbUAAF3yZ.jpg",
+        "width": 1706
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2127801388138958848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FsSbEAArS2p.jpg",
+        "width": 1279
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2127801388143153152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FsTbEAARf75.jpg",
+        "width": 1706
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2127801388130607104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FsQboAAbltw.jpg",
+        "width": 1706
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2127801388201885696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FshbQAAINih.jpg",
+        "width": 1279
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2127801388214394880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYd4FskaIAAba_k.jpg",
+        "width": 1706
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2127801396565315921",
+        "created_at": "2026-12-02T05:04:50.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:04:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127992362823791071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1679705888",
+              "start": 0,
+              "username": "deerychs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127992362823791071",
+        "in_reply_to_user_id": "1679705888",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127801396565315921",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@deerychs 没早刷到😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127801388138999808",
+            "3_2127801388134780928",
+            "3_2127801388138958848",
+            "3_2127801388143153152",
+            "3_2127801388130607104",
+            "3_2127801388201885696",
+            "3_2127801388214394880"
+          ]
+        },
+        "author_id": "1679705888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127801396565315921",
+        "created_at": "2026-12-01T16:26:00.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127801396565315921"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/1",
+              "media_key": "3_2127801388138999808",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/2",
+              "media_key": "3_2127801388134780928",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/3",
+              "media_key": "3_2127801388138958848",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/4",
+              "media_key": "3_2127801388143153152",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/5",
+              "media_key": "3_2127801388130607104",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/6",
+              "media_key": "3_2127801388201885696",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "pic.x.com/TYMnXoONod",
+              "end": 138,
+              "expanded_url": "https://x.com/deerychs/status/2127801396565315921/photo/7",
+              "media_key": "3_2127801388214394880",
+              "start": 115,
+              "url": "https://t.co/TYMnXoONod"
+            },
+            {
+              "display_url": "x.com/deerychs/statu…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/deerychs/status/2127448329227473266",
+              "start": 139,
+              "url": "https://t.co/vFKpeGEr5t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127801396565315921",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127801388138999808"
+          },
+          {
+            "media_key": "3_2127801388134780928"
+          },
+          {
+            "media_key": "3_2127801388138958848"
+          },
+          {
+            "media_key": "3_2127801388143153152"
+          },
+          {
+            "media_key": "3_2127801388130607104"
+          },
+          {
+            "media_key": "3_2127801388201885696"
+          },
+          {
+            "media_key": "3_2127801388214394880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "给博士/管理员推荐的上海非游客美食\n2.德大西菜社\n地点：黄浦区南京西路\n车站：人民广场（11号口）\n恰如美式中餐和日式中华，1914年就开业的德大算是上海本土洋食的代表店铺。招牌菜品是海派西餐三件套，罗宋汤、炸猪排和土豆沙拉。\n比起细分领域的正宗西餐，德大更像是特殊时代中西交融的产物，口味优质却并非顶尖，但因为是上海饮食文化重要的组成部分（毕竟罗宋汤和猪排并非异域料理，而是上海的家常菜），还是很推荐体验。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 94,
+          "impression_count": 6433,
+          "like_count": 191,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127448329227473266",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给博士/管理员推荐的上海非游客美食\n2.德大西菜社\n地点：黄浦区南京西路\n车站：人民广场（11号口）\n恰如美式中餐和日式中华，1914年就开业的德大算是上海本土洋食的代表店铺。招牌菜品是海派西餐三件套，罗宋汤、炸猪排和土豆沙拉。 https://t.co/TYMnXoONod https://t.co/vFKpeGEr5t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2127992362823791071",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2359,
+          "following_count": 1254,
+          "like_count": 4513,
+          "listed_count": 1,
+          "media_count": 862,
+          "tweet_count": 6362
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-18T03:06:19.000Z",
+        "description": "子夏(シカ)🦌 / 中国語・英語・日本語 / 明日方舟・Arknights・アークナイツ🐰（大陸版ドクター ・ ネタバレ有） / バンドリ・BanG Dream! / プリキュア 🎀",
+        "id": "1679705888",
+        "is_identity_verified": false,
+        "location": "龍門",
+        "most_recent_tweet_id": "2127984033493864556",
+        "name": "シカ@低浮上",
+        "pinned_tweet_id": "2116938876698984559",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679705888/1731565350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109639859396829184/PzItD6T0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 425,
+          "like_count": 8061,
+          "listed_count": 5,
+          "media_count": 612,
+          "tweet_count": 6264
+        },
+        "url": "",
+        "username": "deerychs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

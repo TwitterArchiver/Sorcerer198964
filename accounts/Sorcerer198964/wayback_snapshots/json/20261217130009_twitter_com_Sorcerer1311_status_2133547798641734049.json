@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2133361376039174397",
+    "created_at": "2026-12-17T13:00:09.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T14:00:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133547798641734049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1434917753807249408",
+          "start": 0,
+          "username": "xsinin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133547798641734049",
+    "in_reply_to_user_id": "1434917753807249408",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133541608008323087",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xsinin 可惜了我不玩这个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2133361376039174397",
+        "created_at": "2026-12-17T13:00:09.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:00:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133547798641734049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1434917753807249408",
+              "start": 0,
+              "username": "xsinin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133547798641734049",
+        "in_reply_to_user_id": "1434917753807249408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133541608008323087",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xsinin 可惜了我不玩这个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1434917753807249408",
+        "conversation_id": "2133361376039174397",
+        "created_at": "2026-12-17T12:35:33.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:35:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133541608008323087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133541608008323087",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133361376039174397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 有舞萌手台吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 甜点烹饪爱好者｜注意力涣散，随缘发生活和观点｜可咨询交友｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2133547798641734049",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2412,
+          "following_count": 1256,
+          "like_count": 4714,
+          "listed_count": 1,
+          "media_count": 890,
+          "tweet_count": 6573
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-06T16:33:53.000Z",
+        "description": "刚毕业已工作，长期处于宁波，INFP-A，双性别友跨。非工作时间会努力回复私聊。\n喜欢写东西和看书。\n电波系/文学爱好者（入门）\nFF14中国服玩家，在8.0之前大概处于afk状态\nTRPG爱好者（10年老GM/Kp玩的规则不少欢迎找我聊）\n总之是喜欢夜间游荡的吸血鬼..请多指教",
+        "id": "1434917753807249408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133541608008323087",
+        "name": "ココアクッキー",
+        "pinned_tweet_id": "2129893634032160854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1434917753807249408/1796489296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129255777282211840/ariPHMdl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 43,
+          "like_count": 471,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 99
+        },
+        "url": "",
+        "username": "xsinin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123141950375068002",
+    "created_at": "2026-11-18T21:11:30.000Z",
+    "display_text_range": [
+      11,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:11:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123162203151065272"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2110208760387870720",
+          "start": 0,
+          "username": "zaitianyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123162203151065272",
+    "in_reply_to_user_id": "2110208760387870720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123141950375068002",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zaitianyu 糖商没了跨性别的天就亮了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123141950375068002",
+        "created_at": "2026-11-18T21:11:30.000Z",
+        "display_text_range": [
+          11,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123162203151065272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2110208760387870720",
+              "start": 0,
+              "username": "zaitianyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123162203151065272",
+        "in_reply_to_user_id": "2110208760387870720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123141950375068002",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zaitianyu 糖商没了跨性别的天就亮了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110208760387870720",
+        "conversation_id": "2123141950375068002",
+        "created_at": "2026-11-18T19:51:01.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T20:51:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123141950375068002"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123141950375068002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刷了一晚上推……还是有点没明白……糖商怎么办，感觉大家人心惶惶的样子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123162203151065272",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2269,
+          "following_count": 1236,
+          "like_count": 4026,
+          "listed_count": 1,
+          "media_count": 803,
+          "tweet_count": 5776
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T03:20:32.000Z",
+        "description": "最最喜欢的姐姐！：@Yukiho_910\n最想守护的宝宝！：@KillDie002ricee\n最不希望她伤心的姐姐！：@xichen114（姐姐要笑起来呀～阳光的姐姐最可爱了哦！）\n友跨～不含糖，但愿所有人都能守护心中所有……我爱着大家！欢迎互fo！！\n见到同类就关注ing～",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "Yukiho_910"
+              },
+              {
+                "end": 46,
+                "start": 30,
+                "username": "KillDie002ricee"
+              },
+              {
+                "end": 69,
+                "start": 59,
+                "username": "xichen114"
+              }
+            ]
+          }
+        },
+        "id": "2110208760387870720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123144943875322322",
+        "name": "zaitianyu🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110209224349229056/5PwNSvxn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 178,
+          "like_count": 1010,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "zaitianyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

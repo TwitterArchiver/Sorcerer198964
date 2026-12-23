@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133398814736478209"
+      ],
+      "media_source_tweet_id": [
+        "2133398849087750589"
+      ]
+    },
+    "author_id": "2041449281677045760",
+    "conversation_id": "2133447037006090599",
+    "created_at": "2026-12-17T06:19:45.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T07:19:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133447037006090599"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1943276379451330563",
+          "start": 3,
+          "username": "MingQiSJDY"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/opQ8ZbDO5h",
+          "end": 56,
+          "expanded_url": "https://x.com/MingQiSJDY/status/2133398849087750589/photo/1",
+          "media_key": "3_2133398814736478209",
+          "start": 33,
+          "url": "https://t.co/opQ8ZbDO5h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133447037006090599",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133398814736478209"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133398849087750589",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MingQiSJDY: 我真的特别爱你，为什么你会流泪。 https://t.co/opQ8ZbDO5h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1013,
+        "media_key": "3_2133398814736478209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZta6zSbcAEjLa-.jpg",
+        "width": 881
+      },
+      {
+        "height": 606,
+        "media_key": "3_2133398830054072320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZta7sWbYAAqKz-.jpg",
+        "width": 1004
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133398814736478209"
+          ],
+          "media_source_tweet_id": [
+            "2133398849087750589"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "conversation_id": "2133447037006090599",
+        "created_at": "2026-12-17T06:19:45.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T07:19:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133447037006090599"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1943276379451330563",
+              "start": 3,
+              "username": "MingQiSJDY"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/opQ8ZbDO5h",
+              "end": 56,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2133398849087750589/photo/1",
+              "media_key": "3_2133398814736478209",
+              "start": 33,
+              "url": "https://t.co/opQ8ZbDO5h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133447037006090599",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133398814736478209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133398849087750589",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MingQiSJDY: 我真的特别爱你，为什么你会流泪。 https://t.co/opQ8ZbDO5h"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133398814736478209",
+            "3_2133398830054072320"
+          ]
+        },
+        "author_id": "1943276379451330563",
+        "conversation_id": "2133398849087750589",
+        "created_at": "2026-12-17T03:08:16.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T04:08:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133398849087750589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/opQ8ZbDO5h",
+              "end": 40,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2133398849087750589/photo/1",
+              "media_key": "3_2133398814736478209",
+              "start": 17,
+              "url": "https://t.co/opQ8ZbDO5h"
+            },
+            {
+              "display_url": "pic.x.com/opQ8ZbDO5h",
+              "end": 40,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2133398849087750589/photo/2",
+              "media_key": "3_2133398830054072320",
+              "start": 17,
+              "url": "https://t.co/opQ8ZbDO5h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133398849087750589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133398814736478209"
+          },
+          {
+            "media_key": "3_2133398830054072320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 534,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我真的特别爱你，为什么你会流泪。 https://t.co/opQ8ZbDO5h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2133447037006090599",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2392,
+          "following_count": 1253,
+          "like_count": 4697,
+          "listed_count": 1,
+          "media_count": 889,
+          "tweet_count": 6560
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 躁狂转双相\n神秘的地雷系恶俗人妖...\n被骂了会哭，所以很礼貌\n(🩷来自新月维基)\n小号@LgbtEsuERC\n爱师@Lonestar6072\n姐妹@xiaosuda567\n姐妹@Furin_Suki",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 88,
+                "username": "LgbtEsuERC"
+              },
+              {
+                "end": 115,
+                "start": 102,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 130,
+                "start": 118,
+                "username": "xiaosuda567"
+              },
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Furin_Suki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2133429914871517607",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795743532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126128588345036800/sb_bxs49_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 994,
+          "following_count": 622,
+          "like_count": 664,
+          "listed_count": 2,
+          "media_count": 80,
+          "tweet_count": 401
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

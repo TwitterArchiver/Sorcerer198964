@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2123233571766984976",
+    "created_at": "2026-11-19T01:58:57.000Z",
+    "display_text_range": [
+      12,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T02:58:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123234544396718589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1972220304434122756",
+          "start": 0,
+          "username": "hzi1656830"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123234544396718589",
+    "in_reply_to_user_id": "1972220304434122756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123233571766984976",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hzi1656830 你的粮食安全靠走私作为最后一道保障，甚至在粮食充裕的情况下也要走私一些奢侈品，当然这个问题确实有张力可以讨论，保留糖商作为最后渠道也不失为一种办法，但是以目前大部分跨性别获取药物的渠道来说糖商的存在已经不是这个目的了，得大大清剿一批才行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2123233571766984976",
+        "created_at": "2026-11-19T01:58:57.000Z",
+        "display_text_range": [
+          12,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123234544396718589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1972220304434122756",
+              "start": 0,
+              "username": "hzi1656830"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123234544396718589",
+        "in_reply_to_user_id": "1972220304434122756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123233571766984976",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hzi1656830 你的粮食安全靠走私作为最后一道保障，甚至在粮食充裕的情况下也要走私一些奢侈品，当然这个问题确实有张力可以讨论，保留糖商作为最后渠道也不失为一种办法，但是以目前大部分跨性别获取药物的渠道来说糖商的存在已经不是这个目的了，得大大清剿一批才行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972220304434122756",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation related to social security in Japan. 日本の社会保障制度に関する会話",
+              "id": "1143968237232644097",
+              "name": "Japanese Social Security"
+            }
+          }
+        ],
+        "conversation_id": "2123233571766984976",
+        "created_at": "2026-11-19T01:55:05.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123233571766984976"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 144,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123231118359167351",
+              "start": 121,
+              "url": "https://t.co/x8w4l7J8Hw"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "c00e5392b3fa46fb"
+        },
+        "id": "2123233571766984976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123231118359167351",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我需要说几句，正如中国恐惧自己的粮食不安全一样，药娘也恐惧自己糖的来源不稳定，你也不是第一天生活在这个国家，这几年对LGBT的态度是什么样你难道不知道嘛？轻易的把自己的最后自由拱手让人，换来轻易许诺的保障，最终既没有自由也不会获得虚妄的保障 https://t.co/x8w4l7J8Hw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2123234544396718589",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2267,
+          "following_count": 1235,
+          "like_count": 4040,
+          "listed_count": 1,
+          "media_count": 804,
+          "tweet_count": 5820
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T08:43:29.000Z",
+        "description": "天哪快关注这个一点也不可爱的推主",
+        "id": "1972220304434122756",
+        "is_identity_verified": false,
+        "location": "在我的梦里",
+        "most_recent_tweet_id": "2123233571766984976",
+        "name": "山田梅枝✝️",
+        "pinned_tweet_id": "2067296122033578139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972220304434122756/1763092720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972854305519779840/-V0RPTu__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 246,
+          "like_count": 1762,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1276
+        },
+        "url": "",
+        "username": "hzi1656830",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

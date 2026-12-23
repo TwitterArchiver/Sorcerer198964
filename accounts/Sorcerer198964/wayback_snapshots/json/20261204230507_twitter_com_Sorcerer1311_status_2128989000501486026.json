@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2128788488275496996",
+    "created_at": "2026-12-04T23:05:07.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T00:05:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128989000501486026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2121649261142233088",
+          "start": 0,
+          "username": "hhhheyiwei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128989000501486026",
+    "in_reply_to_user_id": "2121649261142233088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128945152823808100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hhhheyiwei 宝宝你真的小众又独特然而这是真实的我呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2128788488275496996",
+        "created_at": "2026-12-04T23:05:07.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T00:05:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128989000501486026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2121649261142233088",
+              "start": 0,
+              "username": "hhhheyiwei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128989000501486026",
+        "in_reply_to_user_id": "2121649261142233088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128945152823808100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hhhheyiwei 宝宝你真的小众又独特然而这是真实的我呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2121649261142233088",
+        "conversation_id": "2128788488275496996",
+        "created_at": "2026-12-04T20:10:52.000Z",
+        "display_text_range": [
+          14,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:10:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128945152823808100"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128945152823808100",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128788488275496996",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 依旧笔电男大严选网络亚文化，你整这些东西到底是因为你真信还是说你是想通过这种方式吸引别人夸你很小众独特懂得很多，就和你发这个帖子的目的一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2128989000501486026",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2371,
+          "following_count": 1252,
+          "like_count": 4583,
+          "listed_count": 1,
+          "media_count": 870,
+          "tweet_count": 6427
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-14T17:00:37.000Z",
+        "description": "潮酷小众逼引流狗炒作狗皮套狗滚出推特行吗？这种意识形态标签无脑堆叠你们自己看着不恶心吗",
+        "id": "2121649261142233088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128956532905898283",
+        "name": "本当如此",
+        "pinned_tweet_id": "2127800952669483321",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123471563790192640/uZFfz0z5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 1,
+          "like_count": 405,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 152
+        },
+        "url": "",
+        "username": "hhhheyiwei",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

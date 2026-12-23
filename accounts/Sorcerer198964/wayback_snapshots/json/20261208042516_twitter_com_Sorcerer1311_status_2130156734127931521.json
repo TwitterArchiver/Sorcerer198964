@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041449281677045760",
+    "conversation_id": "2130105622918267233",
+    "created_at": "2026-12-08T04:25:16.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T05:25:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130156734127931521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2095435110980141056",
+          "start": 0,
+          "username": "jiangkuimutsumi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130156734127931521",
+    "in_reply_to_user_id": "2095435110980141056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130155848626540873",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiangkuimutsumi 看看你的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041449281677045760",
+        "conversation_id": "2130105622918267233",
+        "created_at": "2026-12-08T04:25:16.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:25:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130156734127931521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2095435110980141056",
+              "start": 0,
+              "username": "jiangkuimutsumi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130156734127931521",
+        "in_reply_to_user_id": "2095435110980141056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130155848626540873",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiangkuimutsumi 看看你的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2095435110980141056",
+        "conversation_id": "2130105622918267233",
+        "created_at": "2026-12-08T04:21:45.000Z",
+        "display_text_range": [
+          14,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:21:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130155848626540873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130155848626540873",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130155539183354270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 自身能力一点没有，要求提的比谁都多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Guangzhou, Guangdong Province, China",
+              "geo": {
+                "coordinates": [
+                  113.25,
+                  23.11667
+                ],
+                "type": "Point"
+              },
+              "locality": "Guangzhou",
+              "region": "Guangdong Province"
+            }
+          ]
+        },
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2130156734127931521",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2378,
+          "following_count": 1257,
+          "like_count": 4656,
+          "listed_count": 1,
+          "media_count": 878,
+          "tweet_count": 6504
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T08:56:07.000Z",
+        "description": "鸟来花落纷无已，称觞献寿烟霞里。",
+        "id": "2095435110980141056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130156080630222934",
+        "name": "尤斯缇雅🍥🏳️‍⚧️敬爱圣女",
+        "pinned_tweet_id": "2129842131342602426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095435110980141056/1796304382",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128482985158811649/SId1RM_T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 115,
+          "like_count": 455,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 141
+        },
+        "url": "",
+        "username": "jiangkuimutsumi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
